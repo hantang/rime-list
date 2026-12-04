@@ -36,6 +36,7 @@ title	repository	comment
 	https://github.com/ximeiorg/Xime	Android（曦码输入法，曾用名Kime） <https://ime.ximei.me/>
 	https://github.com/xkinput/keytao-app	Linux / Android（KeyTao【键道】）<https://xkinput.github.io>
 	https://github.com/zhangjh/suyan-site	素言输入法 <https://suyan.zhangjh.cn/>
+	https://github.com/Cyletix/CyIME	Android（基于 Rime 引擎，fork自Xime）
 =	https://github.com/bczhc/rime-tui	TUI版（类Unix系统）
 =	https://github.com/fcitx/fcitx-rime	Linux
 =	https://github.com/lotem/rime-gits	Windows
@@ -745,6 +746,7 @@ title	repository	comment
 	https://github.com/lime-ime/limeime	萊姆輸入法
 	https://github.com/linhuman/liblunispim	华宇拼音输入法核心源代码（Linux）
 	https://github.com/metasequoiaime/msime-windows	水杉输入法（Windows）
+	https://github.com/metasequoiaime/msime	水杉输入法（多平台）
 	https://github.com/MicroZ-LLC/AllInOneIME	macOS输入法（AI+全拼）
 	https://github.com/openvanilla/McBopomofo	小麥注音輸入法
 	https://github.com/OUBIGFA/FreeType	Windows输入法
