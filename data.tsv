@@ -2,6 +2,7 @@ title	repository	comment
 ## 软件安装包		
 	https://github.com/bczhc/rime-android	Android
 	https://github.com/Cycatz/tmux-rime	
+	https://github.com/Cyletix/CyIME	Android（基于 Rime 引擎，fork自Xime）
 	https://github.com/DogLooksGood/emacs-rime	
 	https://github.com/fcitx-contrib/fcitx5-windows	Windows(fcitx5)，开发中
 	https://github.com/fcitx/fcitx5-macos	macOS(fcitx5)，安装器<https://github.com/fcitx-contrib/fcitx5-macos-installer> / 文档<https://fcitx-contrib.github.io>
@@ -36,7 +37,6 @@ title	repository	comment
 	https://github.com/ximeiorg/Xime	Android（曦码输入法，曾用名Kime） <https://ime.ximei.me/>
 	https://github.com/xkinput/keytao-app	Linux / Android（KeyTao【键道】）<https://xkinput.github.io>
 	https://github.com/zhangjh/suyan-site	素言输入法 <https://suyan.zhangjh.cn/>
-	https://github.com/Cyletix/CyIME	Android（基于 Rime 引擎，fork自Xime）
 =	https://github.com/bczhc/rime-tui	TUI版（类Unix系统）
 =	https://github.com/fcitx/fcitx-rime	Linux
 =	https://github.com/lotem/rime-gits	Windows
@@ -745,14 +745,13 @@ title	repository	comment
 	https://github.com/libpinyin/ibus-libpinyin	Linux, ibus-libpinyin
 	https://github.com/lime-ime/limeime	萊姆輸入法
 	https://github.com/linhuman/liblunispim	华宇拼音输入法核心源代码（Linux）
-	https://github.com/metasequoiaime/msime-windows	水杉输入法（Windows）
 	https://github.com/metasequoiaime/msime	水杉输入法（多平台）
+	https://github.com/metasequoiaime/msime-windows	水杉输入法（Windows）
 	https://github.com/MicroZ-LLC/AllInOneIME	macOS输入法（AI+全拼）
 	https://github.com/openvanilla/McBopomofo	小麥注音輸入法
 	https://github.com/OUBIGFA/FreeType	Windows输入法
 	https://github.com/panxuc/fcitx5-wetypex	Linux输入法（fcitx5 + 微信输入法macOS版）
 	https://github.com/ProjectLaplace/LinguistZixiaInput	macOS，紫霞输入法
-	https://github.com/qingjian-team/qingjian	青简输入法（桌面端跨平，Rust） <https://qingjian.app/>
 	https://github.com/qwertyyb/Fire	业火五笔输入法（MacOS）
 	https://github.com/Riey/kime	Korean IME (Linux)
 	https://github.com/shadowjohn/UCL_LIU	肥米輸入法（仿嘸蝦米）
@@ -769,6 +768,7 @@ title	repository	comment
 	https://github.com/zhl-HFUT/vtype-linux	Linux输入法（基于wetype-ime-linux）
 =	https://github.com/acevery/ibus-table-wubi	Linux, ibus五笔
 =	https://github.com/beishanyufu/Yanzi-IME	燕子输入法
+-	https://github.com/qingjian-team/qingjian	青简输入法（桌面端跨平，Rust） <https://qingjian.app/>
 ### 输入方案补充		
 	https://github.com/beavailable/better-wubi	86版五笔输入法改进版
 	https://github.com/definite/ibus-table-chinese	
