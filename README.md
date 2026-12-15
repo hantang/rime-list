@@ -13,7 +13,7 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 - `-` 已经删除或不再公开的仓库
 - `=` 长期未更新或已经归档的仓库。
 
-最近更新: <!-- START-DATE -->*2026-12-07*<!-- END-DATE -->
+最近更新: <!-- START-DATE -->*2026-12-15*<!-- END-DATE -->
 
 备注：
 
@@ -26,44 +26,44 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![8457][gh_024_stars]<br>![906][gh_024_forks] | ![gh_024_commit] | [rime/weasel][gh_024] | **【小狼毫】輸入法**<br>【小狼毫】Rime for Windows<br> <https//rime.im> |
-| ![6593][gh_023_stars]<br>![608][gh_023_forks] | ![gh_023_commit] | [rime/squirrel][gh_023] | **爲物雖微情不淺**<br>【鼠鬚管】Rime for macOS<br> <https//rime.im> |
-| ![6001][gh_006_stars]<br>![532][gh_006_forks] | ![gh_006_commit] | [fcitx5-android/fcitx5-android][gh_006] | Fcitx5 input method framework and engines ported to Android<br> <https//fcitx5-android.github.io/> |
-| ![4864][gh_021_stars]<br>![585][gh_021_forks] | ![gh_021_commit] | [osfans/trime][gh_021] | **Rime IME for Android**<br>同文安卓輸入法平臺3.x/Android-rime/Rime Input Method Engine for Android<br> <http//osfans.github.io/trime/> |
-| ![3830][gh_011_stars]<br>![232][gh_011_forks] | ![gh_011_commit] | [gurecn/YuyanIme][gh_011] | 语燕输入法-一款基于Rime定制开发的九键、全拼、双拼、手写、火星文等方案、支持悬浮、单手、数字行等键盘模式的中文输入法 |
-| ![2729][gh_036_stars]<br>![145][gh_036_forks] | ![gh_036_commit] | [Cyletix/CyIME][gh_036] | CyIME 输入法Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 / Chinese keyboard for Android<br> <https//cyletix.github.io/CyIME/> |
-| ![1866][gh_018_stars]<br>![101][gh_018_forks] | ![gh_018_commit] | [Mark24Code/rime-auto-deploy][gh_018] | **Rime auto deploy**<br>Rime输入法安装脚本，让一切更轻松。Make using Rime easy. |
-| ![1657][gh_013_stars]<br>![156][gh_013_forks] | ![gh_013_commit] | [imfuxiao/Hamster][gh_013] | **「仓」输入法**<br>librime for iOS App |
-| ![1505][gh_033_stars]<br>![130][gh_033_forks] | ![gh_033_commit] | [ximeiorg/Xime][gh_033] | **简体中文 · 繁體中文**<br>My personal Android keyboard, built on Rime, with some features powered by a local AI model I designed, supports Wubi/Pinyin/custom layouts.我的自用安卓输入法，基于Rime 构建，部分功能由本人设计的本地AI模型驱动，支持五笔/拼音/自定义方案。<br> <https//ime.ximei.me> |
-| ![909][gh_022_stars]<br>![126][gh_022_forks] | ![gh_022_commit] | [rime/ibus-rime][gh_022] | 【中州韻】Rime for Linux/IBus<br> <https//rime.im> |
-| ![541][gh_004_stars]<br>![37][gh_004_forks] | ![gh_004_commit] | [fcitx/fcitx5-macos][gh_004] | Fcitx5 macOS edition 小企鹅输入法 https//t.me/fcitx5macos qq 874450150 |
-| ![540][gh_002_stars]<br>![78][gh_002_forks] | ![gh_002_commit] | [DogLooksGood/emacs-rime][gh_002] | RIME ㄓ in Emacs |
-| ![464][gh_005_stars]<br>![54][gh_005_forks] | ![gh_005_commit] | [fcitx/fcitx5-rime][gh_005] | **RIME support for Fcitx**<br>Rime (中州韵) support for fcitx5 |
-| ![448][gh_017_stars]<br>![46][gh_017_forks] | ![gh_017_commit] | [LibreService/my_rime][gh_017] | **My RIME 梧桐输入法**<br>Free and Open Source online Chinese IME powered by RIME. 自由开源在线中文输入法 拼音 双拼 粤语 注音 五笔 仓颉 速成<br> <https//my-rime.vercel.app/> |
-| ![411][gh_010_stars]<br>![19][gh_010_forks] | ![gh_010_commit] | [gaboolic/moqi-im-windows][gh_010] | **墨奇输入法 Windows版**<br>墨奇输入法windows版。已接入librime（中州韵），内置白霜拼音。原生支持AI功能。托盘菜单支持主题替换、输入状态切换等功能。 |
-| ![284][gh_014_stars]<br>![55][gh_014_forks] | ![gh_014_commit] | [jimmy54/iRime][gh_014] | **iRime輸入法 注禁止代码原封不动打包上传到AppStore**<br>iRime |
-| ![173][gh_035_stars]<br>![7][gh_035_forks] | ![gh_035_commit] | [zhangjh/suyan-site][gh_035] | **素言官网（suyan-site）**<br>素言输入法的官网&Issue问题收集仓库。<br> <https//suyan.zhangjh.cn> |
-| ![132][gh_008_stars]<br>![12][gh_008_forks] | ![gh_008_commit] | [FydeOS/fydeRhythm][gh_008] | **fydeRhythm（真文韵输入法）**<br>fydeRhythm (真文韵输入法) a redesigned CJK IME for FydeOS that also works on ChromeOS Flex and Chromebooks. |
-| ![129][gh_027_stars]<br>![10][gh_027_forks] | ![gh_027_commit] | [rimeinn/rabbit][gh_027] | ️玉兔毫由 AutoHotkey 实现的 Rime 输入法引擎前端<br> <https//rimeinn.github.io/rabbit/> |
-| ![113][gh_009_stars]<br>![10][gh_009_forks] | ![gh_009_commit] | [gaboolic/moqi-im-android][gh_009] | **墨奇输入法 Android版**<br>墨奇输入法android版 支持9键 26键 语音输入 全拼 双拼 五笔，支持rime多方案集下载、切换共存。 |
-| ![88][gh_003_stars]<br>![9][gh_003_forks] | ![gh_003_commit] | [fcitx-contrib/fcitx5-windows][gh_003] | Fcitx5 Windows edition, currently not working. 小企鹅输入法 Windows 还用不了 https//t.me/fcitx5windows |
-| ![56][gh_012_stars]<br>![4][gh_012_forks] | ![gh_012_commit] | [hchunhui/ibus-rime.AppImage][gh_012] | 【Linux, iBus AppImage 格式安装包】 |
-| ![45][gh_016_stars]<br>![0][gh_016_forks] | ![gh_016_commit] | [levelel/outwit-project-index][gh_016] | **几维（Outwit）输入法是基于 Rime 引擎深度改造的跨平台输入法，是提供极致输入体验打造的下一代输入法提供独创的多段辅码、智能纠错功能，以及极易上手的主题定制和功能设置界面。**<br>Index page of Outwit project |
-| ![44][gh_028_stars]<br>![5][gh_028_forks] | ![gh_028_commit] | [rimeinn/rime.nvim][gh_028] | ㄓ rime for neovim <br> <https//rime-nvim.readthedocs.io/> |
-| ![37][gh_025_stars]<br>![2][gh_025_forks] | ![gh_025_commit] | [rimeinn/coc-rime][gh_025] | ㄓ Rime input method source for coc.nvim<br> <https//www.npmjs.com/package/coc-rime> |
-| ![30][gh_026_stars]<br>![3][gh_026_forks] | ![gh_026_commit] | [rimeinn/fcitx5-rime.js][gh_026] | Add Rime with any schema to your website. 为你的网站添加 Rime 和任意方案 |
+| ![8542][gh_025_stars]<br>![918][gh_025_forks] | ![gh_025_commit] | [rime/weasel][gh_025] | **【小狼毫】輸入法**<br>【小狼毫】Rime for Windows<br> <https//rime.im> |
+| ![6606][gh_024_stars]<br>![614][gh_024_forks] | ![gh_024_commit] | [rime/squirrel][gh_024] | **爲物雖微情不淺**<br>【鼠鬚管】Rime for macOS<br> <https//rime.im> |
+| ![6026][gh_007_stars]<br>![553][gh_007_forks] | ![gh_007_commit] | [fcitx5-android/fcitx5-android][gh_007] | Fcitx5 input method framework and engines ported to Android<br> <https//fcitx5-android.github.io/> |
+| ![4883][gh_022_stars]<br>![591][gh_022_forks] | ![gh_022_commit] | [osfans/trime][gh_022] | **Rime IME for Android**<br>同文安卓輸入法平臺3.x/Android-rime/Rime Input Method Engine for Android<br> <http//osfans.github.io/trime/> |
+| ![3839][gh_012_stars]<br>![236][gh_012_forks] | ![gh_012_commit] | [gurecn/YuyanIme-android][gh_012] | **语燕输入法 · Android**<br>语燕输入法-一款基于Rime定制开发的九键、全拼、双拼、手写、火星文等方案、支持悬浮、单手、数字行等键盘模式的中文输入法 |
+| ![3153][gh_002_stars]<br>![174][gh_002_forks] | ![gh_002_commit] | [Cyletix/CyIME][gh_002] | CyIME 输入法Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 / Chinese keyboard for Android<br> <https//cyletix.github.io/CyIME/> |
+| ![1866][gh_019_stars]<br>![101][gh_019_forks] | ![gh_019_commit] | [Mark24Code/rime-auto-deploy][gh_019] | **Rime auto deploy**<br>Rime输入法安装脚本，让一切更轻松。Make using Rime easy. |
+| ![1660][gh_014_stars]<br>![159][gh_014_forks] | ![gh_014_commit] | [imfuxiao/Hamster][gh_014] | **「仓」输入法**<br>librime for iOS App |
+| ![1521][gh_034_stars]<br>![131][gh_034_forks] | ![gh_034_commit] | [ximeiorg/Xime][gh_034] | **简体中文 · 繁體中文**<br>My personal Android keyboard, built on Rime, with some features powered by a local AI model I designed, supports Wubi/Pinyin/custom layouts.我的自用安卓输入法，基于Rime 构建，部分功能由本人设计的本地AI模型驱动，支持五笔/拼音/自定义方案。<br> <https//ime.ximei.me> |
+| ![912][gh_023_stars]<br>![126][gh_023_forks] | ![gh_023_commit] | [rime/ibus-rime][gh_023] | 【中州韻】Rime for Linux/IBus<br> <https//rime.im> |
+| ![546][gh_005_stars]<br>![37][gh_005_forks] | ![gh_005_commit] | [fcitx/fcitx5-macos][gh_005] | Fcitx5 macOS edition 小企鹅输入法 https//t.me/fcitx5macos qq 874450150 |
+| ![539][gh_003_stars]<br>![78][gh_003_forks] | ![gh_003_commit] | [DogLooksGood/emacs-rime][gh_003] | RIME ㄓ in Emacs |
+| ![464][gh_006_stars]<br>![53][gh_006_forks] | ![gh_006_commit] | [fcitx/fcitx5-rime][gh_006] | **RIME support for Fcitx**<br>Rime (中州韵) support for fcitx5 |
+| ![448][gh_018_stars]<br>![46][gh_018_forks] | ![gh_018_commit] | [LibreService/my_rime][gh_018] | **My RIME 梧桐输入法**<br>Free and Open Source online Chinese IME powered by RIME. 自由开源在线中文输入法 拼音 双拼 粤语 注音 五笔 仓颉 速成<br> <https//my-rime.vercel.app/> |
+| ![414][gh_011_stars]<br>![19][gh_011_forks] | ![gh_011_commit] | [gaboolic/moqi-im-windows][gh_011] | **墨奇输入法 Windows版**<br>墨奇输入法windows版。已接入librime（中州韵），内置白霜拼音。原生支持AI功能。托盘菜单支持主题替换、输入状态切换等功能。 |
+| ![284][gh_015_stars]<br>![55][gh_015_forks] | ![gh_015_commit] | [jimmy54/iRime][gh_015] | **iRime輸入法 注禁止代码原封不动打包上传到AppStore**<br>iRime |
+| ![173][gh_036_stars]<br>![7][gh_036_forks] | ![gh_036_commit] | [zhangjh/suyan-site][gh_036] | **素言官网（suyan-site）**<br>素言输入法的官网&Issue问题收集仓库。<br> <https//suyan.zhangjh.cn> |
+| ![132][gh_009_stars]<br>![12][gh_009_forks] | ![gh_009_commit] | [FydeOS/fydeRhythm][gh_009] | **fydeRhythm（真文韵输入法）**<br>fydeRhythm (真文韵输入法) a redesigned CJK IME for FydeOS that also works on ChromeOS Flex and Chromebooks. |
+| ![129][gh_028_stars]<br>![10][gh_028_forks] | ![gh_028_commit] | [rimeinn/rabbit][gh_028] | ️玉兔毫由 AutoHotkey 实现的 Rime 输入法引擎前端<br> <https//rimeinn.github.io/rabbit/> |
+| ![114][gh_010_stars]<br>![10][gh_010_forks] | ![gh_010_commit] | [gaboolic/moqi-im-android][gh_010] | **墨奇输入法 Android版**<br>墨奇输入法android版 支持9键 26键 语音输入 全拼 双拼 五笔，支持rime多方案集下载、切换共存。 |
+| ![90][gh_004_stars]<br>![9][gh_004_forks] | ![gh_004_commit] | [fcitx-contrib/fcitx5-windows][gh_004] | Fcitx5 Windows edition, currently not working. 小企鹅输入法 Windows 还用不了 https//t.me/fcitx5windows |
+| ![56][gh_013_stars]<br>![4][gh_013_forks] | ![gh_013_commit] | [hchunhui/ibus-rime.AppImage][gh_013] | 【Linux, iBus AppImage 格式安装包】 |
+| ![45][gh_017_stars]<br>![0][gh_017_forks] | ![gh_017_commit] | [levelel/outwit-project-index][gh_017] | **几维（Outwit）输入法是基于 Rime 引擎深度改造的跨平台输入法，是提供极致输入体验打造的下一代输入法提供独创的多段辅码、智能纠错功能，以及极易上手的主题定制和功能设置界面。**<br>Index page of Outwit project |
+| ![44][gh_029_stars]<br>![5][gh_029_forks] | ![gh_029_commit] | [rimeinn/rime.nvim][gh_029] | ㄓ rime for neovim <br> <https//rime-nvim.readthedocs.io/> |
+| ![37][gh_026_stars]<br>![2][gh_026_forks] | ![gh_026_commit] | [rimeinn/coc-rime][gh_026] | ㄓ Rime input method source for coc.nvim<br> <https//www.npmjs.com/package/coc-rime> |
+| ![30][gh_027_stars]<br>![3][gh_027_forks] | ![gh_027_commit] | [rimeinn/fcitx5-rime.js][gh_027] | Add Rime with any schema to your website. 为你的网站添加 Rime 和任意方案 |
+| ![13][gh_035_stars]<br>![6][gh_035_forks] | ![gh_035_commit] | [xkinput/keytao-app][gh_035] | **Or build all three release ABIs**<br>KeyTao(键道) 输入法 Input Method 跨平台输入法，支持以 Rime 和 ime-jd 引擎 |
 | ![13][gh_001_stars]<br>![1][gh_001_forks] | ![gh_001_commit] | [Cycatz/tmux-rime][gh_001] | [WIP] 🀄 A tmux plugin that lets you type CJK chars within terminal. |
-| ![11][gh_034_stars]<br>![5][gh_034_forks] | ![gh_034_commit] | [xkinput/keytao-app][gh_034] | **Or build all three release ABIs**<br>KeyTao(键道) 输入法 Input Method 跨平台输入法，支持以 Rime 和 ime-jd 引擎 |
 | ![4][gh_000_stars]<br>![1][gh_000_forks] | ![gh_000_commit] | [bczhc/rime-android][gh_000] | **RimeAndroid**<br>Rime distribution for Android, only for physical keyboards |
-| ![680][gh_007_stars]<br>![25][gh_007_forks]<br>🎋 | ![gh_007_commit] | [fxliang/weasel][gh_007] | **小狼毫自用分支，不定期可能rebase reset force push**<br>【小狼毫】Rime for Windows<br> <https//rime.im> |
-| ![135][gh_015_stars]<br>![7][gh_015_forks]<br>🎋 | ![gh_015_commit] | [LEOYoon-Tsaw/squirrel][gh_015] | **爲物雖微情不淺**<br>【鼠鬚管】Rime for macOS<br> <https//rime.im> |
-| ![124][gh_020_stars]<br>![10][gh_020_forks]<br>🎋 | ![gh_020_commit] | [nova-ime/nova-windows][gh_020] | **整句盲打，一次打对；偶尔打错，按一两个键就能改。**<br>Nova 输入法 Windows 版本地 GPT-2 整句输入，基于 Rime / 小狼毫<br> <https//github.com/nova-ime/nova-windows/releases/latest> |
-| ![108][gh_019_stars]<br>![15][gh_019_forks]<br>🎋 | ![gh_019_commit] | [nova-ime/nova-macos][gh_019] | **整句盲打，一次打对；偶尔打错，按一两个键就能改。**<br>Nova 输入法 macOS 版本地 GPT-2 整句输入，基于 Rime / 鼠须管<br> <https//github.com/nova-ime/nova-macos/releases/latest> |
-| ![100][gh_030_stars]<br>![6][gh_030_forks]<br>🎋 | ![gh_030_commit] | [Techince/weasel][gh_030] | **【小狼毫】输入法**<br>【小狼毫】Rime for Windows<br> <https//rime.im> |
-| ![31][gh_031_stars]<br>![1][gh_031_forks]<br>🎋 | ![gh_031_commit] | [tumuyan/Handwriting-for-Android][gh_031] | **Handwriting for Trime**<br>同文输入法的手写模块，也可以作为独立的手写输入法使用 |
-| ![25][gh_032_stars]<br>![4][gh_032_forks]<br>🎋 | ![gh_032_commit] | [tumuyan/trime-without-CMake][gh_032] | **TRIME安卓同文輸入法without CMake版 /Android-rime**<br>安卓同文輸入法without CMake版 /Android-rime。把项目需要编译的c代码替换为了预编译的so文件（文件提取自官方原版APK），从而降低了编译难度。<br> <http//osfans.github.io/trime/> |
-| ![6][gh_029_stars]<br>![0][gh_029_forks]<br>🎋 | ![gh_029_commit] | [rimeinn/zsh-rime][gh_029] | ㄓ rime for zsh shell<br> <https//asciinema.org/a/660633> |
-| ![430][gh_038_stars]<br>![0][gh_038_forks] | ![gh_038_commit]<br>🗃️ | [fcitx/fcitx-rime][gh_038] | Rime support for Fcitx |
+| ![680][gh_008_stars]<br>![25][gh_008_forks]<br>🎋 | ![gh_008_commit] | [fxliang/weasel][gh_008] | **小狼毫自用分支，不定期可能rebase reset force push**<br>【小狼毫】Rime for Windows<br> <https//rime.im> |
+| ![155][gh_021_stars]<br>![14][gh_021_forks]<br>🎋 | ![gh_021_commit] | [nova-ime/nova-windows][gh_021] | **整句盲打，一次打对；偶尔打错，按一两个键就能改。**<br>Nova 输入法 Windows 版本地 GPT-2 整句输入，基于 Rime / 小狼毫<br> <https//github.com/nova-ime/nova-windows/releases/latest> |
+| ![135][gh_016_stars]<br>![7][gh_016_forks]<br>🎋 | ![gh_016_commit] | [LEOYoon-Tsaw/squirrel][gh_016] | **爲物雖微情不淺**<br>【鼠鬚管】Rime for macOS<br> <https//rime.im> |
+| ![121][gh_020_stars]<br>![16][gh_020_forks]<br>🎋 | ![gh_020_commit] | [nova-ime/nova-macos][gh_020] | **整句盲打，一次打对；偶尔打错，按一两个键就能改。**<br>Nova 输入法 macOS 版本地 GPT-2 整句输入，基于 Rime / 鼠须管<br> <https//github.com/nova-ime/nova-macos/releases/latest> |
+| ![99][gh_031_stars]<br>![6][gh_031_forks]<br>🎋 | ![gh_031_commit] | [Techince/weasel][gh_031] | **【小狼毫】输入法**<br>【小狼毫】Rime for Windows<br> <https//rime.im> |
+| ![31][gh_032_stars]<br>![1][gh_032_forks]<br>🎋 | ![gh_032_commit] | [tumuyan/Handwriting-for-Android][gh_032] | **Handwriting for Trime**<br>同文输入法的手写模块，也可以作为独立的手写输入法使用 |
+| ![25][gh_033_stars]<br>![4][gh_033_forks]<br>🎋 | ![gh_033_commit] | [tumuyan/trime-without-CMake][gh_033] | **TRIME安卓同文輸入法without CMake版 /Android-rime**<br>安卓同文輸入法without CMake版 /Android-rime。把项目需要编译的c代码替换为了预编译的so文件（文件提取自官方原版APK），从而降低了编译难度。<br> <http//osfans.github.io/trime/> |
+| ![6][gh_030_stars]<br>![0][gh_030_forks]<br>🎋 | ![gh_030_commit] | [rimeinn/zsh-rime][gh_030] | ㄓ rime for zsh shell<br> <https//asciinema.org/a/660633> |
+| ![431][gh_038_stars]<br>![0][gh_038_forks] | ![gh_038_commit]<br>🗃️ | [fcitx/fcitx-rime][gh_038] | Rime support for Fcitx |
 | ![131][gh_041_stars]<br>![0][gh_041_forks] | ![gh_041_commit]<br>🗃️ | [stackia/XIME][gh_041] | XIME Input Method Editor - Yet another Rime Frontend for Mac OS X |
 | ![79][gh_039_stars]<br>![0][gh_039_forks] | ![gh_039_commit] | [lotem/rime-gits][gh_039] | Rime with Google Input Tools (not actively developed) |
 | ![2][gh_037_stars]<br>![0][gh_037_forks] | ![gh_037_commit] | [bczhc/rime-tui][gh_037] | TUI App for Rime |
@@ -77,21 +77,21 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![20570][gh_048_stars]<br>![1209][gh_048_forks] | ![gh_048_commit] | [iDvel/rime-ice][gh_048] | Rime 配置雾凇拼音 / 长期维护的简体词库<br> <https//dvel.me/posts/rime-ice/> |
-| ![5320][gh_042_stars]<br>![183][gh_042_forks] | ![gh_042_commit] | [amzxyz/rime-wanxiang][gh_042] | **重塑 Rime 生态，带来极致的输入体验。**<br>「万象拼音」把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。<br> <https//amzxyz.github.io/rime-wanxiang/> |
-| ![5055][gh_053_stars]<br>![320][gh_053_forks] | ![gh_053_commit] | [Mintimate/oh-my-rime][gh_053] | **一套快速初始化rime的模板方案，因为平时我使用`oh-my-zsh`，希望大家在用这个模板的时候，有种用`omz`的感觉；所以我给它取名叫`oh-my-rime`，你也可以叫它`薄荷输入法`，亦或者`Mint Input`。**<br>The Simple Config Template Of Rime By Mintimate.<br> <https//www.mintimate.cc> |
-| ![3895][gh_046_stars]<br>![188][gh_046_forks] | ![gh_046_commit] | [gaboolic/rime-frost][gh_046] | 白霜拼音蒹葭苍苍，白露为霜。白霜拼音使用高质量语料，进行分词，重新统计字频、词频，归一化，打造纯净、词频准确、智能的词库。白霜词库是目前rime方案下最好的开源词库，经评测准确性已经不输于商业输入法。在墨奇输入法内置，欢迎使用。<br> <https//github.com/gaboolic/moqi-im-windows> |
-| ![3526][gh_057_stars]<br>![297][gh_057_forks] | ![gh_057_commit] | [ssnhd/rime][gh_057] | **Rime 鼠须管（Squirrel）朙月拼音、小鹤双拼、自然码双拼配置详解**<br>Rime Squirrel 鼠须管配置文件（朙月拼音、小鹤双拼、自然码双拼） |
-| ![2005][gh_045_stars]<br>![135][gh_045_forks] | ![gh_045_commit] | [fkxxyz/rime-cloverpinyin][gh_045] | **four_leaf_clover四叶草拼音输入方案**<br>️四叶草拼音输入方案，做最好用的基于rime开源的简体拼音输入方案！<br> <https//www.fkxxyz.com/d/cloverpinyin/> |
-| ![1715][gh_051_stars]<br>![329][gh_051_forks] | ![gh_051_commit] | [KyleBing/rime-wubi86-jidian][gh_051] | **该库是 Rime 输入法一个 86 版极点五笔的输入配置方案，支持多平台（Windows、macOS、Linux、iOS、Android）**<br>86 五笔极点码表 for Rime，五笔输入法方案鼠须管、小狼毫、中州韵、仓、玫枫 |
-| ![1501][gh_058_stars]<br>![148][gh_058_forks] | ![gh_058_commit] | [wongdean/rime-settings][gh_058] | **Rime 鼠须管输入法傻瓜式配置指南**<br>接近原生的鼠须管 Rime 配置 |
-| ![1152][gh_056_stars]<br>![108][gh_056_forks] | ![gh_056_commit] | [SivanLaai/rime-pure][gh_056] | ** rime-pure手机 / PC 一站式 Rime 输入法配置**<br>基于 Rime（小狼毫 / 同文）的极简、优雅、好用的中英文输入方案整合包。 包含四叶草九宫格拼音 / 四叶草拼音 / 小鹤双拼 / 极品五笔 / QQ五笔 / 徐码 / 郑码 等主流方案。<br> <http//blog.laais.cn/posts/projects/rime/info/> |
-| ![1088][gh_047_stars]<br>![73][gh_047_forks] | ![gh_047_commit] | [gaboolic/rime-shuangpin-fuzhuma][gh_047] | **说明**<br>墨奇音形，打造最强双拼辅助码rime输入方案，让天下双拼用户人人用得上辅助码。基于雾凇-白霜词库，支持小鹤双拼、自然码双拼、搜狗双拼、微软双拼等多种双拼，辅助码支持墨奇码（原创拆分开源支持十万字）、自然码部首辅、小鹤音形（鹤形辅）等，支持双拼和辅助码之间排列组合，支持整句/字词输入。不认识的字可以笔画、部件拆字、仓颉码反查。支持aw、aj模式输入英文、日文，支持双拼并击输入、emoji、快符、日期、大写数字、计算器等高级功能。雾凇鹤/雾凇自然/墨奇码/墨奇音形<br> <https//moqiyinxing.chunqiujinjing.com/index> |
+| ![20703][gh_048_stars]<br>![1222][gh_048_forks] | ![gh_048_commit] | [iDvel/rime-ice][gh_048] | Rime 配置雾凇拼音 / 长期维护的简体词库<br> <https//dvel.me/posts/rime-ice/> |
+| ![5368][gh_042_stars]<br>![184][gh_042_forks] | ![gh_042_commit] | [amzxyz/rime-wanxiang][gh_042] | **重塑 Rime 生态，带来极致的输入体验。**<br>「万象拼音」把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。<br> <https//amzxyz.github.io/rime-wanxiang/> |
+| ![5064][gh_053_stars]<br>![320][gh_053_forks] | ![gh_053_commit] | [Mintimate/oh-my-rime][gh_053] | **一套快速初始化rime的模板方案，因为平时我使用`oh-my-zsh`，希望大家在用这个模板的时候，有种用`omz`的感觉；所以我给它取名叫`oh-my-rime`，你也可以叫它`薄荷输入法`，亦或者`Mint Input`。**<br>The Simple Config Template Of Rime By Mintimate.<br> <https//www.mintimate.cc> |
+| ![3909][gh_046_stars]<br>![187][gh_046_forks] | ![gh_046_commit] | [gaboolic/rime-frost][gh_046] | 白霜拼音蒹葭苍苍，白露为霜。白霜拼音使用高质量语料，进行分词，重新统计字频、词频，归一化，打造纯净、词频准确、智能的词库。白霜词库是目前rime方案下最好的开源词库，经评测准确性已经不输于商业输入法。在墨奇输入法内置，欢迎使用。<br> <https//github.com/gaboolic/moqi-im-windows> |
+| ![3528][gh_057_stars]<br>![297][gh_057_forks] | ![gh_057_commit] | [ssnhd/rime][gh_057] | **Rime 鼠须管（Squirrel）朙月拼音、小鹤双拼、自然码双拼配置详解**<br>Rime Squirrel 鼠须管配置文件（朙月拼音、小鹤双拼、自然码双拼） |
+| ![2004][gh_045_stars]<br>![135][gh_045_forks] | ![gh_045_commit] | [fkxxyz/rime-cloverpinyin][gh_045] | **four_leaf_clover四叶草拼音输入方案**<br>️四叶草拼音输入方案，做最好用的基于rime开源的简体拼音输入方案！<br> <https//www.fkxxyz.com/d/cloverpinyin/> |
+| ![1722][gh_051_stars]<br>![329][gh_051_forks] | ![gh_051_commit] | [KyleBing/rime-wubi86-jidian][gh_051] | **该库是 Rime 输入法一个 86 版极点五笔的输入配置方案，支持多平台（Windows、macOS、Linux、iOS、Android）**<br>86 五笔极点码表 for Rime，五笔输入法方案鼠须管、小狼毫、中州韵、仓、玫枫 |
+| ![1501][gh_058_stars]<br>![147][gh_058_forks] | ![gh_058_commit] | [wongdean/rime-settings][gh_058] | **Rime 鼠须管输入法傻瓜式配置指南**<br>接近原生的鼠须管 Rime 配置 |
+| ![1156][gh_056_stars]<br>![109][gh_056_forks] | ![gh_056_commit] | [SivanLaai/rime-pure][gh_056] | ** rime-pure手机 / PC 一站式 Rime 输入法配置**<br>基于 Rime（小狼毫 / 同文）的极简、优雅、好用的中英文输入方案整合包。 包含四叶草九宫格拼音 / 四叶草拼音 / 小鹤双拼 / 极品五笔 / QQ五笔 / 徐码 / 郑码 等主流方案。<br> <http//blog.laais.cn/posts/projects/rime/info/> |
+| ![1087][gh_047_stars]<br>![73][gh_047_forks] | ![gh_047_commit] | [gaboolic/rime-shuangpin-fuzhuma][gh_047] | **说明**<br>墨奇音形，打造最强双拼辅助码rime输入方案，让天下双拼用户人人用得上辅助码。基于雾凇-白霜词库，支持小鹤双拼、自然码双拼、搜狗双拼、微软双拼等多种双拼，辅助码支持墨奇码（原创拆分开源支持十万字）、自然码部首辅、小鹤音形（鹤形辅）等，支持双拼和辅助码之间排列组合，支持整句/字词输入。不认识的字可以笔画、部件拆字、仓颉码反查。支持aw、aj模式输入英文、日文，支持双拼并击输入、emoji、快符、日期、大写数字、计算器等高级功能。雾凇鹤/雾凇自然/墨奇码/墨奇音形<br> <https//moqiyinxing.chunqiujinjing.com/index> |
 | ![458][gh_052_stars]<br>![38][gh_052_forks] | ![gh_052_commit] | [LufsX/rime][gh_052] | Rime（中州韵）全拼与双拼的自用配置方案 |
 | ![395][gh_043_stars]<br>![37][gh_043_forks] | ![gh_043_commit] | [Bambooin/rimerc][gh_043] | rimerc rimer's dictionary & config |
 | ![386][gh_044_stars]<br>![34][gh_044_forks] | ![gh_044_commit] | [boomker/rime-fast-xhup][gh_044] | **Rime 输入法双拼加辅助码方案**<br>基于小鹤双拼加鹤形辅助码的 Rime 配置方案，内附多种特色功能词条置顶，强制删词，隐藏词条，词条降频，手动造词(中英)，全码唯一自动顶词上屏(单字和部分词)， 长词优先(成语短语简拼)，英文大小写多格式输入，中英自动加空格，上屏历史回溯，快捷启动与切换App应用，多格式日期星期时间输入，长期更新 800W 词库 |
-| ![376][gh_055_stars]<br>![30][gh_055_forks] | ![gh_055_commit] | [scukeqi/Wisdom-Weasel][gh_055] | 引入LLM增强输入体验的小狼毫输入法 / LLM-powered IME for Chinese text completion |
-| ![344][gh_054_stars]<br>![43][gh_054_forks] | ![gh_054_commit] | [rimeinn/rime-moran][gh_054] | **方案維護**<br>【魔然】自然碼 雙拼 + 輔助碼 Rime 配置 / 自然码 双拼 + 辅助码 Rime 配置<br> <https//moran.rimeinn.org> |
+| ![377][gh_055_stars]<br>![30][gh_055_forks] | ![gh_055_commit] | [scukeqi/Wisdom-Weasel][gh_055] | 引入LLM增强输入体验的小狼毫输入法 / LLM-powered IME for Chinese text completion |
+| ![346][gh_054_stars]<br>![43][gh_054_forks] | ![gh_054_commit] | [rimeinn/rime-moran][gh_054] | **方案維護**<br>【魔然】自然碼 雙拼 + 輔助碼 Rime 配置 / 自然码 双拼 + 辅助码 Rime 配置<br> <https//moran.rimeinn.org> |
 | ![264][gh_049_stars]<br>![43][gh_049_forks] | ![gh_049_commit] | [Iorest/rime-setting][gh_049] | ** Rime Setting - 极致输入体验配置**<br>rime 输入法配置<br> <https//iorest.github.io/rime-setting> |
 | ![111][gh_050_stars]<br>![12][gh_050_forks] | ![gh_050_commit] | [jacobax/trime-config][gh_050] | Make it easy to get ready for Rime! |
 | ![416][gh_059_stars]<br>![0][gh_059_forks] | ![gh_059_commit]<br>🗃️ | [scomper/Rime][gh_059] | 鼠须管配置 |
@@ -102,10 +102,10 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | --- | --- | --- | --- |
 | ![164][gh_098_stars]<br>![30][gh_098_forks] | ![gh_098_commit] | [placeless/squirrel_config][gh_098] | **安装**<br>Rime 鼠须管小鹤双拼配置 |
 | ![144][gh_062_stars]<br>![12][gh_062_forks] | ![gh_062_commit] | [ASC8384/myRime][gh_062] | 我的 Rime 配置，适用于朙月拼音／小鹤双拼／小狼毫 ／ibus / MacOS |
-| ![137][gh_067_stars]<br>![20][gh_067_forks] | ![gh_067_commit] | [chwt163/mytrime][gh_067] | **长按和上下滑动均可输出小字符号**<br>我的 rime 配置文件 & trime 同文输入法主题 |
-| ![117][gh_102_stars]<br>![8][gh_102_forks] | ![gh_102_commit] | [riverscn/rime-forge][gh_102] | 文正坊 - 中州韵 Rime 输入法私房菜 |
+| ![139][gh_067_stars]<br>![20][gh_067_forks] | ![gh_067_commit] | [chwt163/mytrime][gh_067] | **长按和上下滑动均可输出小字符号**<br>我的 rime 配置文件 & trime 同文输入法主题 |
+| ![117][gh_102_stars]<br>![7][gh_102_forks] | ![gh_102_commit] | [riverscn/rime-forge][gh_102] | 文正坊 - 中州韵 Rime 输入法私房菜 |
 | ![116][gh_114_stars]<br>![24][gh_114_forks] | ![gh_114_commit] | [vgist/RimeFiles][gh_114] | **Rime 配置**<br>Rime 词库及配置<br> <https//repo.or.cz/RimeFiles.git> |
-| ![108][gh_076_stars]<br>![8][gh_076_forks] | ![gh_076_commit] | [forfudan/yuhao-ime-release][gh_076] | **方案下載GitHub 發佈頁 ·**<br>宇浩繁简通打输入法·全汉字覆盖·四重注解·臺灣字形支持<br> <https//shurufa.app> |
+| ![108][gh_076_stars]<br>![9][gh_076_forks] | ![gh_076_commit] | [forfudan/yuhao-ime-release][gh_076] | **方案下載GitHub 發佈頁 ·**<br>宇浩繁简通打输入法·全汉字覆盖·四重注解·臺灣字形支持<br> <https//shurufa.app> |
 | ![108][gh_094_stars]<br>![7][gh_094_forks] | ![gh_094_commit] | [Lucius-Wang/rime-config][gh_094] | **词库安装使用步骤**<br>提供MacOS下Rime配置，支持中英文混合输入、最大化还原Mac原生输入法样式 |
 | ![80][gh_099_stars]<br>![8][gh_099_forks] | ![gh_099_commit] | [Ponpon55837/Squirrel][gh_099] | **Mac鼠鬚管洋蔥純注音安裝跟編輯**<br>鼠鬚管洋蔥純注音版簡化安裝與外觀設計 |
 | ![75][gh_103_stars]<br>![1][gh_103_forks] | ![gh_103_commit] | [rwerplus/rime][gh_103] | Rime（中州韵）集成小鹤音形、飞鹤快拼、小鹤双拼（包含繁體）、小鹤音形连打、虎码、等支持<br> <https//lu-mk-docs.vercel.app/develop/我的Rime 配置.html> |
@@ -119,7 +119,7 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![36][gh_077_stars]<br>![1][gh_077_forks] | ![gh_077_commit] | [fxliang/weasel_config][gh_077] | my weasel configs |
 | ![29][gh_118_stars]<br>![4][gh_118_forks] | ![gh_118_commit] | [yanyingwang/rime_custom][gh_118] | 自定义化的Rime输入法以及输入方案和词库 |
 | ![28][gh_081_stars]<br>![8][gh_081_forks] | ![gh_081_commit] | [henices/rime][gh_081] | rime 输入法配置 |
-| ![21][gh_083_stars]<br>![1][gh_083_forks] | ![gh_083_commit] | [impishian/rime-ice-ziranma-zhengma-huma][gh_083] | **输入法组合图示**<br>【自然/虎形 输入法组合】1.以雾凇拼音为基础，增加一些搜狗词库，总计约220万词，自定义短语辅码方案，对候选字词的多种二次筛选方案。2.增加带双辅码的自然码。3.以不知郑码为基础，增加 CJK-E 的字。4.增加虎码 CJK-I 官方单字、字词、8105单字。 |
+| ![22][gh_083_stars]<br>![1][gh_083_forks] | ![gh_083_commit] | [impishian/rime-ice-ziranma-zhengma-huma][gh_083] | **输入法组合图示**<br>【自然/虎形 输入法组合】1.以雾凇拼音为基础，增加一些搜狗词库，总计约220万词，自定义短语辅码方案，对候选字词的多种二次筛选方案。2.增加带双辅码的自然码。3.以不知郑码为基础，增加 CJK-E 的字。4.增加虎码 CJK-I 官方单字、字词、8105单字。 |
 | ![21][gh_121_stars]<br>![0][gh_121_forks] | ![gh_121_commit] | [yuanz-12/wanxiang_yoemin][gh_121] | Rime鸢鸣万象输入方案通过缝合、重写自己曾经用过的方案改造而来的普适性较低的自用Rime方案。 |
 | ![20][gh_065_stars]<br>![21][gh_065_forks] | ![gh_065_commit] | [calfzhou/dotfiles][gh_065] | **Lots of Configurations**<br>Configuration files for kinds of tools and systems |
 | ![17][gh_119_stars]<br>![9][gh_119_forks] | ![gh_119_commit] | [yaocccc/rime][gh_119] | **RIME 配置**<br>RIME方案 FOR 小鹤双拼、二笔辅助码、emoji混输、中英混输 |
@@ -157,7 +157,7 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![1][gh_109_stars]<br>![0][gh_109_forks] | ![gh_109_commit] | [Sorosliu1029/rime-conf][gh_109] | **我的小鶴雙拼客製化方案**<br>pencil2 my rime confs<br> <https//rime.im> |
 | ![1][gh_095_stars]<br>![0][gh_095_forks] | ![gh_095_commit] | [MISTER-CHAN/rime-user-dir][gh_095] | My custom schemas and scripts of RIME. |
 | ![0][gh_069_stars]<br>![4][gh_069_forks] | ![gh_069_commit] | [deepin-community/rime-wanxiang][gh_069] | -- |
-| ![0][gh_093_stars]<br>![0][gh_093_forks] | ![gh_093_commit] | [lotem/rime-config][gh_093] | -- |
+| ![0][gh_093_stars]<br>![0][gh_093_forks] | ![gh_093_commit] | [lotem/my-rime][gh_093] | -- |
 | ![0][gh_090_stars]<br>![0][gh_090_forks] | ![gh_090_commit] | [lanfeng2004/HyperRime][gh_090] | **HyperRime 鹤翼双拼**<br>鹤翼双拼 - 融合万象/雾凇/薄荷的个人 Rime 输入方案 |
 | ![0][gh_078_stars]<br>![0][gh_078_forks] | ![gh_078_commit] | [gkzhb/rime.d][gh_078] | **Rime 配置**<br>rime 小鹤双拼配置 |
 | ![0][gh_068_stars]<br>![0][gh_068_forks] | ![gh_068_commit] | [cvuuhk/dotfiles][gh_068] | 【目录 local/share/fcitx5/rime】 |
@@ -180,14 +180,14 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![2070][gh_132_stars]<br>![50][gh_132_forks] | ![gh_132_commit] | [amzxyz/rime-wanxiang-data][gh_132] | **重磅发布基于48GB超大规模语料的RIME中文语法模型与词库构建**<br>万象拼音数据与工具中心 简繁扩展词库/声调编码/声调标注工具链/万象更新工具链/Rime语法模型<br> <https//amzxyz.github.io/rime-wanxiang/> |
-| ![597][gh_141_stars]<br>![46][gh_141_forks] | ![gh_141_commit] | [rime-aca/dictionaries][gh_141] | **Rime 擴充詞庫**<br>Rime詞庫<br> <https//bintray.com/rime-aca/dictionaries/luna_pinyin.dict/> |
-| ![512][gh_137_stars]<br>![57][gh_137_forks] | ![gh_137_commit] | [Iorest/rime-dict][gh_137] | **Rime 增强词库集合 (Extended Dictionary)**<br>RIME 词库增强<br> <https//iorest.github.io/rime-dict/> |
+| ![2091][gh_132_stars]<br>![50][gh_132_forks] | ![gh_132_commit] | [amzxyz/rime-wanxiang-data][gh_132] | **重磅发布基于48GB超大规模语料的RIME中文语法模型与词库构建**<br>万象拼音数据与工具中心 简繁扩展词库/声调编码/声调标注工具链/万象更新工具链/Rime语法模型<br> <https//amzxyz.github.io/rime-wanxiang/> |
+| ![599][gh_141_stars]<br>![46][gh_141_forks] | ![gh_141_commit] | [rime-aca/dictionaries][gh_141] | **Rime 擴充詞庫**<br>Rime詞庫<br> <https//bintray.com/rime-aca/dictionaries/luna_pinyin.dict/> |
+| ![513][gh_137_stars]<br>![57][gh_137_forks] | ![gh_137_commit] | [Iorest/rime-dict][gh_137] | **Rime 增强词库集合 (Extended Dictionary)**<br>RIME 词库增强<br> <https//iorest.github.io/rime-dict/> |
 | ![231][gh_136_stars]<br>![10][gh_136_forks] | ![gh_136_commit] | [Chernfalin/SuperRimeDict][gh_136] | SuperRime拓展词库 for 朙月拼音&Win10拼音版(700万词-含BetterRime) |
-| ![100][gh_140_stars]<br>![8][gh_140_forks] | ![gh_140_commit] | [lotem/rime-octagram-data][gh_140] | 八股文（語法） |
+| ![101][gh_140_stars]<br>![8][gh_140_forks] | ![gh_140_commit] | [lotem/rime-octagram-data][gh_140] | 八股文（語法） |
 | ![97][gh_135_stars]<br>![13][gh_135_forks] | ![gh_135_commit] | [Chernfalin/better-rime-dict][gh_135] | BetterRime词库增强包，贴吧http//tieba.baidu.com/p/4125987751 |
 | ![78][gh_143_stars]<br>![20][gh_143_forks] | ![gh_143_commit] | [rime/rime-essay][gh_143] | 【八股文】Essay - the shared vocabulary and language model |
-| ![60][gh_134_stars]<br>![4][gh_134_forks] | ![gh_134_commit] | [blackteahamburger/fcitx5-pinyin-sougou-dict][gh_134] | **Sougou Pinyin dictionary for Fcitx5 and RIME.**<br>Sougou Pinyin dictionary for Fcitx5 and RIME |
+| ![61][gh_134_stars]<br>![4][gh_134_forks] | ![gh_134_commit] | [blackteahamburger/fcitx5-pinyin-sougou-dict][gh_134] | **Sougou Pinyin dictionary for Fcitx5 and RIME.**<br>Sougou Pinyin dictionary for Fcitx5 and RIME |
 | ![39][gh_146_stars]<br>![5][gh_146_forks] | ![gh_146_commit] | [sinkerine/rime-sogou-dictionaries][gh_146] | **Introduction**<br>Rime 朙月拼音方案的扩充搜狗词库 |
 | ![27][gh_144_stars]<br>![3][gh_144_forks] | ![gh_144_commit] | [rime/rime-essay-simp][gh_144] | 简化字八股文 |
 | ![17][gh_130_stars]<br>![3][gh_130_forks] | ![gh_130_commit] | [AlanVane/fcitx5-rime-dict][gh_130] | **雾凇拼音** |
@@ -208,38 +208,38 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![10625][gh_161_stars]<br>![722][gh_161_forks] | ![gh_161_commit] | [studyzy/imewlconverter][gh_161] | **一款输入法词库转换软件，支持 58 种词库格式（56 种可导入、49 种可导出）**<br>”深蓝词库转换“ 一款开源免费的输入法词库转换程序 |
+| ![10651][gh_161_stars]<br>![721][gh_161_forks] | ![gh_161_commit] | [studyzy/imewlconverter][gh_161] | **一款输入法词库转换软件，支持 58 种词库格式（56 种可导入、49 种可导出）**<br>”深蓝词库转换“ 一款开源免费的输入法词库转换程序 |
 | ![239][gh_157_stars]<br>![30][gh_157_forks] | ![gh_157_commit] | [lewangdev/scel2txt][gh_157] | 搜狗细胞词库转鼠须管（Rime）词库 |
 | ![192][gh_159_stars]<br>![15][gh_159_forks] | ![gh_159_commit] | [nopdan/rose][gh_159] | **多种输入法词库格式互相转换，支持拼音、五笔、纯词组。**<br>输入法用户词库转换工具 / Input Method User Dictionary Converter. |
-| ![24][gh_163_stars]<br>![2][gh_163_forks] | ![gh_163_commit] | [velviagris/rime_to_gboard][gh_163] | 将 Rime userdb.txt 转换为 Gboard PersonalDictionary.zip 格式, 便于将词库导入 Gboard. |
+| ![23][gh_163_stars]<br>![2][gh_163_forks] | ![gh_163_commit] | [velviagris/rime_to_gboard][gh_163] | 将 Rime userdb.txt 转换为 Gboard PersonalDictionary.zip 格式, 便于将词库导入 Gboard. |
 | ![8][gh_155_stars]<br>![2][gh_155_forks] | ![gh_155_commit] | [crazywhalecc/rime-dict-creator][gh_155] | 一个简单的可以快速根据纯文本创建 Rime 输入法词库的转换脚本 |
 | ![4][gh_162_stars]<br>![1][gh_162_forks] | ![gh_162_commit] | [TimoLin/text2dict-rime][gh_162] | 一个可以根据中文文档生成Rime自定义词库的Python工具 |
 | ![3][gh_153_stars]<br>![0][gh_153_forks] | ![gh_153_commit] | [bryan824/scel2rime][gh_153] | **Usage**<br>A tool to convert sogou scel file into rime yaml file. |
 | ![1][gh_158_stars]<br>![0][gh_158_forks] | ![gh_158_commit] | [nk2028/rime-utils-python][gh_158] | Utilities for parsing Rime dictionaries<br> <https//pypi.org/project/rime-utils/> |
 | ![1][gh_154_stars]<br>![0][gh_154_forks] | ![gh_154_commit] | [Cassius0924/Scel2Rime][gh_154] | **搜狗拼音和QQ拼音的词库解析Sogou Dictionary Analysis**<br>自动下载词库并转成yaml格式，自动部署Rime |
 | ![0][gh_156_stars]<br>![0][gh_156_forks] | ![gh_156_commit] | [kenchou/rime-dict-utils][gh_156] | Utilities for Rime Dictionary File. |
-| ![465][gh_160_stars]<br>![7][gh_160_forks]<br>🎋 | ![gh_160_commit] | [outloudvi/mw2fcitx][gh_160] | Fcitx 5 pinyin dictionary generator for MediaWiki instances. (Releases for dict of zh.moegirl.org.cn / Check release list for latest releases) |
+| ![466][gh_160_stars]<br>![7][gh_160_forks]<br>🎋 | ![gh_160_commit] | [outloudvi/mw2fcitx][gh_160] | Fcitx 5 pinyin dictionary generator for MediaWiki instances. (Releases for dict of zh.moegirl.org.cn / Check release list for latest releases) |
 | ![1][gh_164_stars]<br>![1][gh_164_forks]<br>🎋 | ![gh_164_commit] | [whitewatercn/rimetool][gh_164] | **Rimetools**<br>一些rime使用工具<br> <https//pypi.org/project/rimetool> |
 
 ### 配置管理扩展工具
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![1975][gh_190_stars]<br>![172][gh_190_forks] | ![gh_190_commit] | [rime/plum][gh_190] | 東風破 /plum/ Rime configuration manager and input schema repository |
-| ![372][gh_194_stars]<br>![5][gh_194_forks] | ![gh_194_commit] | [yanhuacuo/rimetool][gh_194] | 中州韵助手（重构版） |
-| ![320][gh_181_stars]<br>![38][gh_181_forks] | ![gh_181_commit] | [magenta-maple/wubi-dict-editor][gh_181] | **一个管理 Rime 五笔词库的工具**<br>五笔码表助手 for Rime ( Windows、macOS、Ubuntu ) 基于 electron |
+| ![1979][gh_190_stars]<br>![171][gh_190_forks] | ![gh_190_commit] | [rime/plum][gh_190] | 東風破 /plum/ Rime configuration manager and input schema repository |
+| ![374][gh_194_stars]<br>![5][gh_194_forks] | ![gh_194_commit] | [yanhuacuo/rimetool][gh_194] | 中州韵助手（重构版） |
+| ![321][gh_181_stars]<br>![38][gh_181_forks] | ![gh_181_commit] | [magenta-maple/wubi-dict-editor][gh_181] | **一个管理 Rime 五笔词库的工具**<br>五笔码表助手 for Rime ( Windows、macOS、Ubuntu ) 基于 electron |
 | ![309][gh_193_stars]<br>![19][gh_193_forks] | ![gh_193_commit] | [wlh320/rime-ls][gh_193] | A language server that provides input method functionality using librime 通过 LSP 代码补全使用 Rime 输入法 |
-| ![168][gh_189_stars]<br>![11][gh_189_forks] | ![gh_189_commit] | [qzly/RimeControl][gh_189] | 【小狼毫 Weasel的基本配置工具（Windows）】 |
+| ![169][gh_189_stars]<br>![11][gh_189_forks] | ![gh_189_commit] | [qzly/RimeControl][gh_189] | 【小狼毫 Weasel的基本配置工具（Windows）】 |
 | ![115][gh_175_stars]<br>![20][gh_175_forks] | ![gh_175_commit] | [HowcanoeWang/rime-lua-aux-code][gh_175] | RIME输入法辅助码音形分离插件 |
 | ![83][gh_167_stars]<br>![2][gh_167_forks] | ![gh_167_commit] | [ca-x/rime-wanxiang-updater][gh_167] | **Rime 万象输入法更新工具**<br>一个基于go的万象输入法更新和部署器 |
 | ![77][gh_166_stars]<br>![4][gh_166_forks] | ![gh_166_commit] | [BlindingDark/rime-lua-select-character][gh_166] | Rime / 以词定字 |
 | ![73][gh_172_stars]<br>![19][gh_172_forks] | ![gh_172_commit] | [emacs-rime/liberime][gh_172] | A emacs dynamic module provide librime bindings for emacs |
-| ![56][gh_187_stars]<br>![2][gh_187_forks] | ![gh_187_commit] | [neolee/sct][gh_187] | **Squirrel Configuration Tool (SCT)**<br>A native macOS GUI application for configuring the Squirrel input method |
-| ![51][gh_168_stars]<br>![5][gh_168_forks] | ![gh_168_commit] | [ca-x/snout][gh_168] | **English**<br>Rime 输入法初始化与更新工具 - 支持万象/雾凇/白霜/薄荷方案 |
-| ![48][gh_192_stars]<br>![9][gh_192_forks] | ![gh_192_commit] | [tuberry/ibus-tweaker][gh_192] | GNOME Shell extension to tweak IBus font, input mode, clipboard history, etc. |
+| ![55][gh_187_stars]<br>![2][gh_187_forks] | ![gh_187_commit] | [neolee/sct][gh_187] | **Squirrel Configuration Tool (SCT)**<br>A native macOS GUI application for configuring the Squirrel input method |
+| ![53][gh_168_stars]<br>![5][gh_168_forks] | ![gh_168_commit] | [ca-x/snout][gh_168] | **English**<br>Rime 输入法初始化与更新工具 - 支持万象/雾凇/白霜/薄荷方案 |
+| ![49][gh_192_stars]<br>![9][gh_192_forks] | ![gh_192_commit] | [tuberry/ibus-tweaker][gh_192] | GNOME Shell extension to tweak IBus font, input mode, clipboard history, etc. |
 | ![44][gh_177_stars]<br>![5][gh_177_forks] | ![gh_177_commit] | [JACKCHAN000/Rime-Lua-GoogleTranslate][gh_177] | GoogleTranslate Lua Plug-in in Rime輸入法 |
 | ![35][gh_182_stars]<br>![2][gh_182_forks] | ![gh_182_commit] | [MapoMagpie/rimedm][gh_182] | **Rime Dict Manager**<br>非常轻松地维护你的Rime码表 |
-| ![32][gh_185_stars]<br>![1][gh_185_forks] | ![gh_185_commit] | [Mintimate/oh-my-rime-cli][gh_185] | **Oh My Rime · OMR**<br>oh-my-rime-cli 是一个用于 Rime 输入法更新和管理薄荷配置的命令行工具，支持多平台（Windows、macOS、Linux）️，方便用户快速操作和定制 Rime 输入法环境 |
+| ![31][gh_185_stars]<br>![1][gh_185_forks] | ![gh_185_commit] | [Mintimate/oh-my-rime-cli][gh_185] | **用于更新和维护薄荷输入法 Oh-my-rime 配置的跨平台桌面工具与独立 CLI。**<br>oh-my-rime-cli 是一个用于 Rime 输入法更新和管理薄荷配置的命令行工具，支持多平台（Windows、macOS、Linux）️，方便用户快速操作和定制 Rime 输入法环境 |
 | ![23][gh_184_stars]<br>![2][gh_184_forks] | ![gh_184_commit] | [mengqi92/Rimebow][gh_184] | **元宝 Rimebow**<br>A Rime configuration assistant sit in VS Code to make life easier. |
 | ![21][gh_176_stars]<br>![12][gh_176_forks] | ![gh_176_commit] | [imfuxiao/HamsterInputSchemas][gh_176] | rime 输入方案整理 |
 | ![15][gh_191_stars]<br>![0][gh_191_forks] | ![gh_191_commit] | [Tsinswreng/rime-TswG][gh_191] | rime輸入法lua腳本及方案分享 |
@@ -249,10 +249,10 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![10][gh_170_stars]<br>![5][gh_170_forks] | ![gh_170_commit] | [Coloryr/RimeSharp][gh_170] | librime的C#托管层 |
 | ![8][gh_195_stars]<br>![2][gh_195_forks] | ![gh_195_commit] | [yanhuacuo/weasel-data][gh_195] | **小狼毫98五笔套件**<br>wubi98_for_weasel |
 | ![7][gh_169_stars]<br>![2][gh_169_forks] | ![gh_169_commit] | [CanCLID/rime-cantonese-schemes-editor][gh_169] | **℞** `CanCLID/rime-cantonese-schemes-editor`<br>粵語分歧拼音系統排版工具 |
+| ![6][gh_179_stars]<br>![3][gh_179_forks] | ![gh_179_commit] | [lotem/rime-cli][gh_179] | -- |
 | ![6][gh_178_stars]<br>![1][gh_178_forks] | ![gh_178_commit] | [KyleBing/wubi-dict-editor-web][gh_178] | **用到的技术**<br>五笔码表助手 web 版，五笔工具<br> <http//kylebing.cn/tools/wubi-dict-editor-web/> |
 | ![5][gh_183_stars]<br>![0][gh_183_forks] | ![gh_183_commit] | [marguerite/rime-plum-go][gh_183] | RIME's plum configuration manager in golang |
 | ![5][gh_165_stars]<br>![0][gh_165_forks] | ![gh_165_commit] | [baopaau/rime-pinyin-translating][gh_165] | **漢語拼音系統轉寫**<br>基於 Rime 拼寫運算的拼音互譯輸入方案，可以將漢語拼音轉譯爲注音符號等其他形式。 |
-| ![3][gh_179_stars]<br>![3][gh_179_forks] | ![gh_179_commit] | [lotem/rime-cli][gh_179] | -- |
 | ![3][gh_173_stars]<br>![0][gh_173_forks] | ![gh_173_commit] | [gaboolic/librime-bert-gram][gh_173] | **librime-bert-grammar**<br>为rime添加BERT模型支持 |
 | ![2][gh_171_stars]<br>![0][gh_171_forks] | ![gh_171_commit] | [dragonish/huma-rime-adder][gh_171] | **猛击虎码加词器**<br>基于虎码秃版方案的 Rime 加词器 |
 | ![0][gh_197_stars]<br>![0][gh_197_forks] | ![gh_197_commit] | [zishuzy/rime_userdb_merger][gh_197] | Rime-ice User Dictionary File Merge Tool |
@@ -266,17 +266,17 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![727][gh_206_stars]<br>![25][gh_206_forks] | ![gh_206_commit] | [hosxy/Fcitx5-Material-Color][gh_206] | 一款使用Material Design 配色的 fcitx5 皮肤，喜欢的话给个 star 吧 ヾ(≧へ≦)〃 |
-| ![698][gh_218_stars]<br>![31][gh_218_forks] | ![gh_218_commit] | [thep0y/fcitx5-themes-candlelight][gh_218] | fcitx5的简约风格皮肤——烛光。 |
-| ![309][gh_212_stars]<br>![3][gh_212_forks] | ![gh_212_commit] | [Reverier-Xu/Fluent-fcitx5][gh_212] | **Fluent theme for Fcitx5**<br>A Fluent-Design theme with blur effect and shadow for fcitx5. |
-| ![240][gh_216_stars]<br>![24][gh_216_forks] | ![gh_216_commit] | [sxqsfun/fcitx5-sogou-themes][gh_216] | 几款 极简风 搜狗皮肤转换的 fcitx5主题️️️ |
+| ![726][gh_206_stars]<br>![25][gh_206_forks] | ![gh_206_commit] | [hosxy/Fcitx5-Material-Color][gh_206] | 一款使用Material Design 配色的 fcitx5 皮肤，喜欢的话给个 star 吧 ヾ(≧へ≦)〃 |
+| ![702][gh_218_stars]<br>![31][gh_218_forks] | ![gh_218_commit] | [thep0y/fcitx5-themes-candlelight][gh_218] | fcitx5的简约风格皮肤——烛光。 |
+| ![310][gh_212_stars]<br>![3][gh_212_forks] | ![gh_212_commit] | [Reverier-Xu/Fluent-fcitx5][gh_212] | **Fluent theme for Fcitx5**<br>A Fluent-Design theme with blur effect and shadow for fcitx5. |
+| ![241][gh_216_stars]<br>![24][gh_216_forks] | ![gh_216_commit] | [sxqsfun/fcitx5-sogou-themes][gh_216] | 几款 极简风 搜狗皮肤转换的 fcitx5主题️️️ |
 | ![207][gh_219_stars]<br>![17][gh_219_forks] | ![gh_219_commit] | [tonyfettes/fcitx5-nord][gh_219] | Fcitx5 theme based on Nord color. |
-| ![152][gh_213_stars]<br>![10][gh_213_forks] | ![gh_213_commit] | [Reverier-Xu/Ori-fcitx5][gh_213] | **Ori theme for Fcitx5**<br>A simple theme with round corners for fcitx5. |
+| ![154][gh_213_stars]<br>![10][gh_213_forks] | ![gh_213_commit] | [Reverier-Xu/Ori-fcitx5][gh_213] | **Ori theme for Fcitx5**<br>A simple theme with round corners for fcitx5. |
 | ![131][gh_207_stars]<br>![17][gh_207_forks] | ![gh_207_commit] | [hrko/fcitx-skin-material][gh_207] | A Material Design-like skin for Fcitx. |
-| ![75][gh_208_stars]<br>![14][gh_208_forks] | ![gh_208_commit] | [luozikuan/kongshan-suying][gh_208] | **「空山素影」皮肤特点**<br>一款元书输入法皮肤 |
+| ![77][gh_208_stars]<br>![15][gh_208_forks] | ![gh_208_commit] | [luozikuan/kongshan-suying][gh_208] | **「空山素影」皮肤特点**<br>一款元书输入法皮肤 |
 | ![71][gh_211_stars]<br>![3][gh_211_forks] | ![gh_211_commit] | [puddinging/rime-skin][gh_211] | **Rime 鼠须管（Squirrel）皮肤效果**<br>Rime 鼠须管输入法皮肤效果展示 |
 | ![70][gh_209_stars]<br>![5][gh_209_forks] | ![gh_209_commit] | [Mintimate/RimeTheme][gh_209] | **Rime Theme**<br>The Theme Of Rime. |
-| ![56][gh_200_stars]<br>![0][gh_200_forks] | ![gh_200_commit] | [catppuccin/squirrel][gh_200] | **Previews**<br> Soothing pastel theme for Squirrel (Rime for MacOS) |
+| ![59][gh_200_stars]<br>![0][gh_200_forks] | ![gh_200_commit] | [catppuccin/squirrel][gh_200] | **Previews**<br> Soothing pastel theme for Squirrel (Rime for MacOS) |
 | ![23][gh_220_stars]<br>![3][gh_220_forks] | ![gh_220_commit] | [Vrchz/Psionics-Remix][gh_220] | Psionics theme for fcitx5 |
 | ![23][gh_221_stars]<br>![2][gh_221_forks] | ![gh_221_commit] | [Wenti-D/Astralwelkin][gh_221] | **这是什么？**<br>A dark Trime theme. 一个暗色系同文输入法主题。 |
 | ![16][gh_204_stars]<br>![1][gh_204_forks] | ![gh_204_commit] | [fcitx-contrib/fcitx5-theme-collection][gh_204] | **Fcitx5 theme collection**<br>Themes for fcitx5-macos. 小企鹅输入法主题集 |
@@ -314,10 +314,10 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | --- | --- | --- | --- |
 | ![239][gh_237_stars]<br>![6][gh_237_forks] | ![gh_237_commit] | [LEOYoon-Tsaw/Squirrel-Designer][gh_237] | **Preview Squirrel color scheme**<br>Squirrel Theme Simulator |
 | ![55][gh_241_stars]<br>![1][gh_241_forks] | ![gh_241_commit] | [rxhaol/easy-configs-rime][gh_241] | 小狼毫输入法设置 |
-| ![41][gh_243_stars]<br>![2][gh_243_forks] | ![gh_243_commit] | [wolfprince12/squirrel-Panel][gh_243] | **Squirrel Panel (English)**<br>鼠须管（Squirrel）macOS 输入法的第三方图形设置面板，由 Mr 大狼独立开发。 |
+| ![42][gh_243_stars]<br>![2][gh_243_forks] | ![gh_243_commit] | [wolfprince12/squirrel-Panel][gh_243] | **Squirrel Panel (English)**<br>鼠须管（Squirrel）macOS 输入法的第三方图形设置面板，由 Mr 大狼独立开发。 |
 | ![15][gh_235_stars]<br>![5][gh_235_forks] | ![gh_235_commit] | [fxliang/RimeSeeMe][gh_235] | fork自 https//github.com/nb5p/Rime-See-Me，增加细节功能，预览功能 |
 | ![11][gh_240_stars]<br>![1][gh_240_forks] | ![gh_240_commit] | [owlzou/weasel-theme-editor][gh_240] | 【小狼毫主题编辑器（Web）】 <https//owlzou.github.io/weasel-theme-editor/> |
-| ![10][gh_239_stars]<br>![0][gh_239_forks] | ![gh_239_commit] | [MiHjy12138/Rime-skin-overlay][gh_239] | **Rime 皮肤外挂器 (Rime Skin Overlay) v2.0.1**<br>小狼毫(Rime)输入法皮肤外挂版候选框旁显示图片，图形化配置，免Python，双击即用，不影响本体 |
+| ![11][gh_239_stars]<br>![0][gh_239_forks] | ![gh_239_commit] | [MiHjy12138/Rime-skin-overlay][gh_239] | **Rime 皮肤外挂器 (Rime Skin Overlay) v2.0.1**<br>小狼毫(Rime)输入法皮肤外挂版候选框旁显示图片，图形化配置，免Python，双击即用，不影响本体 |
 | ![7][gh_242_stars]<br>![0][gh_242_forks] | ![gh_242_commit] | [tom2almighty/rime-theme][gh_242] | **Rime 主题工坊**<br>可视化制作 Rime 输入法主题，预设多种配色，支持一键导入导出。<br> <https//tom2almighty.github.io/rime-theme/> |
 | ![4][gh_238_stars]<br>![0][gh_238_forks] | ![gh_238_commit] | [levelel/outwit-theme-designer][gh_238] | **本项目源自几维输入法（Outwit IME）的主题编辑器。它聚焦颜色定制与实时预览，预置了几维输入法官方主题库，并可导出符合 Rime / 几维输入法规范的 YAML 主题文件，方便分享与跨平台使用。**<br>几维输入法主题定制器，兼容 Rime |
 | ![0][gh_236_stars]<br>![0][gh_236_forks] | ![gh_236_commit] | [hantang/rime-theme][gh_236] | **RIME Themes**<br> <https//hantang.github.io/rime-theme/> |
@@ -333,18 +333,18 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![481][gh_278_stars]<br>![91][gh_278_forks] | ![gh_278_commit] | [rime/rime-double-pinyin][gh_278] | 雙拼輸入方案 |
-| ![333][gh_272_stars]<br>![27][gh_272_forks] | ![gh_272_commit] | [oniondelta/Onion_Rime_Files][gh_272] | 洋蔥電腦 Rime 方案（注音、雙拼、拼音） |
-| ![293][gh_279_stars]<br>![43][gh_279_forks] | ![gh_279_commit] | [rime/rime-luna-pinyin][gh_279] | 【朙月拼音】輸入方案 |
-| ![185][gh_280_stars]<br>![46][gh_280_forks] | ![gh_280_commit] | [rime/rime-pinyin-simp][gh_280] | **袖珍简化字拼音**<br>【袖珍簡化字拼音】輸入方案 |
-| ![177][gh_259_stars]<br>![25][gh_259_forks] | ![gh_259_commit] | [functoreality/rime-flypy-zrmfast][gh_259] | **Rime 输入法双拼加辅助码方案**<br>打字不翻页——Rime 输入法 双拼+辅助码方案 |
-| ![168][gh_282_stars]<br>![31][gh_282_forks] | ![gh_282_commit] | [rime/rime-terra-pinyin][gh_282] | 【地球拼音】輸入方案 |
-| ![103][gh_265_stars]<br>![4][gh_265_forks] | ![gh_265_commit] | [imper0502/rime-double-bopomo][gh_265] | **雙碼注音輸入法**<br>Double bopomo(ẑù-yīn), A Chinese Input Method for Taiwanese, ẑù-yīn users.雙碼注音，給注音使用者的雙拼輸入法。不需要額外學習漢語拼音。如果覺得不錯請幫我多多推廣宣傳。（繁體、中文、雙拼、輸入法、臺灣、正體） |
+| ![482][gh_278_stars]<br>![90][gh_278_forks] | ![gh_278_commit] | [rime/rime-double-pinyin][gh_278] | 雙拼輸入方案 |
+| ![334][gh_272_stars]<br>![27][gh_272_forks] | ![gh_272_commit] | [oniondelta/Onion_Rime_Files][gh_272] | 洋蔥電腦 Rime 方案（注音、雙拼、拼音） |
+| ![294][gh_279_stars]<br>![45][gh_279_forks] | ![gh_279_commit] | [rime/rime-luna-pinyin][gh_279] | 【朙月拼音】輸入方案 |
+| ![186][gh_280_stars]<br>![45][gh_280_forks] | ![gh_280_commit] | [rime/rime-pinyin-simp][gh_280] | **袖珍简化字拼音**<br>【袖珍簡化字拼音】輸入方案 |
+| ![178][gh_259_stars]<br>![25][gh_259_forks] | ![gh_259_commit] | [functoreality/rime-flypy-zrmfast][gh_259] | **Rime 输入法双拼加辅助码方案**<br>打字不翻页——Rime 输入法 双拼+辅助码方案 |
+| ![168][gh_282_stars]<br>![32][gh_282_forks] | ![gh_282_commit] | [rime/rime-terra-pinyin][gh_282] | 【地球拼音】輸入方案 |
+| ![104][gh_265_stars]<br>![4][gh_265_forks] | ![gh_265_commit] | [imper0502/rime-double-bopomo][gh_265] | **雙碼注音輸入法**<br>Double bopomo(ẑù-yīn), A Chinese Input Method for Taiwanese, ẑù-yīn users.雙碼注音，給注音使用者的雙拼輸入法。不需要額外學習漢語拼音。如果覺得不錯請幫我多多推廣宣傳。（繁體、中文、雙拼、輸入法、臺灣、正體） |
 | ![69][gh_264_stars]<br>![2][gh_264_forks] | ![gh_264_commit] | [hosxy/rime-aurora-pinyin][gh_264] | 【极光拼音】输入方案 |
-| ![63][gh_283_stars]<br>![8][gh_283_forks] | ![gh_283_commit] | [rimeinn/rime-snow-pinyin][gh_283] | 【冰雪拼音】输入方案 |
+| ![62][gh_283_stars]<br>![8][gh_283_forks] | ![gh_283_commit] | [rimeinn/rime-snow-pinyin][gh_283] | 【冰雪拼音】输入方案 |
 | ![62][gh_249_stars]<br>![2][gh_249_forks] | ![gh_249_commit] | [andy0130tw/iridium-bpmf][gh_249] | **Iridium-Bopomofo**<br>銥 [Ir] 注音 — (又是一個) 基於 RIME、參酌其它注音輸入法習慣、符合臺灣使用習慣為規準的注音輸入方案。 |
 | ![60][gh_277_stars]<br>![16][gh_277_forks] | ![gh_277_commit] | [rime/rime-combo-pinyin][gh_277] | 【宮保拼音】輸入方案 |
-| ![54][gh_276_stars]<br>![9][gh_276_forks] | ![gh_276_commit] | [rime/rime-bopomofo][gh_276] | 注音輸入方案 |
+| ![55][gh_276_stars]<br>![9][gh_276_forks] | ![gh_276_commit] | [rime/rime-bopomofo][gh_276] | 注音輸入方案 |
 | ![53][gh_271_stars]<br>![3][gh_271_forks] | ![gh_271_commit] | [nk2028/rime-tupa][gh_271] | Rime TUPA input schema / rime 切韻拼音輸入方案 |
 | ![47][gh_273_stars]<br>![4][gh_273_forks] | ![gh_273_commit] | [oniondelta/Onion_Trime_Files][gh_273] | 洋蔥手機同文輸入法 Trime 方案（注音、雙拼、形碼） |
 | ![25][gh_270_stars]<br>![9][gh_270_forks] | ![gh_270_commit] | [maojunxyz/flypy-linux][gh_270] | flypy(小鹤双拼）hooked under fcitx-rime、ibus-rime、yong(小小输入法） Input Tool. |
@@ -400,29 +400,29 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![358][gh_353_stars]<br>![96][gh_353_forks] | ![gh_353_commit] | [rime/rime-wubi][gh_353] | 【五筆字型】輸入方案 |
+| ![360][gh_353_stars]<br>![96][gh_353_forks] | ![gh_353_commit] | [rime/rime-wubi][gh_353] | 【五筆字型】輸入方案 |
 | ![137][gh_364_stars]<br>![17][gh_364_forks] | ![gh_364_commit] | [xkinput/KeyTao][gh_364] | 星空键道6是星空系列输入法中的一款双拼音形码顶功中文输入法方案，「Rime键道」是该方案借助RIME开源输入平台的实现。<br> <https//keytao.vercel.app> |
-| ![107][gh_321_stars]<br>![11][gh_321_forks] | ![gh_321_commit] | [gaboolic/rime-wubi-sentence][gh_321] | **说明**<br>rime 墨奇版 五笔整句输入方案 / 虎码整句输入方案。墨奇五笔整句/墨奇虎码整句/基于墨奇音形和白霜词库<br> <https//github.com/gaboolic/rime-shuangpin-fuzhuma> |
-| ![103][gh_322_stars]<br>![27][gh_322_forks] | ![gh_322_commit] | [GuoBinyong/wubixinshiji][gh_322] | **1. 输入方案介绍**<br>这是一套Rime输入法的「新世纪五笔」输入方案集，并且支持自动匹配 emoji 表情；包含以下输入方案新世纪五笔、新世纪五笔·拼音、新世纪五笔·简入繁出 |
-| ![84][gh_341_stars]<br>![13][gh_341_forks] | ![gh_341_commit] | [myshiqiqi/rime-wubi][gh_341] | **写给热爱打字的你**<br>rime 五笔，86，98和新世纪 |
+| ![105][gh_321_stars]<br>![11][gh_321_forks] | ![gh_321_commit] | [gaboolic/rime-wubi-sentence][gh_321] | **说明**<br>rime 墨奇版 五笔整句输入方案 / 虎码整句输入方案。墨奇五笔整句/墨奇虎码整句/基于墨奇音形和白霜词库<br> <https//github.com/gaboolic/rime-shuangpin-fuzhuma> |
+| ![104][gh_322_stars]<br>![27][gh_322_forks] | ![gh_322_commit] | [GuoBinyong/wubixinshiji][gh_322] | **1. 输入方案介绍**<br>这是一套Rime输入法的「新世纪五笔」输入方案集，并且支持自动匹配 emoji 表情；包含以下输入方案新世纪五笔、新世纪五笔·拼音、新世纪五笔·简入繁出 |
+| ![87][gh_341_stars]<br>![13][gh_341_forks] | ![gh_341_commit] | [myshiqiqi/rime-wubi][gh_341] | **写给热爱打字的你**<br>rime 五笔，86，98和新世纪 |
 | ![81][gh_326_stars]<br>![14][gh_326_forks] | ![gh_326_commit] | [hugh7007/xmjd6-rere][gh_326] | **仓库说明** 本仓库 `xmjd6-rere` 是星猫键道6 的唯一仓库。<br>基于星空键道，拓展出来百万词库版本-星猫键道6 |
 | ![78][gh_334_stars]<br>![18][gh_334_forks] | ![gh_334_commit] | [LEOYoon-Tsaw/Cangjie6][gh_334] | **蒼頡檢字法〔Cangjie6〕**<br>蒼頡檢字法 |
 | ![72][gh_308_stars]<br>![9][gh_308_forks] | ![gh_308_commit] | [Ace-Who/rime-xuma][gh_308] | **Rime 徐码输入方案**<br>徐码／爾雅三重注解、双重反查、屏蔽词组、全码后置、顶功版本…… |
-| ![66][gh_365_stars]<br>![11][gh_365_forks] | ![gh_365_commit] | [yanhuacuo/98wubi][gh_365] | **中州韵98五笔简介**<br>具备码元提示功能的98五笔配置文件（for中州韵） |
+| ![67][gh_365_stars]<br>![11][gh_365_forks] | ![gh_365_commit] | [yanhuacuo/98wubi][gh_365] | **中州韵98五笔简介**<br>具备码元提示功能的98五笔配置文件（for中州韵） |
 | ![58][gh_350_stars]<br>![25][gh_350_forks] | ![gh_350_commit] | [rime/rime-cangjie][gh_350] | **倉頡輸入法**<br>【倉頡】輸入方案 |
 | ![47][gh_367_stars]<br>![3][gh_367_forks] | ![gh_367_commit] | [ywxt/rime-huma][gh_367] | 虎碼輸入方案，三重註解、字集切換、雙重反查、全碼後置…… |
 | ![43][gh_366_stars]<br>![6][gh_366_forks] | ![gh_366_commit] | [YQ-YSY/one-hand_Rime][gh_366] | **单手笔顺输入法 one-hand_Rime 3.1 版（开源免费软件）**<br>单手笔顺输入法（Rime版）Chinese stroke sequence (one hand) input method made with Rime |
-| ![40][gh_352_stars]<br>![16][gh_352_forks] | ![gh_352_commit] | [rime/rime-stroke][gh_352] | 五筆畫輸入方案 |
+| ![41][gh_352_stars]<br>![16][gh_352_forks] | ![gh_352_commit] | [rime/rime-stroke][gh_352] | 五筆畫輸入方案 |
 | ![40][gh_317_stars]<br>![9][gh_317_forks] | ![gh_317_commit] | [CNMan/rime-data][gh_317] | 新世纪五笔字型 for Rime<br> <https//06wb.github.io/> |
 | ![35][gh_344_stars]<br>![10][gh_344_forks] | ![gh_344_commit] | [networm/Rime][gh_344] | Rime 86五笔单字方案 for 鼠须管(macOS)、小狼毫(Windows)、中州韵(LinuxUbuntu) 五笔输入法<br> <https//networm.me/2022/08/07/rime-wubi86/> |
 | ![33][gh_359_stars]<br>![10][gh_359_forks] | ![gh_359_commit] | [thep0y/rime-98][gh_359] | **RIME 98 五笔** |
 | ![33][gh_339_stars]<br>![5][gh_339_forks] | ![gh_339_commit] | [LS-Hower/rime-wubi86-ext][gh_339] | （施工中）RIME 词库86 五笔 Unicode C 至 H 区汉字 |
-| ![30][gh_355_stars]<br>![6][gh_355_forks] | ![gh_355_commit] | [ryanwuson/rime-liur-ios][gh_355] | **iOS 元書輸入法 - 蝦米方案** |
+| ![32][gh_355_stars]<br>![6][gh_355_forks] | ![gh_355_commit] | [ryanwuson/rime-liur-ios][gh_355] | **iOS 元書輸入法 - 蝦米方案** |
 | ![27][gh_345_stars]<br>![5][gh_345_forks] | ![gh_345_commit] | [Openvingen/rime-zhengma][gh_345] | **RIME郑码（rime-zhengma） -- Zhengma input method**<br>用于Rime（中州韵输入法引擎）平台的郑码输入方案自定义码表.Zhengma for Rime input method。 |
+| ![24][gh_319_stars]<br>![4][gh_319_forks] | ![gh_319_commit] | [forfudan/xuma][gh_319] | Rime·尔雅徐码输入法·CJK全汉字拆分·三重注解<br> <https//zhuyuhao.com/xuma/> |
 | ![24][gh_336_stars]<br>![3][gh_336_forks] | ![gh_336_commit] | [lost-melody/rime-smyh][gh_336] | 吉旦餅亂序字根，三碼定長，延遲頂字。<br> <https//lost-melody.github.io/wafel> |
+| ![24][gh_340_stars]<br>![2][gh_340_forks] | ![gh_340_commit] | [lxgw/wubi86-super][gh_340] | 一款基于 RIME 的「王码五笔字型 86 版」单字输入方案，支持 Unicode 14.0 范围内 CJK 基本汉字区域至汉字扩展 G 区域超大字符集。 |
 | ![23][gh_349_stars]<br>![7][gh_349_forks] | ![gh_349_commit] | [rime/rime-array][gh_349] | **行列30**<br>【行列】輸入方案 |
-| ![23][gh_319_stars]<br>![4][gh_319_forks] | ![gh_319_commit] | [forfudan/xuma][gh_319] | Rime·尔雅徐码输入法·CJK全汉字拆分·三重注解<br> <https//zhuyuhao.com/xuma/> |
-| ![23][gh_340_stars]<br>![2][gh_340_forks] | ![gh_340_commit] | [lxgw/wubi86-super][gh_340] | 一款基于 RIME 的「王码五笔字型 86 版」单字输入方案，支持 Unicode 14.0 范围内 CJK 基本汉字区域至汉字扩展 G 区域超大字符集。 |
 | ![19][gh_348_stars]<br>![0][gh_348_forks] | ![gh_348_commit] | [raines1220/ghcm][gh_348] | **矧码实战教学(SM demystified)**<br>矧码 |
 | ![18][gh_310_stars]<br>![5][gh_310_forks] | ![gh_310_commit] | [allencch/wubiluna][gh_310] | **wubiluna 五笔朙月流**<br>Wubiluna is the input method combining Pinyin and Wubi86 using Rime |
 | ![18][gh_372_stars]<br>![0][gh_372_forks] | ![gh_372_commit] | [zongxinbo/rime-zong][gh_372] | RIME方案 (拼音、自然码、仓颉、郑码、四角号码和日语) |
@@ -431,7 +431,7 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![15][gh_371_stars]<br>![1][gh_371_forks] | ![gh_371_commit] | [zhmars/rime-wubi-simp][gh_371] | Rime 五笔简体词库 |
 | ![14][gh_313_stars]<br>![1][gh_313_forks] | ![gh_313_commit] | [arzyu/rime-wubi98][gh_313] | **五笔字型**<br>Rime 五笔 98 输入方案，文章https//arzyu.github.io/blog/posts/2019-12-27-rime-五笔-98-配置指南.html |
 | ![14][gh_363_stars]<br>![1][gh_363_forks] | ![gh_363_commit] | [X1aomu/rime-uggx][gh_363] | 一个用于 RIME 的郑码输入方案 |
-| ![13][gh_314_stars]<br>![4][gh_314_forks] | ![gh_314_commit] | [chen32768/zhengma_for_rime][gh_314] | **Rime郑码方案**<br>用于Rime输入法的郑码方案 |
+| ![13][gh_314_stars]<br>![5][gh_314_forks] | ![gh_314_commit] | [chen32768/zhengma_for_rime][gh_314] | **Rime郑码方案**<br>用于Rime输入法的郑码方案 |
 | ![13][gh_316_stars]<br>![2][gh_316_forks] | ![gh_316_commit] | [chiahsien/RimeDayi][gh_316] | 給中州韻輸入法用的大易字碼表 |
 | ![13][gh_368_stars]<br>![0][gh_368_forks] | ![gh_368_commit] | [ywxt/rime-sunman][gh_368] | 山人输入方案 |
 | ![11][gh_331_stars]<br>![9][gh_331_forks] | ![gh_331_commit] | [kingzcheung/rime-wubi][gh_331] | **该库是 Rime 输入法的一个 86版极点五笔的输入方案，支持多平台（Windows、macOS、Linux）。**<br>xime 默认的五笔方案拼音方案 |
@@ -483,12 +483,12 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![1][gh_382_stars]<br>![0][gh_382_forks] | ![gh_382_commit] | [jiqiangwubi/SuperWubiSchema][gh_382] | 极强五笔输入法 |
 | ![1][gh_378_stars]<br>![0][gh_378_forks] | ![gh_378_commit] | [dzyht/rime_xkyb][gh_378] | **欢迎加入大牛双拼&星空输入法**<br>星空一笔吅吅大山的星空一笔输入方案 for RIME |
 | ![1][gh_394_stars]<br>![0][gh_394_forks] | ![gh_394_commit] | [THMonster/rime-cjeb][gh_394] | rime输入法平台 纯净两笔 |
-| ![1][gh_391_stars]<br>![0][gh_391_forks] | ![gh_391_commit] | [Reniastyc/RIME_array30_ex][gh_391] | 經過鄙人修改的用於RIME的行列30輸入方案 |
 | ![0][gh_386_stars]<br>![0][gh_386_forks] | ![gh_386_commit] | [lotem/rime-guhuwubi][gh_386] | 孤狐五筆 Rime 輸入方案 |
 | ![0][gh_376_stars]<br>![0][gh_376_forks] | ![gh_376_commit] | [cmal/rime-conf][gh_376] | config for Rime input method |
 | ![0][gh_375_stars]<br>![0][gh_375_forks] | ![gh_375_commit] | [chengen12/rime-bingchanquanxi][gh_375] | 冰蟾全息码 |
 | ![0][gh_385_stars]<br>![0][gh_385_forks]<br>🎋 | ![gh_385_commit] | [lilydjwg/rime-wubi][gh_385] | 【五筆字型】輸入方案 |
 |  | 🩹 | ~~[tsaoshuang/Rime-tiger_code](https://github.com/tsaoshuang/Rime-tiger_code)~~ | -- |
+|  | 🩹 | ~~[Reniastyc/RIME_array30_ex](https://github.com/Reniastyc/RIME_array30_ex)~~ | -- |
 
 ### 音形混合方案
 
@@ -496,11 +496,11 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | --- | --- | --- | --- |
 | ![170][gh_412_stars]<br>![35][gh_412_forks] | ![gh_412_commit] | [mutoe/rime][gh_412] | **Rime double pinyin plus**<br>Rime 双拼 + 自然码辅码 + English 混输方案 |
 | ![144][gh_400_stars]<br>![13][gh_400_forks] | ![gh_400_commit] | [cubercsl/rime-flypy][gh_400] | 小鹤音形 Rime 挂接 / Fcitx5 码表 For Linux & Android |
-| ![132][gh_411_stars]<br>![11][gh_411_forks] | ![gh_411_commit] | [mirtlecn/rime-radical-pinyin][gh_411] | **RIME 部件拆字 / 拼音输入方案 & 辅码插件**<br>RIME 汉字部件拆字 / 全拼双拼输入方案。笔画、部首、音调反查辅码 lua。 |
-| ![117][gh_395_stars]<br>![30][gh_395_forks] | ![gh_395_commit] | [amorphobia/openfly][gh_395] | **开源小鹤**<br>词库开源的小鹤音形 Rime 配方<br> <https//git.io/openfly> |
-| ![76][gh_418_stars]<br>![3][gh_418_forks] | ![gh_418_commit] | [rimeinn/rime-JDhe][gh_418] | **Rime 输入法 「简单鹤」双拼辅助码方案**<br>简单鹤(乱序)+小鹤双拼+辅助码+虎码Rime 配置 |
-| ![64][gh_399_stars]<br>![7][gh_399_forks] | ![gh_399_commit] | [bigshans/rime-zrm][gh_399] | **rime-zrm 配置**<br>自然码＋辅码的 rime 配置方案，可以使用 ';' 应用辅码。 |
-| ![41][gh_415_stars]<br>![2][gh_415_forks] | ![gh_415_commit] | [pingshunhuangalex/rime-keydo][gh_415] | **键道·我流**<br>键指星海，道化万物。<br> <https//pingshunhuangalex.gitbook.io/rime-xkjd/> |
+| ![133][gh_411_stars]<br>![11][gh_411_forks] | ![gh_411_commit] | [mirtlecn/rime-radical-pinyin][gh_411] | **RIME 部件拆字 / 拼音输入方案 & 辅码插件**<br>RIME 汉字部件拆字 / 全拼双拼输入方案。笔画、部首、音调反查辅码 lua。 |
+| ![116][gh_395_stars]<br>![30][gh_395_forks] | ![gh_395_commit] | [amorphobia/openfly][gh_395] | **开源小鹤**<br>词库开源的小鹤音形 Rime 配方<br> <https//git.io/openfly> |
+| ![75][gh_418_stars]<br>![3][gh_418_forks] | ![gh_418_commit] | [rimeinn/rime-JDhe][gh_418] | **Rime 输入法 「简单鹤」双拼辅助码方案**<br>简单鹤(乱序)+小鹤双拼+辅助码+虎码Rime 配置 |
+| ![65][gh_399_stars]<br>![7][gh_399_forks] | ![gh_399_commit] | [bigshans/rime-zrm][gh_399] | **rime-zrm 配置**<br>自然码＋辅码的 rime 配置方案，可以使用 ';' 应用辅码。 |
+| ![41][gh_415_stars]<br>![1][gh_415_forks] | ![gh_415_commit] | [pingshunhuangalex/rime-keydo][gh_415] | **键道·我流**<br>键指星海，道化万物。<br> <https//pingshunhuangalex.gitbook.io/rime-xkjd/> |
 | ![37][gh_413_stars]<br>![6][gh_413_forks] | ![gh_413_commit] | [OscarXWei/hesingle][gh_413] | **小鹤音形·单字流/hesingle**<br>小鹤音形·单字流 |
 | ![36][gh_409_stars]<br>![1][gh_409_forks] | ![gh_409_commit] | [jqtmviyu/flypy][gh_409] | **小鹤音形 rime 配置**<br>小鹤音形/小鹤双拼/flypy/ rime 配置文件/清风输入法配置文件 |
 | ![36][gh_429_stars]<br>![0][gh_429_forks] | ![gh_429_commit] | [wzxmer/xkjd6-rime][gh_429] | **方案下载链接**<br>键道简易入门教程+星空键道拓展方案/方案已内置iosAPP仓输入法<br> <https//ymfe.gitbook.io/jd6> |
@@ -508,7 +508,7 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![33][gh_408_stars]<br>![6][gh_408_forks] | ![gh_408_commit] | [JeffChien/rime-flypyquick5][gh_408] | 小鶴雙拼的音碼+倉頡第五版速成的形碼的 Rime 繁體中文輸入方案。 |
 | ![28][gh_421_stars]<br>![2][gh_421_forks] | ![gh_421_commit] | [rimeinn/rime-zrlong][gh_421] | 自然龙 - 基于 Rime 的带调、双拼、音形输入方案<br> <https//rimeinn.github.io/rime-zrlong/> |
 | ![24][gh_428_stars]<br>![5][gh_428_forks] | ![gh_428_commit] | [wzxmer/rime-txjx][gh_428] | **浮生**<br>星空键道6拓展版天行键 |
-| ![21][gh_396_stars]<br>![6][gh_396_forks] | ![gh_396_commit] | [amorphobia/rime-jiandao][gh_396] | ️星空键道输入方案 |
+| ![20][gh_396_stars]<br>![6][gh_396_forks] | ![gh_396_commit] | [amorphobia/rime-jiandao][gh_396] | ️星空键道输入方案 |
 | ![12][gh_405_stars]<br>![0][gh_405_forks] | ![gh_405_commit] | [gkovacs/rime-td-pinyin-flypy-extra][gh_405] | **rime-td-pinyin-flypy-display**<br>小鹤双拼输入法（带声调） Input method for typing Chinese using Flypy Double Pinyin (Xiaohe Shuangpin) with Tones, for RIME |
 | ![10][gh_401_stars]<br>![0][gh_401_forks] | ![gh_401_commit] | [flappybriefs/pantsu-xkjd6alter][gh_401] | **pantsu-xkjd6alter（胖次键道-星空键道6•改），又名磨道，折磨版键道**<br>星空键道6的个人魔改版 |
 | ![10][gh_430_stars]<br>![0][gh_430_forks] | ![gh_430_commit] | [Yiklek/oh-my-rime][gh_430] | rime 输入法集合 |
@@ -530,7 +530,7 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![0][gh_406_stars]<br>![0][gh_406_forks] | ![gh_406_commit] | [hertz-hwang/ll][gh_406] | Rime-琉璃 |
 | ![12][gh_398_stars]<br>![1][gh_398_forks]<br>🎋 | ![gh_398_commit] | [archerindigo/rime-array][gh_398] | Array 30 Chinese input method on RIME input engine / RIME引擎上的行列30輸入方案 |
 | ![3][gh_422_stars]<br>![0][gh_422_forks]<br>🎋 | ![gh_422_commit] | [s5unty/xstr][gh_422] | 快码双拼输入法——基于超强快码的兼具字词(码表)和词句(双拼)的混输方案 |
-| ![281][gh_431_stars]<br>![0][gh_431_forks] | ![gh_431_commit] | [brglng/rime-xhup][gh_431] | Rime 小鹤双拼音形输入方案 |
+| ![280][gh_431_stars]<br>![0][gh_431_forks] | ![gh_431_commit] | [brglng/rime-xhup][gh_431] | Rime 小鹤双拼音形输入方案 |
 | ![172][gh_438_stars]<br>![0][gh_438_forks] | ![gh_438_commit] | [nlimpid/rime-hepy][gh_438] | 自用小鹤双拼rime配置 |
 | ![13][gh_436_stars]<br>![0][gh_436_forks] | ![gh_436_commit] | [liming2013/rime-flypy-xhup][gh_436] | rime平台下的小鹤双拼（加形）配置方案<br> <https//github.com/liming2013/rime-flypy-xhup> |
 | ![11][gh_437_stars]<br>![0][gh_437_forks] | ![gh_437_commit]<br>🗃️ | [maxchang3/rime-chaizi][gh_437] | **️DEPRECATED️**<br>Rime（中州韵）输入法通过「反查（reverse lookup）」功能实现拆字输入，避免导入词库在其他拼音出现 u 时的卡顿情况。同时可以查看拼音。 基于「 chaizi 」词库，修改自「两分输入法」。目前只针对汉语拼音（朙月拼音等）。 |
@@ -553,8 +553,8 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![703][gh_486_stars]<br>![77][gh_486_forks] | ![gh_486_commit] | [rime/rime-cantonese][gh_486] | **English / 官話**<br>Rime Cantonese input schema / 中州韻粵語拼音輸入方案<br> <https//jyutping.net> |
 | ![61][gh_488_stars]<br>![24][gh_488_forks] | ![gh_488_commit] | [rime/rime-jyutping][gh_488] | **Rime 粵語拼音**<br>粵拼輸入方案 |
 | ![60][gh_500_stars]<br>![7][gh_500_forks] | ![gh_500_commit] | [whyjz/rime-moetaigi][gh_500] | **rime-moetaigi 萌台語 基於萌典 API 的 RIME 臺語輸入法**<br>萌台語基於萌典 API 的 RIME 臺語輸入法，使用注音符號輕鬆輸入台語。 |
+| ![50][gh_480_stars]<br>![8][gh_480_forks] | ![gh_480_commit] | [NGLI/rime-wugniu_zaonhe][gh_480] | 上海吳語拼音輸入方案 · 上海吴语拼音输入方案 · Rime input schemas for Shanghai Dialects |
 | ![50][gh_477_stars]<br>![6][gh_477_forks] | ![gh_477_commit] | [NGLI/rime-wugniu_gninpou][gh_477] | 寧波閒話吳語拼音輸入方案 · 寧波話吳語拼音輸入方案 · A Rime input schema for Ningbo Dialect |
-| ![49][gh_480_stars]<br>![8][gh_480_forks] | ![gh_480_commit] | [NGLI/rime-wugniu_zaonhe][gh_480] | 上海吳語拼音輸入方案 · 上海吴语拼音输入方案 · Rime input schemas for Shanghai Dialects |
 | ![38][gh_446_stars]<br>![9][gh_446_forks] | ![gh_446_commit] | [biopolyhedron/rime-middle-chinese][gh_446] | 中古漢語（切韻音系）全拼及三拼 |
 | ![38][gh_489_stars]<br>![4][gh_489_forks] | ![gh_489_commit] | [rime/rime-middle-chinese][gh_489] | 中古漢語拼音輸入方案 |
 | ![37][gh_482_stars]<br>![10][gh_482_forks] | ![gh_482_commit] | [only3km/ciklinbekin][gh_482] | **平話字表 (閩東語‣福州話)**<br>電子化平話字音表｡ 戚林八音校注､ Dictionary of the Foochow Dialect｡ 校對中, 尚未完善, 請謹慎取用｡<br> <https//only3km.github.io/ciklinbekin> |
@@ -562,10 +562,10 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![29][gh_447_stars]<br>![5][gh_447_forks] | ![gh_447_commit] | [CanCLID/rime-cantonese-schemes][gh_447] | **我用緊邊種拼音系統？**<br>中州韻粵語拼音輸入法分歧拼音系統補丁 / For users of alternative Cantonese romanisation schemes |
 | ![27][gh_504_stars]<br>![5][gh_504_forks] | ![gh_504_commit] | [YuRen-tw/rime-taigi-tps][gh_504] | Taigi-TPS 台語方音輸入法（基於 RIME 引擎）<br> <https//github.com/YuRen-tw/rime-taigi-tps/wiki> |
 | ![26][gh_471_stars]<br>![3][gh_471_forks] | ![gh_471_commit] | [lotem/rime-zhung][gh_471] | Rime 中原官話輸入方案 |
-| ![25][gh_483_stars]<br>![2][gh_483_forks] | ![gh_483_commit] | [OpenTeochew/rime-teochew][gh_483] | **潮州話拍字方案（beta）**<br>潮州話拍字方案，包含漢字、白話字佮潮拼（Teochew Input Schema for Rime, including Chinese character, PUJ and DP），還支持普通話查詢、English 查詢等。 |
+| ![26][gh_483_stars]<br>![2][gh_483_forks] | ![gh_483_commit] | [OpenTeochew/rime-teochew][gh_483] | **潮州話拍字方案（beta）**<br>潮州話拍字方案，包含漢字、白話字佮潮拼（Teochew Input Schema for Rime, including Chinese character, PUJ and DP），還支持普通話查詢、English 查詢等。 |
 | ![23][gh_479_stars]<br>![4][gh_479_forks] | ![gh_479_commit] | [NGLI/rime-wugniu_soutseu][gh_479] | 蘇州吳語拼音輸入方案 · 苏州吴语拼音输入方案 · A Rime input schema for Suzhou Dialect |
-| ![21][gh_492_stars]<br>![2][gh_492_forks] | ![gh_492_commit] | [saeziae/rime_nguphing][gh_492] | **RIME 標準吳語方案**<br>Standardized Wu Language Method for RIME<br> <https//nguphing.estela.moe> |
-| ![21][gh_458_stars]<br>![1][gh_458_forks] | ![gh_458_commit] | [Hulenkius/RIME_OC_collections][gh_458] | RIME 上古漢語輸入方案集 |
+| ![22][gh_492_stars]<br>![2][gh_492_forks] | ![gh_492_commit] | [saeziae/rime_nguphing][gh_492] | **RIME 標準吳語方案**<br>Standardized Wu Language Method for RIME<br> <https//nguphing.estela.moe> |
+| ![22][gh_458_stars]<br>![1][gh_458_forks] | ![gh_458_commit] | [Hulenkius/RIME_OC_collections][gh_458] | RIME 上古漢語輸入方案集 |
 | ![17][gh_475_stars]<br>![2][gh_475_forks] | ![gh_475_commit] | [MrCorn0-0/jyutsp][gh_475] | **jyutsp - 基於rime的粵語雙拼方案**<br>基於rime的粵語雙拼方案 |
 | ![17][gh_494_stars]<br>![0][gh_494_forks] | ![gh_494_commit] | [shinzoqchiuq/rime-shanghainese][gh_494] | **上海話輸入方案（錢拼、滬二、法吳、NRSS）**<br>非吳拼上海話輸入方案 · 非吴拼上海话输入方案 |
 | ![16][gh_448_stars]<br>![5][gh_448_forks] | ![gh_448_commit] | [CanCLID/rime-loengfan][gh_448] | Loengfan (粵語兩分) is the Cantonese version of the Liang Fen input method |
@@ -620,13 +620,13 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![45][gh_528_stars]<br>![0][gh_528_forks] | ![gh_528_commit] | [rime-aca/schemata][gh_528] | Rime用戶自定義方案集 |
 | ![37][gh_537_stars]<br>![0][gh_537_forks] | ![gh_537_commit] | [yuanhao-chen-nyoeghau/rime-yahwe_zaonhe][gh_537] | **移至 moved to .**<br>吳語協會式上海話輸入法/吴语协会式上海话输入法以吳語協會式拼音爲基礎的 Rime 上海話輸入方案。 |
 | ![27][gh_530_stars]<br>![0][gh_530_forks] | ![gh_530_commit] | [rime/rime-wugniu][gh_530] | **吳語·上海話**<br>上海吳語輸入方案 |
-| ![9][gh_533_stars]<br>![0][gh_533_forks] | ![gh_533_commit] | [syndict/Syndict-Rime-Hakka-Input-Schema][gh_533] | **梅惠客家話 Rime 方案**<br>梅惠客家話輸入法（Rime 方案＋安卓“客文輸入法”）通用客拼拼寫、不打聲調，含客家話詞表、正字表、拼音方案。Meizhou–Huizhou Hakka input method (IME) for Rime / Trime, Hakka General Pinyin.<br> <https//www.syndict.com/shuru/> |
+| ![9][gh_533_stars]<br>![0][gh_533_forks] | ![gh_533_commit] | [syndict/Syndict-Rime-Hakka-Input-Method][gh_533] | **梅惠客家話 Rime 輸入方案**<br>梅惠客家話輸入法（Rime 方案＋安卓“客文輸入法”）通用客拼拼寫、不打聲調，含客家話詞表、正字表、拼音方案。Meizhou–Huizhou Hakka input method (IME) for Rime / Trime, Hakka General Pinyin.<br> <https//www.syndict.com/shuru/> |
 | ![9][gh_529_stars]<br>![0][gh_529_forks] | ![gh_529_commit] | [rime/rime-soutzoe][gh_529] | 蘇州吳語輸入方案 |
 | ![9][gh_535_stars]<br>![0][gh_535_forks] | ![gh_535_commit] | [Yaryou/HinghuaFactory][gh_535] | **莆仙话输入方案**<br>齐来写㑚莆仙话 zé-lih siâ nâh póu-seng-uā |
 | ![8][gh_513_stars]<br>![0][gh_513_forks] | ![gh_513_commit] | [femkerr/dieghe][gh_513] | 潮語 潮汕話 潮州話RIME輸入方案 |
 | ![7][gh_509_stars]<br>![0][gh_509_forks] | ![gh_509_commit] | [CanCLID/Jyutsoeng][gh_509] | **What is Jyutsoeng**<br>Jyutsoeng IME scheme based on RIME framework |
-| ![6][gh_512_stars]<br>![0][gh_512_forks] | ![gh_512_commit] | [cryptogun/gaulau_jyutping][gh_512] | **Intro 简介**<br>勾漏粤拼输入方案。 Gaulau Cantonese, a Cantonese subdialect input schema based on Jyutping romanisation system. |
 | ![5][gh_525_stars]<br>![0][gh_525_forks] | ![gh_525_commit] | [rime-aca/rime-jyutping-compact][gh_525] | **袖珍粵拼〔Jyutping Compact〕**<br>袖珍粵拼 |
+| ![5][gh_512_stars]<br>![0][gh_512_forks] | ![gh_512_commit] | [cryptogun/gaulau_jyutping][gh_512] | **Intro 简介**<br>勾漏粤拼输入方案。 Gaulau Cantonese, a Cantonese subdialect input schema based on Jyutping romanisation system. |
 | ![4][gh_521_stars]<br>![0][gh_521_forks] | ![gh_521_commit] | [Patricivs/lakyang][gh_521] | 【洛陽註音、中原官話洛陽方言】 |
 | ![3][gh_532_stars]<br>![0][gh_532_forks] | ![gh_532_commit] | [shinzoqchiuq/rime-yunciu][gh_532] | 永州官話輸入方案 · 永州官话输入方案 · A Rime input schema for Yongzhou Dialect |
 | ![3][gh_527_stars]<br>![0][gh_527_forks] | ![gh_527_commit] | [rime-aca/rime-nieh-ched][gh_527] | 爾切羅馬字 |
@@ -654,52 +654,52 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![417][gh_558_stars]<br>![33][gh_558_forks] | ![gh_558_commit] | [gkovacs/rime-japanese][gh_558] | 日语输入法 Input method for typing Japanese with RIME |
 | ![405][gh_555_stars]<br>![27][gh_555_forks] | ![gh_555_commit] | [BlindingDark/rime-easy-en][gh_555] | Rime / Easy English 英文输入法 |
 | ![216][gh_592_stars]<br>![4][gh_592_forks] | ![gh_592_commit] | [tumuyan/rime-pinyin-jap][gh_592] | **李さんの日本語入力方法/小李的日本语输入法(rime_pinyin_jap)**<br>李さんの日本語入力方法。一個Rime日語方案，完全忽略音読訓読，使用漢語拼音录入日語漢字字形，使用羅馬音録入仮名。適用於基本不懂日語並且無意深入学習，但是又有一定日語書写の人。 |
-| ![120][gh_579_stars]<br>![3][gh_579_forks] | ![gh_579_commit] | [rimeinn/rime-kagiroi][gh_579] | **概要**<br>Rimeフレームワークの日本語ローマ字入力設定 / Rime框架日语罗马字输入法配置 |
+| ![122][gh_579_stars]<br>![3][gh_579_forks] | ![gh_579_commit] | [rimeinn/rime-kagiroi][gh_579] | **概要**<br>Rimeフレームワークの日本語ローマ字入力設定 / Rime框架日语罗马字输入法配置 |
 | ![92][gh_586_stars]<br>![13][gh_586_forks] | ![gh_586_commit] | [sdadonkey/rime-english][gh_586] | **Rime English輸入方案**<br>Rime English在西文模式下實現英文單詞輸入<br> <https//github.com/sdadonkey/rime-english> |
 | ![79][gh_578_stars]<br>![15][gh_578_forks] | ![gh_578_commit] | [rime/rime-ipa][gh_578] | **國際音標 /IPA/**<br>IPA / 國際音標輸入方案 |
 | ![75][gh_572_stars]<br>![8][gh_572_forks] | ![gh_572_commit] | [nushu-script/rime-nushu][gh_572] | **女书输入法Nushu Input Method**<br>Nushu input method / 𛆁𛈬𛈬𛇈𛊡 / 女书输入法<br> <https//nushuscript.org/> |
 | ![59][gh_566_stars]<br>![4][gh_566_forks] | ![gh_566_commit] | [lazyfoxchan/rime-jaroomaji][gh_566] | Japanese rōmaji input schema for Rime IME |
-| ![53][gh_547_stars]<br>![9][gh_547_forks] | ![gh_547_commit] | [biopolyhedron/rime-jap-poly][gh_547] | poly日文 |
+| ![53][gh_547_stars]<br>![10][gh_547_forks] | ![gh_547_commit] | [biopolyhedron/rime-jap-poly][gh_547] | poly日文 |
 | ![44][gh_588_stars]<br>![3][gh_588_forks] | ![gh_588_commit] | [sgalal/rime-kunyomi][gh_588] | Input Chinese words by Japanese Kunyomi with Rime / Rimeとともに中国語単語を日本語訓読みで入力 |
 | ![38][gh_590_stars]<br>![1][gh_590_forks] | ![gh_590_commit] | [shewer/rime-english][gh_590] | **Rime English輸入方案** |
 | ![36][gh_556_stars]<br>![2][gh_556_forks] | ![gh_556_commit] | [einverne/rime-hangul][gh_556] | **Rime 韩语输入方案**<br>Rime Korean Schema<br> <https//blog.einverne.info/post/2019/08/rime-korean-japanese-input-method.html> |
 | ![26][gh_571_stars]<br>![4][gh_571_forks] | ![gh_571_commit] | [momijineko/Rime-KappaJP][gh_571] | Kappa Japanese Wubi Input Scheme for Rime - Rime 河童日本語五筆字型入力方法 / 漢字直接入力 |
-| ![25][gh_549_stars]<br>![2][gh_549_forks] | ![gh_549_commit] | [biopolyhedron/rime-latin-international][gh_549] | Rime 拉丁字母混合輸入 |
+| ![25][gh_549_stars]<br>![3][gh_549_forks] | ![gh_549_commit] | [biopolyhedron/rime-latin-international][gh_549] | Rime 拉丁字母混合輸入 |
 | ![24][gh_569_stars]<br>![3][gh_569_forks] | ![gh_569_commit] | [lotem/rime-kana][gh_569] | 日文假名 Rime 輸入方案 |
 | ![18][gh_565_stars]<br>![2][gh_565_forks] | ![gh_565_commit] | [JaplinChen/rime-vietnamese-pinyin][gh_565] | 越南語 拼音+Telex 輸入法 for Rime. 這是一個在學習越南語過程的自用小工具。 |
 | ![16][gh_573_stars]<br>![1][gh_573_forks] | ![gh_573_commit] | [oniondelta/Hangul_Rime_Files][gh_573] | **Hangul_Rime_Files（韓文方案）**<br>Three Hangul ( Korean alphabet ) input method for Rime Engine. |
 | ![15][gh_541_stars]<br>![3][gh_541_forks] | ![gh_541_commit] | [arsenali/rime-esperanto][gh_541] | 世界语输入方案 |
 | ![15][gh_560_stars]<br>![1][gh_560_forks] | ![gh_560_commit] | [gkovacs/rime-spanish][gh_560] | RIME keyboard layout for typing Spanish, French, German, Portuguese, and Hungarian. Supports QWERTY and colemak |
 | ![14][gh_587_stars]<br>![1][gh_587_forks] | ![gh_587_commit] | [sgalal/rime-hanja][gh_587] | Input Chinese words by Korean pronunciation |
-| ![14][gh_546_stars]<br>![0][gh_546_forks] | ![gh_546_commit] | [biopolyhedron/rime-hieroglyph-mdc][gh_546] | 埃及象形文字聖書體MdC轉寫 |
+| ![14][gh_546_stars]<br>![1][gh_546_forks] | ![gh_546_commit] | [biopolyhedron/rime-hieroglyph-mdc][gh_546] | 埃及象形文字聖書體MdC轉寫 |
 | ![13][gh_568_stars]<br>![0][gh_568_forks] | ![gh_568_commit] | [LiGhauNgyan/rime-korean][gh_568] | Rime Korean input schema / 韓國語輸入方案 |
 | ![12][gh_561_stars]<br>![3][gh_561_forks] | ![gh_561_commit] | [gkovacs/rime-vietnamese][gh_561] | RIME IME schema for inputting Vietnamese |
-| ![12][gh_554_stars]<br>![1][gh_554_forks] | ![gh_554_commit] | [biopolyhedron/rime-tibetan][gh_554] | Rime 藏文 |
+| ![12][gh_554_stars]<br>![2][gh_554_forks] | ![gh_554_commit] | [biopolyhedron/rime-tibetan][gh_554] | Rime 藏文 |
 | ![12][gh_581_stars]<br>![0][gh_581_forks] | ![gh_581_commit] | [rimeinn/rime-mungyeong][gh_581] | **文镜 문경**<br>Rime 基盤 韓国語 入力機 / 基于 Rime 的韩语输入方案 / Rime ベースの韓国語IME 문경 / 文鏡 |
 | ![12][gh_559_stars]<br>![0][gh_559_forks] | ![gh_559_commit] | [gkovacs/rime-korean][gh_559] | **rime-hapanese**<br>韩语输入法 RIME IME schema for typing Korean Hangul and Hanja |
-| ![11][gh_545_stars]<br>![1][gh_545_forks] | ![gh_545_commit] | [biopolyhedron/rime-arabic][gh_545] | rime阿拉伯字母國際鍵盤 |
+| ![11][gh_545_stars]<br>![2][gh_545_forks] | ![gh_545_commit] | [biopolyhedron/rime-arabic][gh_545] | rime阿拉伯字母國際鍵盤 |
 | ![10][gh_589_stars]<br>![1][gh_589_forks] | ![gh_589_commit] | [sgqy/rime-korean][gh_589] | 한국어 - 韓國語 on RIME / rime schema korean(+ hanja) romanize / 韩文（+汉字词）罗马音输入方案 |
 | ![10][gh_582_stars]<br>![1][gh_582_forks] | ![gh_582_commit] | [saeziae/rime_korean-yeonbyeon][gh_582] | Korean transcription input method for RIME, romanization from Journal of Yanbian University (연변대학) |
 | ![9][gh_574_stars]<br>![4][gh_574_forks] | ![gh_574_commit] | [pearapple123/rime-chunom][gh_574] | **Chu-Nom-IME**<br>An IME for Chu Nom |
+| ![9][gh_570_stars]<br>![3][gh_570_forks] | ![gh_570_commit] | [miketvo/rime-ime-han-nom-data][gh_570] | Han Nom Telex schema and dictionary data for Rime Weasel/Squirrel IME https//rime.im |
 | ![9][gh_595_stars]<br>![1][gh_595_forks] | ![gh_595_commit] | [yuanhao-chen-nyoeghau/rime-hentaigana][gh_595] | Input method of the complete set of kana, including hentaigana and other less used kana sets, like those in 台湾語仮名. 變體假名輸入. 変体仮名を入力。 |
-| ![9][gh_570_stars]<br>![1][gh_570_forks] | ![gh_570_commit] | [miketvo/rime-ime-han-nom-data][gh_570] | Han Nom Telex schema and dictionary data for Rime Weasel/Squirrel IME https//rime.im |
 | ![8][gh_577_stars]<br>![1][gh_577_forks] | ![gh_577_commit] | [rime-aca/rime-hangyl][gh_577] | 한글 |
-| ![7][gh_551_stars]<br>![1][gh_551_forks] | ![gh_551_commit] | [biopolyhedron/rime-mongol][gh_551] | Rime 蒙古文 |
+| ![7][gh_551_stars]<br>![2][gh_551_forks] | ![gh_551_commit] | [biopolyhedron/rime-mongol][gh_551] | Rime 蒙古文 |
 | ![7][gh_593_stars]<br>![0][gh_593_forks] | ![gh_593_commit] | [tyotakuki/ejemedosirearga][gh_593] | **Purpose of This Project**<br>manju hergen-i ejeme dosire arga, RIME based |
 | ![6][gh_575_stars]<br>![0][gh_575_forks] | ![gh_575_commit] | [picado-tv/rime-handarin][gh_575] | **韓官話 Handarin**<br>Use Korean Hangul to Write Chinese Mandarin! 한국한자음으로 중국어를 입력하는 가장 간단한 Rime 수입방안<br> <https//my-rime-handarin.vercel.app/> |
 | ![6][gh_563_stars]<br>![0][gh_563_forks] | ![gh_563_commit] | [ha-pin/rime-kz-experiment][gh_563] | 哈萨克语拼音化方案 |
 | ![6][gh_564_stars]<br>![0][gh_564_forks] | ![gh_564_commit] | [HoengSaan/rime-kikwin][gh_564] | 菊韻日本語入力法 基於中州韻 Japanese IME (RIME Scheme) |
-| ![5][gh_550_stars]<br>![1][gh_550_forks] | ![gh_550_commit] | [biopolyhedron/rime-manju-alikali][gh_550] | 滿文阿禮嘎禮，以藏文轉寫輸入 |
+| ![5][gh_550_stars]<br>![2][gh_550_forks] | ![gh_550_commit] | [biopolyhedron/rime-manju-alikali][gh_550] | 滿文阿禮嘎禮，以藏文轉寫輸入 |
 | ![5][gh_580_stars]<br>![0][gh_580_forks] | ![gh_580_commit] | [rimeinn/rime-mkm][gh_580] | **MKM moran, kagiroi and mungyeong, a set of CJK rime input schemas**<br>moran, kagiroi and mungyeong, a set of CJK rime input schemas |
 | ![5][gh_576_stars]<br>![0][gh_576_forks] | ![gh_576_commit] | [picado-tv/rime-hangul][gh_576] | **도한글 Hangul**<br>한국어 Rime 입력기<br> <https//my-rime-hangul.vercel.app/> |
 | ![5][gh_540_stars]<br>![0][gh_540_forks] | ![gh_540_commit] | [arpcn/rime-tibetan][gh_540] | **Rime小狼毫輸入法安裝與使用**<br>rime-tibetan |
+| ![4][gh_552_stars]<br>![1][gh_552_forks] | ![gh_552_commit] | [biopolyhedron/rime-tangut-poly4][gh_552] | Rime 西夏文【Poly四角】 |
+| ![4][gh_548_stars]<br>![1][gh_548_forks] | ![gh_548_commit] | [biopolyhedron/rime-kyril-international][gh_548] | Rime 基利爾字母混合輸入 |
 | ![4][gh_585_stars]<br>![0][gh_585_forks] | ![gh_585_commit] | [scorpjke/VQuick][gh_585] | **VQuick type fast in Vietnamese**<br>VQuick input method for fast typing in Vietnamese |
 | ![4][gh_584_stars]<br>![0][gh_584_forks] | ![gh_584_commit] | [saeziae/rime_thai_naphukhau][gh_584] | An input schema for RIME IME |
 | ![4][gh_567_stars]<br>![0][gh_567_forks] | ![gh_567_commit] | [lazyfoxchan/rime-koromaja][gh_567] | Korean romaja input schema for Rime IME |
-| ![4][gh_552_stars]<br>![0][gh_552_forks] | ![gh_552_commit] | [biopolyhedron/rime-tangut-poly4][gh_552] | Rime 西夏文【Poly四角】 |
-| ![4][gh_548_stars]<br>![0][gh_548_forks] | ![gh_548_commit] | [biopolyhedron/rime-kyril-international][gh_548] | Rime 基利爾字母混合輸入 |
+| ![3][gh_553_stars]<br>![1][gh_553_forks] | ![gh_553_commit] | [biopolyhedron/rime-thai-stupid][gh_553] | Rime 泰文（笨） |
 | ![3][gh_594_stars]<br>![0][gh_594_forks] | ![gh_594_commit] | [wu-shan/type-pinyin][gh_594] | A Rime scheme to type pīnyīn |
-| ![3][gh_553_stars]<br>![0][gh_553_forks] | ![gh_553_commit] | [biopolyhedron/rime-thai-stupid][gh_553] | Rime 泰文（笨） |
 | ![2][gh_557_stars]<br>![0][gh_557_forks] | ![gh_557_commit] | [gkovacs/rime-international][gh_557] | RIME schema for inputting several languages based on the Latin alphabet |
 | ![1][gh_596_stars]<br>![1][gh_596_forks] | ![gh_596_commit] | [yuanhao-chen-nyoeghau/rime-Xdi8_Kana][gh_596] | Input method for Xdi8 Kana |
 | ![1][gh_544_stars]<br>![1][gh_544_forks] | ![gh_544_commit] | [Beyond-Input-Method/zh-kor][gh_544] | **雾凇拼音 + 韩语方案**<br>中韩方案 |
@@ -713,12 +713,12 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 | ![38][gh_615_stars]<br>![0][gh_615_forks] | ![gh_615_commit]<br>🗃️ | [m13253/rime-nihongo-romaji][gh_615] | Rime IME Japanese romaji input engine schema |
 | ![9][gh_618_stars]<br>![0][gh_618_forks] | ![gh_618_commit] | [SteamedFish/trime-uyghur][gh_618] | 同文输入法维吾尔语插件 |
 | ![7][gh_608_stars]<br>![0][gh_608_forks] | ![gh_608_commit] | [biopolyhedron/rime-uyghur][gh_608] | Rime 維吾爾語 |
+| ![7][gh_606_stars]<br>![0][gh_606_forks] | ![gh_606_commit] | [biopolyhedron/rime-siddham][gh_606] | Siddham for Sanskrit, Unicode 8.0 rather than using Devanagari block |
 | ![7][gh_601_stars]<br>![0][gh_601_forks] | ![gh_601_commit] | [biopolyhedron/rime-greek][gh_601] | Rime 希臘文 |
-| ![6][gh_606_stars]<br>![0][gh_606_forks] | ![gh_606_commit] | [biopolyhedron/rime-siddham][gh_606] | Siddham for Sanskrit, Unicode 8.0 rather than using Devanagari block |
 | ![5][gh_609_stars]<br>![0][gh_609_forks] | ![gh_609_commit] | [hienning/ime-sawrauz][gh_609] | **IME SƏƜRƏUƧ 旧壮文输入法**<br>旧壮文输入法码表，适用于小狼毫输入法平台。 |
+| ![4][gh_600_stars]<br>![0][gh_600_forks] | ![gh_600_commit] | [biopolyhedron/rime-devanagari][gh_600] | Rime 天城體梵文 |
 | ![3][gh_620_stars]<br>![0][gh_620_forks] | ![gh_620_commit] | [szc126/rime-slg-korean][gh_620] | **Soolegi (SLG) Korean Input / 쓰레기 한국어 입력**<br>Soolegi Korean Input (쓰레기 한국어 입력) |
 | ![3][gh_612_stars]<br>![0][gh_612_forks] | ![gh_612_commit]<br>🗃️ | [kitty-panics/rime-klingon][gh_612] | [IME] 克林贡语的 RIME 输入方案 (RIME Schema For Klingon Language) |
-| ![3][gh_600_stars]<br>![0][gh_600_forks] | ![gh_600_commit] | [biopolyhedron/rime-devanagari][gh_600] | Rime 天城體梵文 |
 | ![2][gh_605_stars]<br>![0][gh_605_forks] | ![gh_605_commit] | [biopolyhedron/rime-qyeyshanglr-hanja][gh_605] | **基於轉寫的諺文輸入法，作者爲shenyileirob。**<br>Rime 옛한글・漢字 |
 | ![2][gh_602_stars]<br>![0][gh_602_forks] | ![gh_602_commit] | [biopolyhedron/rime-hebrew][gh_602] | Rime 希伯來語轉寫輸入 |
 | ![2][gh_597_stars]<br>![0][gh_597_forks] | ![gh_597_commit] | [AraragiHoozuki/FLAIS-EX-for-Rime][gh_597] | Full Latin Alphabet Input Schema Extension for Rime |
@@ -740,10 +740,10 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![370][gh_624_stars]<br>![48][gh_624_forks] | ![gh_624_commit] | [rime/rime-emoji][gh_624] | Emoji / 繪文字輸入方案 |
-| ![100][gh_628_stars]<br>![8][gh_628_forks] | ![gh_628_commit] | [shenlebantongying/rime_latex][gh_628] | Rime Latex Math Input Method / Typing LaTeX symbols everywhere. |
+| ![371][gh_624_stars]<br>![48][gh_624_forks] | ![gh_624_commit] | [rime/rime-emoji][gh_624] | Emoji / 繪文字輸入方案 |
+| ![101][gh_628_stars]<br>![8][gh_628_forks] | ![gh_628_commit] | [shenlebantongying/rime_latex][gh_628] | Rime Latex Math Input Method / Typing LaTeX symbols everywhere. |
 | ![78][gh_625_stars]<br>![27][gh_625_forks] | ![gh_625_commit] | [rime/rime-prelude][gh_625] | Essential files for building up your Rime configuration |
-| ![67][gh_627_stars]<br>![15][gh_627_forks] | ![gh_627_commit] | [rtransformation/rime-opencc_emoji_symbols][gh_627] | **Rime输入法Emoji与符号滤镜**<br>利用OpenCC做的Emoji和特殊符号滤镜，供Rime输入法使用者使用。 |
+| ![68][gh_627_stars]<br>![15][gh_627_forks] | ![gh_627_commit] | [rtransformation/rime-opencc_emoji_symbols][gh_627] | **Rime输入法Emoji与符号滤镜**<br>利用OpenCC做的Emoji和特殊符号滤镜，供Rime输入法使用者使用。 |
 | ![33][gh_623_stars]<br>![8][gh_623_forks] | ![gh_623_commit] | [fkxxyz/rime-symbols][gh_623] | **简介**<br>为rime输入法设计的中文转符号模块。 |
 | ![24][gh_629_stars]<br>![2][gh_629_forks] | ![gh_629_commit] | [wklchris/Rime-latex-symbols][gh_629] | 用于 RIME 输入法引擎的一个 LaTeX 风格的数学符号输入配置文件 / A LaTeX-style math symbol YAML configuration file for input engine RIME. |
 | ![6][gh_621_stars]<br>![0][gh_621_forks] | ![gh_621_commit] | [amorphobia/xmoji][gh_621] | 可挂载于小鹤音形之下的 Emoji 输入方案 |
@@ -761,17 +761,17 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![4760][gh_644_stars]<br>![759][gh_644_forks] | ![gh_644_commit] | [rime/librime][gh_644] | **Rime with your keystrokes.**<br>Rime Input Method Engine, the core library<br> <https//rime.im> |
-| ![468][gh_639_stars]<br>![66][gh_639_forks] | ![gh_639_commit] | [hchunhui/librime-lua][gh_639] | **librime-lua Extending RIME with Lua scripts**<br>Extending RIME with Lua scripts |
+| ![4774][gh_644_stars]<br>![759][gh_644_forks] | ![gh_644_commit] | [rime/librime][gh_644] | **Rime with your keystrokes.**<br>Rime Input Method Engine, the core library<br> <https//rime.im> |
+| ![469][gh_639_stars]<br>![67][gh_639_forks] | ![gh_639_commit] | [hchunhui/librime-lua][gh_639] | **librime-lua Extending RIME with Lua scripts**<br>Extending RIME with Lua scripts |
 | ![208][gh_638_stars]<br>![27][gh_638_forks] | ![gh_638_commit] | [hchunhui/librime-cloud][gh_638] | **librime-cloud RIME 云输入插件** |
-| ![117][gh_646_stars]<br>![29][gh_646_forks] | ![gh_646_commit] | [rime/librime-predict][gh_646] | librime plugin. predict next word. |
+| ![119][gh_646_stars]<br>![29][gh_646_forks] | ![gh_646_commit] | [rime/librime-predict][gh_646] | librime plugin. predict next word. |
 | ![50][gh_641_stars]<br>![14][gh_641_forks] | ![gh_641_commit] | [lotem/librime-octagram][gh_641] | RIME〖八股文〗語法插件 |
 | ![36][gh_637_stars]<br>![1][gh_637_forks] | ![gh_637_commit] | [gaboolic/rime-schema-compare][gh_637] | rime各方案评测。旨在对比多个rime不同方案词库的整句准确率。 |
 | ![32][gh_634_stars]<br>![4][gh_634_forks] | ![gh_634_commit] | [baopaau/rime-lua-collection][gh_634] | Rime Lua scripts built-in scientific calculator and Unicode codepoint IME |
 | ![24][gh_655_stars]<br>![9][gh_655_forks] | ![gh_655_commit] | [whjiang/rime_table_bin_decompiler][gh_655] | decompile a rime xxx.table.bin file |
-| ![24][gh_640_stars]<br>![2][gh_640_forks] | ![gh_640_commit] | [hyuan42/Rime-words-counter][gh_640] | **Rime-words-counter简介**<br>适用rime输入法-小狼毫/鼠须管字数统计+输入测速脚本工具 |
-| ![20][gh_636_stars]<br>![2][gh_636_forks] | ![gh_636_commit] | [gaboolic/rime-build-grammar][gh_636] | **WSL / Linux 下执行`cat merge_2_3.txt / ./build_grammar.linux zh-moqi`即可生成`.gram`文件**<br>生成rime的gram文件 |
-| ![18][gh_651_stars]<br>![0][gh_651_forks] | ![gh_651_commit] | [rimeinn/octagram-data][gh_651] | **Octagram 模型数据寄存**<br>Rime Octagram 語言模型 |
+| ![24][gh_640_stars]<br>![3][gh_640_forks] | ![gh_640_commit] | [hyuan42/Rime-words-counter][gh_640] | **Rime-words-counter简介**<br>适用rime输入法-小狼毫/鼠须管字数统计+输入测速脚本工具 |
+| ![21][gh_636_stars]<br>![2][gh_636_forks] | ![gh_636_commit] | [gaboolic/rime-build-grammar][gh_636] | **WSL / Linux 下执行`cat merge_2_3.txt / ./build_grammar.linux zh-moqi`即可生成`.gram`文件**<br>生成rime的gram文件 |
+| ![19][gh_651_stars]<br>![0][gh_651_forks] | ![gh_651_commit] | [rimeinn/octagram-data][gh_651] | **Octagram 模型数据寄存**<br>Rime Octagram 語言模型 |
 | ![12][gh_647_stars]<br>![2][gh_647_forks] | ![gh_647_commit] | [rime/librime-sample][gh_647] | **A sample Rime plugin module** |
 | ![11][gh_643_stars]<br>![4][gh_643_forks] | ![gh_643_commit] | [rime/artworks][gh_643] | RimeArtworks |
 | ![10][gh_648_stars]<br>![7][gh_648_forks] | ![gh_648_commit] | [rime/rppi][gh_648] | RIME Plum Package Index |
@@ -798,14 +798,14 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![1545][gh_665_stars]<br>![105][gh_665_forks] | ![gh_665_commit] | [ayaka14732/awesome-rime][gh_665] | A curated list of Rime IME schemata and configs / Rime 輸入方案和配置列表 |
+| ![1550][gh_665_stars]<br>![107][gh_665_forks] | ![gh_665_commit] | [ayaka14732/awesome-rime][gh_665] | A curated list of Rime IME schemata and configs / Rime 輸入方案和配置列表 |
 | ![684][gh_670_stars]<br>![140][gh_670_forks] | ![gh_670_commit] | [LEOYoon-Tsaw/Rime_collections][gh_670] | **Rime Collections**<br>All collections for Rime IME |
-| ![222][gh_669_stars]<br>![21][gh_669_forks] | ![gh_669_commit] | [laubonghaudoi/Chinese_Rime][gh_669] | **中州韻輸入法非普通話漢語拼音方案全集**<br>收集非普通話漢語和古漢語的中州韻輸入法拼音方案 Collection of phonetic spelling schemas for Sinitic languages and dialects<br> <https//laubonghaudoi.github.io/Chinese_Rime/> |
+| ![224][gh_669_stars]<br>![21][gh_669_forks] | ![gh_669_commit] | [laubonghaudoi/Chinese_Rime][gh_669] | **中州韻輸入法非普通話漢語拼音方案全集**<br>收集非普通話漢語和古漢語的中州韻輸入法拼音方案 Collection of phonetic spelling schemas for Sinitic languages and dialects<br> <https//laubonghaudoi.github.io/Chinese_Rime/> |
 | ![116][gh_673_stars]<br>![21][gh_673_forks] | ![gh_673_commit] | [osfans/rime-tool][gh_673] | **github上的Rime開源碼表**<br>開源 rime 碼表方案集 |
-| ![111][gh_668_stars]<br>![4][gh_668_forks] | ![gh_668_commit] | [halfmoonvic/Rime][gh_668] | **致第一次安装 Rime 的你**<br>致第一次安装Rime的你 |
+| ![111][gh_668_stars]<br>![3][gh_668_forks] | ![gh_668_commit] | [halfmoonvic/Rime][gh_668] | **致第一次安装 Rime 的你**<br>致第一次安装Rime的你 |
 | ![107][gh_664_stars]<br>![10][gh_664_forks] | ![gh_664_commit] | [ACsediment/RimeNewbie][gh_664] | **Rime输入法简中用户新手套餐**<br>Rime输入法新手入门“套餐”。目前主要针对windows平台（小狼毫）的简体中文用户。 A starter's kit for Open-source Chinese IME Rime. |
 | ![26][gh_666_stars]<br>![5][gh_666_forks] | ![gh_666_commit] | [Beyond-Input-Method/space][gh_666] | **Space 资源目录说明** |
-| ![19][gh_672_stars]<br>![4][gh_672_forks] | ![gh_672_commit] | [openbankai/librime-ai-predict][gh_672] | AI text prediction plugin for librime, powered by CTranslate2. |
+| ![20][gh_672_stars]<br>![4][gh_672_forks] | ![gh_672_commit] | [openbankai/librime-ai-predict][gh_672] | AI text prediction plugin for librime, powered by CTranslate2. |
 | ![16][gh_671_stars]<br>![0][gh_671_forks] | ![gh_671_commit] | [lotem/rime-theme-music][gh_671] | **Rime 主題曲**<br>中州韻輸入法主題曲 |
 | ![1][gh_674_stars]<br>![0][gh_674_forks] | ![gh_674_commit] | [rimeinn/rimeinn.github.io][gh_674] | 【https//rimeinn.github.io】 |
 | ![3][gh_675_stars]<br>![0][gh_675_forks]<br>🎋 | ![gh_675_commit] | [worksking/Chinese_dialect_Rime_dict][gh_675] | **Rime输入法汉语方言拼音方案全集**<br>收集现代汉语方言和古汉语的RIME输入方案 Collection of Rime Input Method Schemas for Chinese Dialects and Ancient Chinese<br> <http//rime.im/> |
@@ -818,79 +818,79 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![8833][gh_685_stars]<br>![785][gh_685_forks] | ![gh_685_commit] | [florisboard/florisboard][gh_685] | **FlorisBoard** is a free and open-source keyboard for Android 8.0+<br>An open-source keyboard for Android which respects your privacy. Currently in beta.<br> <https//florisboard.org> |
-| ![3718][gh_700_stars]<br>![213][gh_700_forks] | ![gh_700_commit] | [metasequoiaime/msime-windows][gh_700] | 水杉输入法 Windows 产品TSF、Server、GUI、设置页与安装器。内测tg https//t.me/msimegroup QQ Group 1130214982(二)<br> <https//msime.app> |
-| ![2612][gh_682_stars]<br>![138][gh_682_forks] | ![gh_682_commit] | [dongyuwei/hallelujahIM][gh_682] | **哈利路亚英文输入法**<br>hallelujahIM(哈利路亚 英文输入法) is an intelligent English input method with auto-suggestions and spell check features. |
-| ![1870][gh_690_stars]<br>![130][gh_690_forks] | ![gh_690_commit] | [huanfeng/WindInput][gh_690] | 清风输入法 / 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux）<br> <https//windinput.com> |
-| ![1588][gh_701_stars]<br>![126][gh_701_forks] | ![gh_701_commit] | [metasequoiaime/msime][gh_701] | 下一代跨平台水杉输入法（MSIME）面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。<br> <https//msime.app/> |
-| ![1354][gh_687_stars]<br>![81][gh_687_forks] | ![gh_687_commit] | [Gloridust/WowType][gh_687] | **在 Linux 上打字，像微信输入法一样顺手。**<br>像微信输入法一样顺手的Linux输入法长句一次打完、按错键也能认出来、纯离线语音输入、实时翻译，越用越懂你。 |
-| ![1041][gh_678_stars]<br>![124][gh_678_forks] | ![gh_678_commit] | [233stone/vocotype-cli][gh_678] | VocoType 是一款运行在本地端侧的隐私安全语音输入工具，通过快捷键即可将语音实时转换为文字并自动输入到当前应用。支持语音转文字MCP、AI 优化文本、自定义替换词典、录音视频转文字等功能，让语音输入更高效、更安全。<br> <https//vocotype.com> |
-| ![931][gh_716_stars]<br>![43][gh_716_forks] | ![gh_716_commit] | [xushengfeng/lime][gh_716] | 大模型驱动的拼音输入法 |
-| ![872][gh_703_stars]<br>![111][gh_703_forks] | ![gh_703_commit] | [openvanilla/McBopomofo][gh_703] | 小麥注音輸入法<br> <http//mcbopomofo.openvanilla.org/> |
-| ![810][gh_712_stars]<br>![74][gh_712_forks] | ![gh_712_commit] | [togatoga/karukan][gh_712] | **Linux・macOS向け日本語入力システム — ニューラルかな漢字変換エンジン**<br>Japanese Input Method System for Linux, macOS, Neural Kana-Kanji Conversion Engine |
-| ![684][gh_714_stars]<br>![50][gh_714_forks] | ![gh_714_commit] | [vChewing/vChewing-macOS][gh_714] | **vChewing 唯音輸入法**<br>唯音輸入法 macOS 版，恐怕是截至目前為止在功能多樣性方面最強的第三方免費 macOS 系統專用輸入法，採純 Swift 語言寫就，同時支援拼音與注音打字。唯音的著力點是盡可能在力所能及的範圍內將整個產品的功能做得更好用，搭配特製的簡體中文與繁體中文專用辭庫。更具諸多唯音特色功能。目前研發管理工作均在 Gitee 進行。<br> <https//vchewing.github.io/> |
-| ![675][gh_684_stars]<br>![62][gh_684_forks] | ![gh_684_commit] | [fcitx5-vinput/fcitx5-vinput][gh_684] | **Voice input for Fcitx5 — local and cloud ASR, LLM rewriting, cross-distro packages**<br>Voice input for Fcitx5 — local and cloud ASR, LLM rewriting, cross-distro packages<br> <https//fcitx5-vinput.github.io/fcitx5-vinput/> |
-| ![634][gh_709_stars]<br>![71][gh_709_forks] | ![gh_709_commit] | [Riey/kime][gh_709] | Korean IME |
-| ![439][gh_705_stars]<br>![50][gh_705_forks] | ![gh_705_commit] | [panxuc/fcitx5-wetypex][gh_705] | **在 Linux 上通过 Fcitx5 使用微信输入法的兼容项目。**<br>在 Linux 上通过 Fcitx5 使用 macOS 微信输入法 |
-| ![317][gh_680_stars]<br>![3][gh_680_forks] | ![gh_680_commit] | [crazydan-studio/kuaizi-ime][gh_680] | **筷字（Kuaizi）输入法**<br>筷字输入法，一款按键布局精心设计的、输入高效且快捷的、适用于触屏设备的汉语拼音输入法 |
-| ![277][gh_720_stars]<br>![28][gh_720_forks] | ![gh_720_commit] | [yu1745/wetype-ime-linux][gh_720] | **WeType Linux**<br>Linux port and Fcitx 5 integration for the WeType Android input engine |
+| ![8851][gh_685_stars]<br>![793][gh_685_forks] | ![gh_685_commit] | [florisboard/florisboard][gh_685] | **FlorisBoard** is a free and open-source keyboard for Android 8.0+<br>An open-source keyboard for Android which respects your privacy. Currently in beta.<br> <https//florisboard.org> |
+| ![3766][gh_701_stars]<br>![217][gh_701_forks] | ![gh_701_commit] | [metasequoiaime/msime-windows][gh_701] | 水杉输入法 Windows 产品TSF、Server、GUI、设置页与安装器。<br> <https//msime.app> |
+| ![2615][gh_682_stars]<br>![138][gh_682_forks] | ![gh_682_commit] | [dongyuwei/hallelujahIM][gh_682] | **哈利路亚英文输入法**<br>hallelujahIM(哈利路亚 英文输入法) is an intelligent English input method with auto-suggestions and spell check features. |
+| ![1961][gh_690_stars]<br>![136][gh_690_forks] | ![gh_690_commit] | [huanfeng/WindInput][gh_690] | 清风输入法 / 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux）<br> <https//windinput.com> |
+| ![1655][gh_700_stars]<br>![132][gh_700_forks] | ![gh_700_commit] | [metasequoiaime/msime][gh_700] | 下一代跨平台水杉输入法（MSIME）面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。<br> <https//msime.app/> |
+| ![1456][gh_687_stars]<br>![87][gh_687_forks] | ![gh_687_commit] | [Gloridust/WowType][gh_687] | **在 Linux 上打字，像微信输入法一样顺手。**<br>像微信输入法一样顺手的Linux输入法长句一次打完、按错键也能认出来、纯离线语音输入、实时翻译，越用越懂你。 |
+| ![1051][gh_678_stars]<br>![125][gh_678_forks] | ![gh_678_commit] | [233stone/vocotype-cli][gh_678] | VocoType 是一款运行在本地端侧的隐私安全语音输入工具，通过快捷键即可将语音实时转换为文字并自动输入到当前应用。支持语音转文字MCP、AI 优化文本、自定义替换词典、录音视频转文字等功能，让语音输入更高效、更安全。<br> <https//vocotype.com> |
+| ![931][gh_715_stars]<br>![43][gh_715_forks] | ![gh_715_commit] | [xushengfeng/lime][gh_715] | 大模型驱动的拼音输入法 |
+| ![874][gh_703_stars]<br>![110][gh_703_forks] | ![gh_703_commit] | [openvanilla/McBopomofo][gh_703] | 小麥注音輸入法<br> <http//mcbopomofo.openvanilla.org/> |
+| ![812][gh_711_stars]<br>![74][gh_711_forks] | ![gh_711_commit] | [togatoga/karukan][gh_711] | **Linux・macOS向け日本語入力システム — ニューラルかな漢字変換エンジン**<br>Japanese Input Method System for Linux, macOS, Neural Kana-Kanji Conversion Engine |
+| ![691][gh_713_stars]<br>![52][gh_713_forks] | ![gh_713_commit] | [vChewing/vChewing-macOS][gh_713] | **vChewing 唯音輸入法**<br>唯音輸入法 macOS 版，恐怕是截至目前為止在功能多樣性方面最強的第三方免費 macOS 系統專用輸入法，採純 Swift 語言寫就，同時支援拼音與注音打字。唯音的著力點是盡可能在力所能及的範圍內將整個產品的功能做得更好用，搭配特製的簡體中文與繁體中文專用辭庫。更具諸多唯音特色功能。目前研發管理工作均在 Gitee 進行。<br> <https//vchewing.github.io/> |
+| ![683][gh_684_stars]<br>![63][gh_684_forks] | ![gh_684_commit] | [vinput-universe/vinput][gh_684] | **Voice input for Linux desktops (Fcitx5, Fcitx4, IBus) — local and cloud ASR, LLM rewriting, cross-distro packages**<br>Voice input for Linux desktops (Fcitx5, Fcitx4, IBus) — local and cloud ASR, LLM rewriting<br> <https//fcitx5-vinput.github.io/fcitx5-vinput/> |
+| ![636][gh_708_stars]<br>![72][gh_708_forks] | ![gh_708_commit] | [Riey/kime][gh_708] | Korean IME |
+| ![460][gh_705_stars]<br>![55][gh_705_forks] | ![gh_705_commit] | [panxuc/fcitx5-wetypex][gh_705] | **Development and maintenance of this project have ended.** |
+| ![316][gh_680_stars]<br>![3][gh_680_forks] | ![gh_680_commit] | [crazydan-studio/kuaizi-ime][gh_680] | **筷字（Kuaizi）输入法**<br>筷字输入法，一款按键布局精心设计的、输入高效且快捷的、适用于触屏设备的汉语拼音输入法 |
+| ![279][gh_719_stars]<br>![28][gh_719_forks] | ![gh_719_commit] | [yu1745/wetype-ime-linux][gh_719] | **WeType Linux**<br>Linux port and Fcitx 5 integration for the WeType Android input engine |
 | ![272][gh_688_stars]<br>![54][gh_688_forks] | ![gh_688_commit] | [hime-ime/hime][gh_688] | HIME Input Method Editor<br> <http//hime-ime.github.io> |
 | ![266][gh_679_stars]<br>![11][gh_679_forks] | ![gh_679_commit] | [akaza-im/akaza][gh_679] | **Akaza (ibus-akaza)**<br>Yet another Japanese IME for IBus/Linux<br> <https//akaza-im.github.io/akaza/> |
 | ![261][gh_693_stars]<br>![13][gh_693_forks] | ![gh_693_commit] | [kiding/SokIM][gh_693] | **속 입력기**<br>빠른 한영 전환을 위한 macOS 입력기 |
-| ![231][gh_696_stars]<br>![107][gh_696_forks] | ![gh_696_commit] | [libhangul/libhangul][gh_696] | A library to support hangul input method logic |
-| ![138][gh_698_stars]<br>![40][gh_698_forks] | ![gh_698_commit] | [lime-ime/limeime][gh_698] | **萊姆輸入法**<br>LIME HD input method for Anrdoid |
-| ![115][gh_708_stars]<br>![23][gh_708_forks] | ![gh_708_commit] | [qwertyyb/Fire][gh_708] | 使用Swift实现的Macos五笔输入法<br> <https//qwertyyb.github.io/Fire/> |
-| ![105][gh_719_stars]<br>![29][gh_719_forks] | ![gh_719_commit] | [YQ-YSY/stroke-seq_MB][gh_719] | **单手笔顺输入法码表 one-hand_code 3.1 版**<br>单手笔顺输入法码表 Code table for Chinese stroke sequence (one hand) input method |
-| ![103][gh_710_stars]<br>![22][gh_710_forks] | ![gh_710_commit] | [shadowjohn/UCL_LIU][gh_710] | ** UCL_LIU (肥米輸入法)**<br>利用python+pyhook開發的仿嘸蝦米，肥米輸入法 |
-| ![93][gh_721_stars]<br>![13][gh_721_forks] | ![gh_721_commit] | [zhl-HFUT/vtype-linux][gh_721] | **VType Linux**<br>在 Linux 上用微信输入法Fcitx5 里跑官方引擎，支持多设备互通的个人词库、剪贴板、常用语。可以让 Codex 等 agent 一键安装。<br> <https//github.com/zhl-HFUT/vtype-linux#readme-ov-file> |
-| ![74][gh_702_stars]<br>![7][gh_702_forks] | ![gh_702_commit] | [MicroZ-LLC/AllInOneIME][gh_702] | Talk to AI wherever you type. A macOS input method @improve polishes, @translate translates, @question answers, @agent hands off to Claude Code, in any text field. Also a full pinyin input method.<br> <https//allinoneime.com> |
-| ![51][gh_704_stars]<br>![6][gh_704_forks] | ![gh_704_commit] | [OUBIGFA/FreeType][gh_704] | **本地运行的 Windows 中文输入法**<br>FreeType可能是本地最好用的 Windows 中文输入法。 |
+| ![234][gh_696_stars]<br>![108][gh_696_forks] | ![gh_696_commit] | [libhangul/libhangul][gh_696] | A library to support hangul input method logic |
+| ![139][gh_698_stars]<br>![40][gh_698_forks] | ![gh_698_commit] | [lime-ime/limeime][gh_698] | **萊姆輸入法**<br>LIME HD input method for Anrdoid |
+| ![115][gh_707_stars]<br>![23][gh_707_forks] | ![gh_707_commit] | [qwertyyb/Fire][gh_707] | 使用Swift实现的Macos五笔输入法<br> <https//qwertyyb.github.io/Fire/> |
+| ![106][gh_718_stars]<br>![29][gh_718_forks] | ![gh_718_commit] | [YQ-YSY/stroke-seq_MB][gh_718] | **单手笔顺输入法码表 one-hand_code 3.1 版**<br>单手笔顺输入法码表 Code table for Chinese stroke sequence (one hand) input method |
+| ![103][gh_709_stars]<br>![22][gh_709_forks] | ![gh_709_commit] | [shadowjohn/UCL_LIU][gh_709] | ** UCL_LIU (肥米輸入法)**<br>利用python+pyhook開發的仿嘸蝦米，肥米輸入法 |
+| ![96][gh_720_stars]<br>![14][gh_720_forks] | ![gh_720_commit] | [zhl-HFUT/vtype-linux][gh_720] | **VType Linux**<br>在 Linux 上用微信输入法Fcitx5 里跑官方引擎，支持多设备互通的个人词库、剪贴板、常用语。可以让 Codex 等 agent 一键安装。<br> <https//github.com/zhl-HFUT/vtype-linux#readme-ov-file> |
+| ![87][gh_702_stars]<br>![9][gh_702_forks] | ![gh_702_commit] | [MicroZ-LLC/AllInOneIME][gh_702] | Talk to AI wherever you type. A macOS input method @improve polishes, @translate translates, @question answers, @agent hands off to Claude Code, in any text field. Also a full pinyin input method.<br> <https//allinoneime.com> |
+| ![54][gh_704_stars]<br>![6][gh_704_forks] | ![gh_704_commit] | [OUBIGFA/FreeType][gh_704] | **本地运行的 Windows 中文输入法**<br>FreeType可能是本地最好用的 Windows 中文输入法。 |
 | ![35][gh_695_stars]<br>![13][gh_695_forks] | ![gh_695_commit] | [lennylxx/google-input-tools-macos][gh_695] | Google Input Tools for macOS |
 | ![34][gh_699_stars]<br>![11][gh_699_forks] | ![gh_699_commit] | [linhuman/liblunispim][gh_699] | Linux平台下的华宇拼音输入法核心源代码 |
-| ![30][gh_715_stars]<br>![0][gh_715_forks] | ![gh_715_commit] | [viewv/minime][gh_715] | Yet another Linux port of the WeType engine —— 微信输入法 Linux/BSD 适配版 |
+| ![34][gh_714_stars]<br>![0][gh_714_forks] | ![gh_714_commit] | [viewv/minime][gh_714] | Yet another Linux port of the WeType engine —— 微信输入法 Linux/BSD 适配版 |
 | ![29][gh_689_stars]<br>![6][gh_689_forks] | ![gh_689_commit] | [Honghe/iwubi][gh_689] | iWubi A new Wubi input method based on IBus. Features like Microsoft Wubi input method. |
-| ![29][gh_717_stars]<br>![3][gh_717_forks] | ![gh_717_commit] | [y1lichen/ilimi-inputmethod][gh_717] | **Ilimi 一粒米輸入法**<br>蝦米輸入法 |
-| ![23][gh_711_stars]<br>![0][gh_711_forks] | ![gh_711_commit] | [Tatsumi0000/Raelize][gh_711] | macOS IME tool for English<br> <https//www.tatsumi0000.com/posts/2024/04/19/developed-english-ime-raelize-runs-on-mac/> |
+| ![29][gh_716_stars]<br>![3][gh_716_forks] | ![gh_716_commit] | [y1lichen/ilimi-inputmethod][gh_716] | **Ilimi 一粒米輸入法**<br>蝦米輸入法 |
+| ![23][gh_710_stars]<br>![0][gh_710_forks] | ![gh_710_commit] | [Tatsumi0000/Raelize][gh_710] | macOS IME tool for English<br> <https//www.tatsumi0000.com/posts/2024/04/19/developed-english-ime-raelize-runs-on-mac/> |
 | ![19][gh_683_stars]<br>![2][gh_683_forks] | ![gh_683_commit] | [fcitx-contrib/fcitx5-hallelujah][gh_683] | **Fcitx5 Hallelujah**<br>HallelujahIM Fcitx5 edition 小企鹅·哈利路亚输入法 |
-| ![14][gh_713_stars]<br>![4][gh_713_forks] | ![gh_713_commit] | [tonyq-org/QBopomofo][gh_713] | QBopomofo — Q注音輸入法跨平台智慧注音輸入法，引擎源自 libchewing |
+| ![14][gh_712_stars]<br>![4][gh_712_forks] | ![gh_712_commit] | [tonyq-org/QBopomofo][gh_712] | QBopomofo — Q注音輸入法跨平台智慧注音輸入法，引擎源自 libchewing |
 | ![12][gh_686_stars]<br>![5][gh_686_forks] | ![gh_686_commit] | [gaboolic/moqi-ime][gh_686] | **MOQI IME**<br>go语言实现的墨奇输入法后端引擎 |
-| ![9][gh_718_stars]<br>![3][gh_718_forks] | ![gh_718_commit] | [yb6b/yima][gh_718] | **易码、逸码网站**<br>逸码二码顶的介绍网站<br> <https//yb6b.github.io/yima> |
-| ![8][gh_681_stars]<br>![2][gh_681_forks] | ![gh_681_commit] | [Deali-Axy/llm-ime][gh_681] | 基于本地 GGUF 大语言模型的中文拼音输入法引擎，提供 Web Dashboard 用于打字练习、输入统计和引擎管理。 |
+| ![9][gh_717_stars]<br>![3][gh_717_forks] | ![gh_717_commit] | [yb6b/yima][gh_717] | **易码、逸码网站**<br>逸码二码顶的介绍网站<br> <https//yb6b.github.io/yima> |
+| ![9][gh_681_stars]<br>![2][gh_681_forks] | ![gh_681_commit] | [Deali-Axy/llm-ime][gh_681] | 基于本地 GGUF 大语言模型的中文拼音输入法引擎，提供 Web Dashboard 用于打字练习、输入统计和引擎管理。 |
 | ![4][gh_706_stars]<br>![0][gh_706_forks] | ![gh_706_commit] | [ProjectLaplace/LinguistZixiaInput][gh_706] | Linguist Zixia Input / 紫霞输入法 (确定性拼音输入法) A deterministic Chinese pinyin IME for macOS, designed for muscle memory and flow state. Built with Swift + InputMethodKit. |
 | ![0][gh_692_stars]<br>![0][gh_692_forks] | ![gh_692_commit] | [ishizakahiroshi/vtype][gh_692] | Voice typing into any text field in the browser, powered by the browser's built-in speech recognition. Chrome and Firefox. |
-| ![1117][gh_694_stars]<br>![56][gh_694_forks]<br>🎋 | ![gh_694_commit] | [koyasi777/mozkey][gh_694] | **English**<br>Mozkeyは、Mozc（Google日本語入力）をベースに、遅延付きライブ変換・ローカル Zenz 補正・外観カスタマイズ機能・句読点単打確定・学習ロジックの改善・文脈を見た変換補正などを統合した、ローカルファーストな日本語入力 fork です。<br> <https//koyasi777.com/mozkey> |
-| ![1011][gh_691_stars]<br>![216][gh_691_forks]<br>🎋 | ![gh_691_commit] | [ibus/ibus][gh_691] | Intelligent Input Bus for Linux/Unix<br> <https//github.com/ibus/ibus/wiki> |
-| ![788][gh_697_stars]<br>![108][gh_697_forks]<br>🎋 | ![gh_697_commit] | [libpinyin/ibus-libpinyin][gh_697] | 【Linux, ibus-libpinyin】 |
-| ![30][gh_722_stars]<br>![0][gh_722_forks] | ![gh_722_commit] | [acevery/ibus-table-wubi][gh_722] | The WuBi input method for IBus Table<br> <http//code.google.com/p/ibus> |
-| ![21][gh_723_stars]<br>![0][gh_723_forks] | ![gh_723_commit]<br>🗃️ | [beishanyufu/Yanzi-IME][gh_723] | **燕子输入法**<br>A light-weight Chinese IME |
+| ![1176][gh_694_stars]<br>![65][gh_694_forks]<br>🎋 | ![gh_694_commit] | [koyasi777/mozkey][gh_694] | **English**<br>Mozkeyは、Mozc（Google日本語入力）をベースに、遅延付きライブ変換・ローカル Zenz 補正・外観カスタマイズ機能・句読点単打確定・学習ロジックの改善・文脈を見た変換補正などを統合した、ローカルファーストな日本語入力 fork です。<br> <https//koyasi777.com/mozkey> |
+| ![1012][gh_691_stars]<br>![217][gh_691_forks]<br>🎋 | ![gh_691_commit] | [ibus/ibus][gh_691] | Intelligent Input Bus for Linux/Unix<br> <https//github.com/ibus/ibus/wiki> |
+| ![789][gh_697_stars]<br>![108][gh_697_forks]<br>🎋 | ![gh_697_commit] | [libpinyin/ibus-libpinyin][gh_697] | 【Linux, ibus-libpinyin】 |
+| ![30][gh_721_stars]<br>![0][gh_721_forks] | ![gh_721_commit] | [acevery/ibus-table-wubi][gh_721] | The WuBi input method for IBus Table<br> <http//code.google.com/p/ibus> |
+| ![21][gh_722_stars]<br>![0][gh_722_forks] | ![gh_722_commit]<br>🗃️ | [beishanyufu/Yanzi-IME][gh_722] | **燕子输入法**<br>A light-weight Chinese IME |
 |  | 🩹 | ~~[qingjian-team/qingjian](https://github.com/qingjian-team/qingjian)~~ | 【青简输入法（桌面端跨平，Rust）】 <https//qingjian.app/> |
 
 ### 输入方案补充
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![3049][gh_731_stars]<br>![603][gh_731_forks] | ![gh_731_commit] | [google/mozc][gh_731] | Mozc - a Japanese Input Method Editor designed for multi-platform |
-| ![2652][gh_727_stars]<br>![201][gh_727_forks] | ![gh_727_commit] | [fcitx/fcitx5][gh_727] | **Resources**<br>Next generation of fcitx, cross-platform input method framework.<br> <https//fcitx-im.org/wiki/Fcitx_5> |
-| ![1548][gh_726_stars]<br>![259][gh_726_forks] | ![gh_726_commit] | [EasyIME/PIME][gh_726] | Develop input methods for Windows easily with Python and node.js |
-| ![421][gh_742_stars]<br>![68][gh_742_forks] | ![gh_742_commit] | [yanhuacuo/98wubi-tables][gh_742] | **98五笔资源库**<br>98五笔基础码表 |
-| ![222][gh_734_stars]<br>![23][gh_734_forks] | ![gh_734_commit] | [Jackchows/Cangjie5][gh_734] | 倉頡五代補完計劃 |
-| ![93][gh_739_stars]<br>![12][gh_739_forks] | ![gh_739_commit] | [sbsrf/sbsrf][gh_739] | 声笔输入法<br> <https//sbxlm.github.io/about> |
-| ![58][gh_728_stars]<br>![40][gh_728_forks] | ![gh_728_commit] | [fcitx/libime][gh_728] | 【Fcitx，作者博文】 <https//www.csslayer.info/wordpress/fcitx-dev/libime-intro-1/> |
-| ![49][gh_725_stars]<br>![18][gh_725_forks] | ![gh_725_commit] | [definite/ibus-table-chinese][gh_725] | Chinese tables for IBus-Table<br> <http//code.google.com/p/ibus/> |
-| ![41][gh_743_stars]<br>![12][gh_743_forks] | ![gh_743_commit] | [yanhuacuo/98wubi-unicode][gh_743] | **到 98五笔资源库 中，下载【小狼毫98五笔】与【字体支持】**<br>98五笔超大字符集码表 |
-| ![32][gh_737_stars]<br>![31][gh_737_forks] | ![gh_737_commit] | [phuang/ibus-anthy][gh_737] | The anthy engine for IBus |
-| ![30][gh_724_stars]<br>![5][gh_724_forks] | ![gh_724_commit] | [beavailable/better-wubi][gh_724] | 五笔输入法码表 |
-| ![28][gh_740_stars]<br>![1][gh_740_forks] | ![gh_740_commit] | [siuze/ShanRenMaLTS][gh_740] | 【山人码LTS】是山人全息码输入方案的长期支持版。该方案继承了谢振斌、持双山、疏影孤桐、五磅兔、张仓等前辈的大部分山人码方案设计，单字码表已完全覆盖Unicode15.1内10万字余汉字。<br> <https//siuze.github.io/ShanRenMaLTS/> |
-| ![19][gh_738_stars]<br>![1][gh_738_forks] | ![gh_738_commit] | [pimgeek/zen-tiger-code][gh_738] | **禅意虎码 (zen-tiger-code)**<br>面向汉字盲打爱好者的魔改版虎码输入方案（虎码新手请勿使用） |
-| ![12][gh_736_stars]<br>![0][gh_736_forks] | ![gh_736_commit] | [orbitoo/kumo][gh_736] | **我的個人輸入方案雲碼** |
-| ![10][gh_732_stars]<br>![2][gh_732_forks] | ![gh_732_commit] | [hanxinma/hanxin][gh_732] | **官网地址**<br>【汉心码源码资源】，自然码辅助码，双拼rime配置输入法，小鹤双拼，多多输入法，自然码双拼。<br> <https//hanxinma.github.io> |
-| ![9][gh_735_stars]<br>![1][gh_735_forks] | ![gh_735_commit] | [lakent/yi][gh_735] | **逸码帮助文档**<br>逸码输入法<br> <https//yb6b.github.io/yima/graceful-code/> |
-| ![9][gh_744_stars]<br>![0][gh_744_forks] | ![gh_744_commit] | [zhangxiaov/input][gh_744] | 像码输入法方案 test |
-| ![5][gh_741_stars]<br>![3][gh_741_forks] | ![gh_741_commit] | [tansongchen/input][gh_741] | **冰雪拼音**<br>谭淞宸的输入方案 |
-| ![5][gh_730_stars]<br>![1][gh_730_forks] | ![gh_730_commit] | [Flauver/jdh][gh_730] | **简单鹤网站** |
-| ![1][gh_733_stars]<br>![0][gh_733_forks] | ![gh_733_commit] | [hertz-hwang/hao][gh_733] | **好码网站**<br> <https//hertz-hwang.github.io/hao> |
-| ![234][gh_729_stars]<br>![18][gh_729_forks]<br>🎋 | ![gh_729_commit] | [fcitx/mozc][gh_729] | Mozc - a Japanese Input Method Editor designed for multi-platform |
-| ![519][gh_745_stars]<br>![0][gh_745_forks] | ![gh_745_commit] | [sunpinyin/sunpinyin][gh_745] | A statistical language model based Chinese input method<br> <http//sunpinyin.org> |
+| ![3051][gh_730_stars]<br>![615][gh_730_forks] | ![gh_730_commit] | [google/mozc][gh_730] | Mozc - a Japanese Input Method Editor designed for multi-platform |
+| ![2663][gh_726_stars]<br>![202][gh_726_forks] | ![gh_726_commit] | [fcitx/fcitx5][gh_726] | **Resources**<br>Next generation of fcitx, cross-platform input method framework.<br> <https//fcitx-im.org/wiki/Fcitx_5> |
+| ![1548][gh_725_stars]<br>![261][gh_725_forks] | ![gh_725_commit] | [EasyIME/PIME][gh_725] | Develop input methods for Windows easily with Python and node.js |
+| ![421][gh_741_stars]<br>![68][gh_741_forks] | ![gh_741_commit] | [yanhuacuo/98wubi-tables][gh_741] | **98五笔资源库**<br>98五笔基础码表 |
+| ![222][gh_733_stars]<br>![23][gh_733_forks] | ![gh_733_commit] | [Jackchows/Cangjie5][gh_733] | 倉頡五代補完計劃 |
+| ![93][gh_738_stars]<br>![12][gh_738_forks] | ![gh_738_commit] | [sbsrf/sbsrf][gh_738] | 声笔输入法<br> <https//sbxlm.github.io/about> |
+| ![59][gh_727_stars]<br>![40][gh_727_forks] | ![gh_727_commit] | [fcitx/libime][gh_727] | 【Fcitx，作者博文】 <https//www.csslayer.info/wordpress/fcitx-dev/libime-intro-1/> |
+| ![49][gh_724_stars]<br>![18][gh_724_forks] | ![gh_724_commit] | [definite/ibus-table-chinese][gh_724] | Chinese tables for IBus-Table<br> <http//code.google.com/p/ibus/> |
+| ![42][gh_742_stars]<br>![12][gh_742_forks] | ![gh_742_commit] | [yanhuacuo/98wubi-unicode][gh_742] | **到 98五笔资源库 中，下载【小狼毫98五笔】与【字体支持】**<br>98五笔超大字符集码表 |
+| ![32][gh_736_stars]<br>![30][gh_736_forks] | ![gh_736_commit] | [phuang/ibus-anthy][gh_736] | The anthy engine for IBus |
+| ![30][gh_723_stars]<br>![5][gh_723_forks] | ![gh_723_commit] | [beavailable/better-wubi][gh_723] | 五笔输入法码表 |
+| ![28][gh_739_stars]<br>![1][gh_739_forks] | ![gh_739_commit] | [siuze/ShanRenMaLTS][gh_739] | 【山人码LTS】是山人全息码输入方案的长期支持版。该方案继承了谢振斌、持双山、疏影孤桐、五磅兔、张仓等前辈的大部分山人码方案设计，单字码表已完全覆盖Unicode15.1内10万字余汉字。<br> <https//siuze.github.io/ShanRenMaLTS/> |
+| ![19][gh_737_stars]<br>![1][gh_737_forks] | ![gh_737_commit] | [pimgeek/zen-tiger-code][gh_737] | **禅意虎码 (zen-tiger-code)**<br>面向汉字盲打爱好者的魔改版虎码输入方案（虎码新手请勿使用） |
+| ![12][gh_735_stars]<br>![0][gh_735_forks] | ![gh_735_commit] | [orbitoo/kumo][gh_735] | **我的個人輸入方案雲碼** |
+| ![10][gh_731_stars]<br>![2][gh_731_forks] | ![gh_731_commit] | [hanxinma/hanxin][gh_731] | **官网地址**<br>【汉心码源码资源】，自然码辅助码，双拼rime配置输入法，小鹤双拼，多多输入法，自然码双拼。<br> <https//hanxinma.github.io> |
+| ![9][gh_734_stars]<br>![1][gh_734_forks] | ![gh_734_commit] | [lakent/yi][gh_734] | **逸码帮助文档**<br>逸码输入法<br> <https//yb6b.github.io/yima/graceful-code/> |
+| ![9][gh_743_stars]<br>![0][gh_743_forks] | ![gh_743_commit] | [zhangxiaov/input][gh_743] | 像码输入法方案 test |
+| ![5][gh_740_stars]<br>![3][gh_740_forks] | ![gh_740_commit] | [tansongchen/input][gh_740] | **冰雪拼音**<br>谭淞宸的输入方案 |
+| ![5][gh_729_stars]<br>![1][gh_729_forks] | ![gh_729_commit] | [Flauver/jdh][gh_729] | **简单鹤网站** |
+| ![1][gh_732_stars]<br>![0][gh_732_forks] | ![gh_732_commit] | [hertz-hwang/hao][gh_732] | **好码网站**<br> <https//hertz-hwang.github.io/hao> |
+| ![234][gh_728_stars]<br>![18][gh_728_forks]<br>🎋 | ![gh_728_commit] | [fcitx/mozc][gh_728] | Mozc - a Japanese Input Method Editor designed for multi-platform |
+| ![519][gh_744_stars]<br>![0][gh_744_forks] | ![gh_744_commit] | [sunpinyin/sunpinyin][gh_744] | A statistical language model based Chinese input method<br> <http//sunpinyin.org> |
 |  | 📝 | [zhuanlan.zhihu.com/p/710122624](https://zhuanlan.zhihu.com/p/710122624) | 【纤夫张-中文输入法列表<https//dieken.gitlab.io/posts/chinese-input-methods/>】 |
 |  | 📝 | [codeberg.org/chewing/windows-chewing-tsf](https://codeberg.org/chewing/windows-chewing-tsf) | 【新酷音自由軟體輸入法】 <https//github.com/chewing/windows-chewing-tsf> |
 
@@ -898,185 +898,185 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 
 | 收藏 | 更新 | 仓库 | 说明 |
 | --- | --- | --- | --- |
-| ![23219][gh_763_stars]<br>![971][gh_763_forks] | ![gh_763_commit] | [pqrs-org/Karabiner-Elements][gh_763] | Karabiner-Elements is a powerful tool for customizing keyboards on macOS<br> <https//karabiner-elements.pqrs.org/> |
-| ![10141][gh_747_stars]<br>![1092][gh_747_forks] | ![gh_747_commit] | [BYVoid/OpenCC][gh_747] | **Open Chinese Convert 開放中文轉換**<br>Library for conversion between Traditional and Simplified Chinese<br> <https//opencc.byvoid.com/> |
-| ![5697][gh_760_stars]<br>![3287][gh_760_forks] | ![gh_760_commit] | [microsoft/Windows-classic-samples][gh_760] | **Windows classic samples**<br>This repo contains samples that demonstrate the API used in Windows classic desktop applications. |
-| ![4321][gh_748_stars]<br>![301][gh_748_forks] | ![gh_748_commit] | [esbatmop/MNBVC][gh_748] | MNBVC(Massive Never-ending BT Vast Chinese corpus)超大规模中文语料集。对标chatGPT训练的40T数据。MNBVC数据集不但包括主流文化，也包括各个小众文化甚至火星文的数据。MNBVC数据集包括新闻、作文、小说、书籍、杂志、论文、台词、帖子、wiki、古诗、歌词、商品介绍、笑话、糗事、聊天记录等一切形式的纯文本中文数据。 |
-| ![2752][gh_769_stars]<br>![784][gh_769_forks] | ![gh_769_commit] | [sxei/pinyinjs][gh_769] | 一个实现汉字与拼音互转的小巧web工具库，演示地址<br> <http//demo.haoji.me/pinyinjs/> |
-| ![1445][gh_746_stars]<br>![132][gh_746_forks] | ![gh_746_commit] | [BlueSky-07/Shuang][gh_746] | **Shuang / 双拼练习**<br>pencil2 双拼练习<br> <https//api.ihint.me/shuang> |
-| ![1116][gh_749_stars]<br>![50][gh_749_forks] | ![gh_749_commit] | [felixonmars/fcitx5-pinyin-zhwiki][gh_749] | Fcitx 5 Pinyin Dictionary from zh.wikipedia.org |
-| ![642][gh_766_stars]<br>![105][gh_766_forks] | ![gh_766_commit] | [s-yata/marisa-trie][gh_766] | **README**<br>MARISA Matching Algorithm with Recursively Implemented StorAge |
-| ![318][gh_764_stars]<br>![116][gh_764_forks] | ![gh_764_commit] | [rime-aca/corpus][gh_764] | 古典中文語料庫 |
-| ![156][gh_768_stars]<br>![3][gh_768_forks] | ![gh_768_commit] | [suiginko/moetype][gh_768] | 基于萌娘百科词条的输入法词库 |
-| ![115][gh_762_stars]<br>![23][gh_762_forks] | ![gh_762_commit] | [owenyang0/easy-typer][gh_762] | **本人是个五笔爱好者，也一直在使用五笔，曾经(差不多10年前了)也做过Windows平台的跟打器易跟打Windows版。**<br>木易跟打器macOS平台可直接载文的跟打器，mac跟打器<br> <https//typer.owenyang.top> |
-| ![101][gh_759_stars]<br>![16][gh_759_forks] | ![gh_759_commit] | [macroxue/shuangpin][gh_759] | **输入法生成器**<br>双拼方案评测、优化和生成工具 - A keyboard layout optimizer for Chinese double-pinyin (shuangpin) input method.<br> <https//macroxue.github.io/shuangpin/eval.html> |
-| ![61][gh_757_stars]<br>![12][gh_757_forks] | ![gh_757_commit] | [jimmy54/iRime-Resource][gh_757] | **iRime内置方案**<br>iRime相关资源 |
-| ![54][gh_758_stars]<br>![4][gh_758_forks] | ![gh_758_commit] | [kahaani/gatian][gh_758] | 潮语拼音教程 (A tutorial on Teochew phonology). All rights reserved.<br> <https//kahaani.github.io/gatian/> |
-| ![44][gh_750_stars]<br>![8][gh_750_forks] | ![gh_750_commit] | [forfudan/GujiCC][gh_750] | **古籍通規繁體標準**<br>OpenCC 繁簡轉換之大陸古籍標準 -《古籍印刷通用字規範字形表》 |
-| ![29][gh_753_stars]<br>![7][gh_753_forks] | ![gh_753_commit] | [hanzi-chai/libchai][gh_753] | **libchai 汉字编码输入方案优化算法**<br>汉字编码输入方案核心算法 |
-| ![27][gh_756_stars]<br>![1][gh_756_forks] | ![gh_756_commit] | [impishian/input_method][gh_756] | 一些汉字输入法简介 |
-| ![25][gh_751_stars]<br>![3][gh_751_forks] | ![gh_751_commit] | [gaboolic/moqima-tables][gh_751] | 墨奇码的拆分码表，可用于制作双拼辅助码或者形码。已完成G​B18030汉字的拆分 |
-| ![24][gh_761_stars]<br>![3][gh_761_forks] | ![gh_761_commit] | [nopdan/gosmq][gh_761] | **在 assets 文件夹下查看预览图。**<br>昙花赛码器 - 最快的赛码器（对码表类输入方案针对指定文本进行评估）。 |
-| ![20][gh_765_stars]<br>![0][gh_765_forks] | ![gh_765_commit] | [rimeinn/ime.nvim][gh_765] | auto switch IME for neovim. 如何在 Vim 中方便的输入汉字（CJKV characters）<br> <https//ime-nvim.readthedocs.io/> |
-| ![16][gh_771_stars]<br>![3][gh_771_forks] | ![gh_771_commit] | [xunux/hakka-culture][gh_771] | **hakka-dict**<br>收集客家語言用字、短語、諺語、歌謠和客家語言拼音。 |
-| ![12][gh_755_stars]<br>![3][gh_755_forks] | ![gh_755_commit] | [hertz-hwang/code_genie][gh_755] | **CodeGenie**<br>基于模拟退火（SA）与自适应多候选热浴（AMHB）算法的高性能汉字输入法编码优化工具，支持多目标优化。 |
-| ![10][gh_770_stars]<br>![4][gh_770_forks] | ![gh_770_commit] | [tansongchen/ding][gh_770] | 顶功 · 集萃<br> <https//ding.tansongchen.com> |
-| ![6][gh_767_stars]<br>![0][gh_767_forks] | ![gh_767_commit] | [sgalal/rime-opencc-latest][gh_767] | Customize rime input schemata to use the latest OpenCC dictionaries |
-| ![5][gh_752_stars]<br>![0][gh_752_forks] | ![gh_752_commit] | [GarthTB/cn-input-encode][gh_752] | **Chinese Input Encode**<br>Optimal input-method encoding solver for Chinese text / 特定输入法下中文文本的最优编码 |
-| ![2][gh_754_stars]<br>![2][gh_754_forks] | ![gh_754_commit] | [hanzi-chai/libchai-smdc][gh_754] | **libchai-smdc 汉字编码算法・四（三）码定长特化**<br>汉字编码算法・四码定长特化 |
-| ![0][gh_774_stars]<br>![0][gh_774_forks] | ![gh_774_commit] | [sgalal/rime-opencc-32bit-latest][gh_774] | Customize rime input schemata to use the latest OpenCC dictionaries (32-bit) |
-| ![0][gh_773_stars]<br>![0][gh_773_forks] | ![gh_773_commit] | [ha-pin/ime-guide][gh_773] | **Welcome to Slidev!**<br>Hapin Rime 方案使用指南<br> <https//ha-pin.github.io/ime-guide> |
-| ![0][gh_772_stars]<br>![0][gh_772_forks] | ![gh_772_commit] | [amorphobia/jiandao-primer][gh_772] | **星空键道初探**<br>给初学者的键道教程<br> <https//book.xuesong.io/jiandao-primer> |
+| ![23258][gh_762_stars]<br>![969][gh_762_forks] | ![gh_762_commit] | [pqrs-org/Karabiner-Elements][gh_762] | Karabiner-Elements is a powerful tool for customizing keyboards on macOS<br> <https//karabiner-elements.pqrs.org/> |
+| ![10161][gh_746_stars]<br>![1091][gh_746_forks] | ![gh_746_commit] | [BYVoid/OpenCC][gh_746] | **Open Chinese Convert 開放中文轉換**<br>Library for conversion between Traditional and Simplified Chinese<br> <https//opencc.byvoid.com/> |
+| ![5699][gh_759_stars]<br>![3286][gh_759_forks] | ![gh_759_commit] | [microsoft/Windows-classic-samples][gh_759] | **Windows classic samples**<br>This repo contains samples that demonstrate the API used in Windows classic desktop applications. |
+| ![4327][gh_747_stars]<br>![302][gh_747_forks] | ![gh_747_commit] | [esbatmop/MNBVC][gh_747] | MNBVC(Massive Never-ending BT Vast Chinese corpus)超大规模中文语料集。对标chatGPT训练的40T数据。MNBVC数据集不但包括主流文化，也包括各个小众文化甚至火星文的数据。MNBVC数据集包括新闻、作文、小说、书籍、杂志、论文、台词、帖子、wiki、古诗、歌词、商品介绍、笑话、糗事、聊天记录等一切形式的纯文本中文数据。 |
+| ![2751][gh_768_stars]<br>![783][gh_768_forks] | ![gh_768_commit] | [sxei/pinyinjs][gh_768] | 一个实现汉字与拼音互转的小巧web工具库，演示地址<br> <http//demo.haoji.me/pinyinjs/> |
+| ![1444][gh_745_stars]<br>![133][gh_745_forks] | ![gh_745_commit] | [BlueSky-07/Shuang][gh_745] | **Shuang / 双拼练习**<br>pencil2 双拼练习<br> <https//api.ihint.me/shuang> |
+| ![1117][gh_748_stars]<br>![50][gh_748_forks] | ![gh_748_commit] | [felixonmars/fcitx5-pinyin-zhwiki][gh_748] | Fcitx 5 Pinyin Dictionary from zh.wikipedia.org |
+| ![643][gh_765_stars]<br>![105][gh_765_forks] | ![gh_765_commit] | [s-yata/marisa-trie][gh_765] | **README**<br>MARISA Matching Algorithm with Recursively Implemented StorAge |
+| ![319][gh_763_stars]<br>![116][gh_763_forks] | ![gh_763_commit] | [rime-aca/corpus][gh_763] | 古典中文語料庫 |
+| ![157][gh_767_stars]<br>![3][gh_767_forks] | ![gh_767_commit] | [suiginko/moetype][gh_767] | 基于萌娘百科词条的输入法词库 |
+| ![115][gh_761_stars]<br>![23][gh_761_forks] | ![gh_761_commit] | [owenyang0/easy-typer][gh_761] | **本人是个五笔爱好者，也一直在使用五笔，曾经(差不多10年前了)也做过Windows平台的跟打器易跟打Windows版。**<br>木易跟打器macOS平台可直接载文的跟打器，mac跟打器<br> <https//typer.owenyang.top> |
+| ![101][gh_758_stars]<br>![16][gh_758_forks] | ![gh_758_commit] | [macroxue/shuangpin][gh_758] | **输入法生成器**<br>双拼方案评测、优化和生成工具 - A keyboard layout optimizer for Chinese double-pinyin (shuangpin) input method.<br> <https//macroxue.github.io/shuangpin/eval.html> |
+| ![61][gh_756_stars]<br>![12][gh_756_forks] | ![gh_756_commit] | [jimmy54/iRime-Resource][gh_756] | **iRime内置方案**<br>iRime相关资源 |
+| ![54][gh_757_stars]<br>![4][gh_757_forks] | ![gh_757_commit] | [kahaani/gatian][gh_757] | 潮语拼音教程 (A tutorial on Teochew phonology). All rights reserved.<br> <https//kahaani.github.io/gatian/> |
+| ![44][gh_749_stars]<br>![8][gh_749_forks] | ![gh_749_commit] | [forfudan/GujiCC][gh_749] | **古籍通規繁體標準**<br>OpenCC 繁簡轉換之大陸古籍標準 -《古籍印刷通用字規範字形表》 |
+| ![29][gh_752_stars]<br>![7][gh_752_forks] | ![gh_752_commit] | [hanzi-chai/libchai][gh_752] | **libchai 汉字编码输入方案优化算法**<br>汉字编码输入方案核心算法 |
+| ![27][gh_755_stars]<br>![1][gh_755_forks] | ![gh_755_commit] | [impishian/input_method][gh_755] | 一些汉字输入法简介 |
+| ![25][gh_750_stars]<br>![3][gh_750_forks] | ![gh_750_commit] | [gaboolic/moqima-tables][gh_750] | 墨奇码的拆分码表，可用于制作双拼辅助码或者形码。已完成G​B18030汉字的拆分 |
+| ![24][gh_760_stars]<br>![3][gh_760_forks] | ![gh_760_commit] | [nopdan/gosmq][gh_760] | **在 assets 文件夹下查看预览图。**<br>昙花赛码器 - 最快的赛码器（对码表类输入方案针对指定文本进行评估）。 |
+| ![20][gh_764_stars]<br>![0][gh_764_forks] | ![gh_764_commit] | [rimeinn/ime.nvim][gh_764] | auto switch IME for neovim. 如何在 Vim 中方便的输入汉字（CJKV characters）<br> <https//ime-nvim.readthedocs.io/> |
+| ![16][gh_770_stars]<br>![3][gh_770_forks] | ![gh_770_commit] | [xunux/hakka-culture][gh_770] | **hakka-dict**<br>收集客家語言用字、短語、諺語、歌謠和客家語言拼音。 |
+| ![12][gh_754_stars]<br>![3][gh_754_forks] | ![gh_754_commit] | [hertz-hwang/code_genie][gh_754] | **CodeGenie**<br>基于模拟退火（SA）与自适应多候选热浴（AMHB）算法的高性能汉字输入法编码优化工具，支持多目标优化。 |
+| ![10][gh_769_stars]<br>![4][gh_769_forks] | ![gh_769_commit] | [tansongchen/ding][gh_769] | 顶功 · 集萃<br> <https//ding.tansongchen.com> |
+| ![6][gh_766_stars]<br>![0][gh_766_forks] | ![gh_766_commit] | [sgalal/rime-opencc-latest][gh_766] | Customize rime input schemata to use the latest OpenCC dictionaries |
+| ![5][gh_751_stars]<br>![0][gh_751_forks] | ![gh_751_commit] | [GarthTB/cn-input-encode][gh_751] | **Chinese Input Encode**<br>Optimal input-method encoding solver for Chinese text / 特定输入法下中文文本的最优编码 |
+| ![2][gh_753_stars]<br>![2][gh_753_forks] | ![gh_753_commit] | [hanzi-chai/libchai-smdc][gh_753] | **libchai-smdc 汉字编码算法・四（三）码定长特化**<br>汉字编码算法・四码定长特化 |
+| ![0][gh_773_stars]<br>![0][gh_773_forks] | ![gh_773_commit] | [sgalal/rime-opencc-32bit-latest][gh_773] | Customize rime input schemata to use the latest OpenCC dictionaries (32-bit) |
+| ![0][gh_772_stars]<br>![0][gh_772_forks] | ![gh_772_commit] | [ha-pin/ime-guide][gh_772] | **Welcome to Slidev!**<br>Hapin Rime 方案使用指南<br> <https//ha-pin.github.io/ime-guide> |
+| ![0][gh_771_stars]<br>![0][gh_771_forks] | ![gh_771_commit] | [amorphobia/jiandao-primer][gh_771] | **星空键道初探**<br>给初学者的键道教程<br> <https//book.xuesong.io/jiandao-primer> |
 |  | 🩹 | ~~[zispace/ciku-ime](https://github.com/zispace/ciku-ime)~~ | -- |
 
-[gh_024]: https://github.com/rime/weasel
-[gh_024_stars]: https://img.shields.io/github/stars/rime/weasel?style=flat-square
-[gh_024_forks]: https://img.shields.io/github/forks/rime/weasel?style=flat-square
-[gh_024_commit]: https://img.shields.io/github/last-commit/rime/weasel?style=flat-square&label=update
-[gh_023]: https://github.com/rime/squirrel
-[gh_023_stars]: https://img.shields.io/github/stars/rime/squirrel?style=flat-square
-[gh_023_forks]: https://img.shields.io/github/forks/rime/squirrel?style=flat-square
-[gh_023_commit]: https://img.shields.io/github/last-commit/rime/squirrel?style=flat-square&label=update
-[gh_006]: https://github.com/fcitx5-android/fcitx5-android
-[gh_006_stars]: https://img.shields.io/github/stars/fcitx5-android/fcitx5-android?style=flat-square
-[gh_006_forks]: https://img.shields.io/github/forks/fcitx5-android/fcitx5-android?style=flat-square
-[gh_006_commit]: https://img.shields.io/github/last-commit/fcitx5-android/fcitx5-android?style=flat-square&label=update
-[gh_021]: https://github.com/osfans/trime
-[gh_021_stars]: https://img.shields.io/github/stars/osfans/trime?style=flat-square
-[gh_021_forks]: https://img.shields.io/github/forks/osfans/trime?style=flat-square
-[gh_021_commit]: https://img.shields.io/github/last-commit/osfans/trime?style=flat-square&label=update
-[gh_011]: https://github.com/gurecn/YuyanIme
-[gh_011_stars]: https://img.shields.io/github/stars/gurecn/YuyanIme?style=flat-square
-[gh_011_forks]: https://img.shields.io/github/forks/gurecn/YuyanIme?style=flat-square
-[gh_011_commit]: https://img.shields.io/github/last-commit/gurecn/YuyanIme?style=flat-square&label=update
-[gh_036]: https://github.com/Cyletix/CyIME
-[gh_036_stars]: https://img.shields.io/github/stars/Cyletix/CyIME?style=flat-square
-[gh_036_forks]: https://img.shields.io/github/forks/Cyletix/CyIME?style=flat-square
-[gh_036_commit]: https://img.shields.io/github/last-commit/Cyletix/CyIME?style=flat-square&label=update
-[gh_018]: https://github.com/Mark24Code/rime-auto-deploy
-[gh_018_stars]: https://img.shields.io/github/stars/Mark24Code/rime-auto-deploy?style=flat-square
-[gh_018_forks]: https://img.shields.io/github/forks/Mark24Code/rime-auto-deploy?style=flat-square
-[gh_018_commit]: https://img.shields.io/github/last-commit/Mark24Code/rime-auto-deploy?style=flat-square&label=update
-[gh_013]: https://github.com/imfuxiao/Hamster
-[gh_013_stars]: https://img.shields.io/github/stars/imfuxiao/Hamster?style=flat-square
-[gh_013_forks]: https://img.shields.io/github/forks/imfuxiao/Hamster?style=flat-square
-[gh_013_commit]: https://img.shields.io/github/last-commit/imfuxiao/Hamster?style=flat-square&label=update
-[gh_033]: https://github.com/ximeiorg/Xime
-[gh_033_stars]: https://img.shields.io/github/stars/ximeiorg/Xime?style=flat-square
-[gh_033_forks]: https://img.shields.io/github/forks/ximeiorg/Xime?style=flat-square
-[gh_033_commit]: https://img.shields.io/github/last-commit/ximeiorg/Xime?style=flat-square&label=update
-[gh_022]: https://github.com/rime/ibus-rime
-[gh_022_stars]: https://img.shields.io/github/stars/rime/ibus-rime?style=flat-square
-[gh_022_forks]: https://img.shields.io/github/forks/rime/ibus-rime?style=flat-square
-[gh_022_commit]: https://img.shields.io/github/last-commit/rime/ibus-rime?style=flat-square&label=update
-[gh_004]: https://github.com/fcitx/fcitx5-macos
-[gh_004_stars]: https://img.shields.io/github/stars/fcitx/fcitx5-macos?style=flat-square
-[gh_004_forks]: https://img.shields.io/github/forks/fcitx/fcitx5-macos?style=flat-square
-[gh_004_commit]: https://img.shields.io/github/last-commit/fcitx/fcitx5-macos?style=flat-square&label=update
-[gh_002]: https://github.com/DogLooksGood/emacs-rime
-[gh_002_stars]: https://img.shields.io/github/stars/DogLooksGood/emacs-rime?style=flat-square
-[gh_002_forks]: https://img.shields.io/github/forks/DogLooksGood/emacs-rime?style=flat-square
-[gh_002_commit]: https://img.shields.io/github/last-commit/DogLooksGood/emacs-rime?style=flat-square&label=update
-[gh_005]: https://github.com/fcitx/fcitx5-rime
-[gh_005_stars]: https://img.shields.io/github/stars/fcitx/fcitx5-rime?style=flat-square
-[gh_005_forks]: https://img.shields.io/github/forks/fcitx/fcitx5-rime?style=flat-square
-[gh_005_commit]: https://img.shields.io/github/last-commit/fcitx/fcitx5-rime?style=flat-square&label=update
-[gh_017]: https://github.com/LibreService/my_rime
-[gh_017_stars]: https://img.shields.io/github/stars/LibreService/my_rime?style=flat-square
-[gh_017_forks]: https://img.shields.io/github/forks/LibreService/my_rime?style=flat-square
-[gh_017_commit]: https://img.shields.io/github/last-commit/LibreService/my_rime?style=flat-square&label=update
-[gh_010]: https://github.com/gaboolic/moqi-im-windows
-[gh_010_stars]: https://img.shields.io/github/stars/gaboolic/moqi-im-windows?style=flat-square
-[gh_010_forks]: https://img.shields.io/github/forks/gaboolic/moqi-im-windows?style=flat-square
-[gh_010_commit]: https://img.shields.io/github/last-commit/gaboolic/moqi-im-windows?style=flat-square&label=update
-[gh_014]: https://github.com/jimmy54/iRime
-[gh_014_stars]: https://img.shields.io/github/stars/jimmy54/iRime?style=flat-square
-[gh_014_forks]: https://img.shields.io/github/forks/jimmy54/iRime?style=flat-square
-[gh_014_commit]: https://img.shields.io/github/last-commit/jimmy54/iRime?style=flat-square&label=update
-[gh_035]: https://github.com/zhangjh/suyan-site
-[gh_035_stars]: https://img.shields.io/github/stars/zhangjh/suyan-site?style=flat-square
-[gh_035_forks]: https://img.shields.io/github/forks/zhangjh/suyan-site?style=flat-square
-[gh_035_commit]: https://img.shields.io/github/last-commit/zhangjh/suyan-site?style=flat-square&label=update
-[gh_008]: https://github.com/FydeOS/fydeRhythm
-[gh_008_stars]: https://img.shields.io/github/stars/FydeOS/fydeRhythm?style=flat-square
-[gh_008_forks]: https://img.shields.io/github/forks/FydeOS/fydeRhythm?style=flat-square
-[gh_008_commit]: https://img.shields.io/github/last-commit/FydeOS/fydeRhythm?style=flat-square&label=update
-[gh_027]: https://github.com/rimeinn/rabbit
-[gh_027_stars]: https://img.shields.io/github/stars/rimeinn/rabbit?style=flat-square
-[gh_027_forks]: https://img.shields.io/github/forks/rimeinn/rabbit?style=flat-square
-[gh_027_commit]: https://img.shields.io/github/last-commit/rimeinn/rabbit?style=flat-square&label=update
-[gh_009]: https://github.com/gaboolic/moqi-im-android
-[gh_009_stars]: https://img.shields.io/github/stars/gaboolic/moqi-im-android?style=flat-square
-[gh_009_forks]: https://img.shields.io/github/forks/gaboolic/moqi-im-android?style=flat-square
-[gh_009_commit]: https://img.shields.io/github/last-commit/gaboolic/moqi-im-android?style=flat-square&label=update
-[gh_003]: https://github.com/fcitx-contrib/fcitx5-windows
-[gh_003_stars]: https://img.shields.io/github/stars/fcitx-contrib/fcitx5-windows?style=flat-square
-[gh_003_forks]: https://img.shields.io/github/forks/fcitx-contrib/fcitx5-windows?style=flat-square
-[gh_003_commit]: https://img.shields.io/github/last-commit/fcitx-contrib/fcitx5-windows?style=flat-square&label=update
-[gh_012]: https://github.com/hchunhui/ibus-rime.AppImage
-[gh_012_stars]: https://img.shields.io/github/stars/hchunhui/ibus-rime.AppImage?style=flat-square
-[gh_012_forks]: https://img.shields.io/github/forks/hchunhui/ibus-rime.AppImage?style=flat-square
-[gh_012_commit]: https://img.shields.io/github/last-commit/hchunhui/ibus-rime.AppImage?style=flat-square&label=update
-[gh_016]: https://github.com/levelel/outwit-project-index
-[gh_016_stars]: https://img.shields.io/github/stars/levelel/outwit-project-index?style=flat-square
-[gh_016_forks]: https://img.shields.io/github/forks/levelel/outwit-project-index?style=flat-square
-[gh_016_commit]: https://img.shields.io/github/last-commit/levelel/outwit-project-index?style=flat-square&label=update
-[gh_028]: https://github.com/rimeinn/rime.nvim
-[gh_028_stars]: https://img.shields.io/github/stars/rimeinn/rime.nvim?style=flat-square
-[gh_028_forks]: https://img.shields.io/github/forks/rimeinn/rime.nvim?style=flat-square
-[gh_028_commit]: https://img.shields.io/github/last-commit/rimeinn/rime.nvim?style=flat-square&label=update
-[gh_025]: https://github.com/rimeinn/coc-rime
-[gh_025_stars]: https://img.shields.io/github/stars/rimeinn/coc-rime?style=flat-square
-[gh_025_forks]: https://img.shields.io/github/forks/rimeinn/coc-rime?style=flat-square
-[gh_025_commit]: https://img.shields.io/github/last-commit/rimeinn/coc-rime?style=flat-square&label=update
-[gh_026]: https://github.com/rimeinn/fcitx5-rime.js
-[gh_026_stars]: https://img.shields.io/github/stars/rimeinn/fcitx5-rime.js?style=flat-square
-[gh_026_forks]: https://img.shields.io/github/forks/rimeinn/fcitx5-rime.js?style=flat-square
-[gh_026_commit]: https://img.shields.io/github/last-commit/rimeinn/fcitx5-rime.js?style=flat-square&label=update
+[gh_025]: https://github.com/rime/weasel
+[gh_025_stars]: https://img.shields.io/github/stars/rime/weasel?style=flat-square
+[gh_025_forks]: https://img.shields.io/github/forks/rime/weasel?style=flat-square
+[gh_025_commit]: https://img.shields.io/github/last-commit/rime/weasel?style=flat-square&label=update
+[gh_024]: https://github.com/rime/squirrel
+[gh_024_stars]: https://img.shields.io/github/stars/rime/squirrel?style=flat-square
+[gh_024_forks]: https://img.shields.io/github/forks/rime/squirrel?style=flat-square
+[gh_024_commit]: https://img.shields.io/github/last-commit/rime/squirrel?style=flat-square&label=update
+[gh_007]: https://github.com/fcitx5-android/fcitx5-android
+[gh_007_stars]: https://img.shields.io/github/stars/fcitx5-android/fcitx5-android?style=flat-square
+[gh_007_forks]: https://img.shields.io/github/forks/fcitx5-android/fcitx5-android?style=flat-square
+[gh_007_commit]: https://img.shields.io/github/last-commit/fcitx5-android/fcitx5-android?style=flat-square&label=update
+[gh_022]: https://github.com/osfans/trime
+[gh_022_stars]: https://img.shields.io/github/stars/osfans/trime?style=flat-square
+[gh_022_forks]: https://img.shields.io/github/forks/osfans/trime?style=flat-square
+[gh_022_commit]: https://img.shields.io/github/last-commit/osfans/trime?style=flat-square&label=update
+[gh_012]: https://github.com/gurecn/YuyanIme-android
+[gh_012_stars]: https://img.shields.io/github/stars/gurecn/YuyanIme-android?style=flat-square
+[gh_012_forks]: https://img.shields.io/github/forks/gurecn/YuyanIme-android?style=flat-square
+[gh_012_commit]: https://img.shields.io/github/last-commit/gurecn/YuyanIme-android?style=flat-square&label=update
+[gh_002]: https://github.com/Cyletix/CyIME
+[gh_002_stars]: https://img.shields.io/github/stars/Cyletix/CyIME?style=flat-square
+[gh_002_forks]: https://img.shields.io/github/forks/Cyletix/CyIME?style=flat-square
+[gh_002_commit]: https://img.shields.io/github/last-commit/Cyletix/CyIME?style=flat-square&label=update
+[gh_019]: https://github.com/Mark24Code/rime-auto-deploy
+[gh_019_stars]: https://img.shields.io/github/stars/Mark24Code/rime-auto-deploy?style=flat-square
+[gh_019_forks]: https://img.shields.io/github/forks/Mark24Code/rime-auto-deploy?style=flat-square
+[gh_019_commit]: https://img.shields.io/github/last-commit/Mark24Code/rime-auto-deploy?style=flat-square&label=update
+[gh_014]: https://github.com/imfuxiao/Hamster
+[gh_014_stars]: https://img.shields.io/github/stars/imfuxiao/Hamster?style=flat-square
+[gh_014_forks]: https://img.shields.io/github/forks/imfuxiao/Hamster?style=flat-square
+[gh_014_commit]: https://img.shields.io/github/last-commit/imfuxiao/Hamster?style=flat-square&label=update
+[gh_034]: https://github.com/ximeiorg/Xime
+[gh_034_stars]: https://img.shields.io/github/stars/ximeiorg/Xime?style=flat-square
+[gh_034_forks]: https://img.shields.io/github/forks/ximeiorg/Xime?style=flat-square
+[gh_034_commit]: https://img.shields.io/github/last-commit/ximeiorg/Xime?style=flat-square&label=update
+[gh_023]: https://github.com/rime/ibus-rime
+[gh_023_stars]: https://img.shields.io/github/stars/rime/ibus-rime?style=flat-square
+[gh_023_forks]: https://img.shields.io/github/forks/rime/ibus-rime?style=flat-square
+[gh_023_commit]: https://img.shields.io/github/last-commit/rime/ibus-rime?style=flat-square&label=update
+[gh_005]: https://github.com/fcitx/fcitx5-macos
+[gh_005_stars]: https://img.shields.io/github/stars/fcitx/fcitx5-macos?style=flat-square
+[gh_005_forks]: https://img.shields.io/github/forks/fcitx/fcitx5-macos?style=flat-square
+[gh_005_commit]: https://img.shields.io/github/last-commit/fcitx/fcitx5-macos?style=flat-square&label=update
+[gh_003]: https://github.com/DogLooksGood/emacs-rime
+[gh_003_stars]: https://img.shields.io/github/stars/DogLooksGood/emacs-rime?style=flat-square
+[gh_003_forks]: https://img.shields.io/github/forks/DogLooksGood/emacs-rime?style=flat-square
+[gh_003_commit]: https://img.shields.io/github/last-commit/DogLooksGood/emacs-rime?style=flat-square&label=update
+[gh_006]: https://github.com/fcitx/fcitx5-rime
+[gh_006_stars]: https://img.shields.io/github/stars/fcitx/fcitx5-rime?style=flat-square
+[gh_006_forks]: https://img.shields.io/github/forks/fcitx/fcitx5-rime?style=flat-square
+[gh_006_commit]: https://img.shields.io/github/last-commit/fcitx/fcitx5-rime?style=flat-square&label=update
+[gh_018]: https://github.com/LibreService/my_rime
+[gh_018_stars]: https://img.shields.io/github/stars/LibreService/my_rime?style=flat-square
+[gh_018_forks]: https://img.shields.io/github/forks/LibreService/my_rime?style=flat-square
+[gh_018_commit]: https://img.shields.io/github/last-commit/LibreService/my_rime?style=flat-square&label=update
+[gh_011]: https://github.com/gaboolic/moqi-im-windows
+[gh_011_stars]: https://img.shields.io/github/stars/gaboolic/moqi-im-windows?style=flat-square
+[gh_011_forks]: https://img.shields.io/github/forks/gaboolic/moqi-im-windows?style=flat-square
+[gh_011_commit]: https://img.shields.io/github/last-commit/gaboolic/moqi-im-windows?style=flat-square&label=update
+[gh_015]: https://github.com/jimmy54/iRime
+[gh_015_stars]: https://img.shields.io/github/stars/jimmy54/iRime?style=flat-square
+[gh_015_forks]: https://img.shields.io/github/forks/jimmy54/iRime?style=flat-square
+[gh_015_commit]: https://img.shields.io/github/last-commit/jimmy54/iRime?style=flat-square&label=update
+[gh_036]: https://github.com/zhangjh/suyan-site
+[gh_036_stars]: https://img.shields.io/github/stars/zhangjh/suyan-site?style=flat-square
+[gh_036_forks]: https://img.shields.io/github/forks/zhangjh/suyan-site?style=flat-square
+[gh_036_commit]: https://img.shields.io/github/last-commit/zhangjh/suyan-site?style=flat-square&label=update
+[gh_009]: https://github.com/FydeOS/fydeRhythm
+[gh_009_stars]: https://img.shields.io/github/stars/FydeOS/fydeRhythm?style=flat-square
+[gh_009_forks]: https://img.shields.io/github/forks/FydeOS/fydeRhythm?style=flat-square
+[gh_009_commit]: https://img.shields.io/github/last-commit/FydeOS/fydeRhythm?style=flat-square&label=update
+[gh_028]: https://github.com/rimeinn/rabbit
+[gh_028_stars]: https://img.shields.io/github/stars/rimeinn/rabbit?style=flat-square
+[gh_028_forks]: https://img.shields.io/github/forks/rimeinn/rabbit?style=flat-square
+[gh_028_commit]: https://img.shields.io/github/last-commit/rimeinn/rabbit?style=flat-square&label=update
+[gh_010]: https://github.com/gaboolic/moqi-im-android
+[gh_010_stars]: https://img.shields.io/github/stars/gaboolic/moqi-im-android?style=flat-square
+[gh_010_forks]: https://img.shields.io/github/forks/gaboolic/moqi-im-android?style=flat-square
+[gh_010_commit]: https://img.shields.io/github/last-commit/gaboolic/moqi-im-android?style=flat-square&label=update
+[gh_004]: https://github.com/fcitx-contrib/fcitx5-windows
+[gh_004_stars]: https://img.shields.io/github/stars/fcitx-contrib/fcitx5-windows?style=flat-square
+[gh_004_forks]: https://img.shields.io/github/forks/fcitx-contrib/fcitx5-windows?style=flat-square
+[gh_004_commit]: https://img.shields.io/github/last-commit/fcitx-contrib/fcitx5-windows?style=flat-square&label=update
+[gh_013]: https://github.com/hchunhui/ibus-rime.AppImage
+[gh_013_stars]: https://img.shields.io/github/stars/hchunhui/ibus-rime.AppImage?style=flat-square
+[gh_013_forks]: https://img.shields.io/github/forks/hchunhui/ibus-rime.AppImage?style=flat-square
+[gh_013_commit]: https://img.shields.io/github/last-commit/hchunhui/ibus-rime.AppImage?style=flat-square&label=update
+[gh_017]: https://github.com/levelel/outwit-project-index
+[gh_017_stars]: https://img.shields.io/github/stars/levelel/outwit-project-index?style=flat-square
+[gh_017_forks]: https://img.shields.io/github/forks/levelel/outwit-project-index?style=flat-square
+[gh_017_commit]: https://img.shields.io/github/last-commit/levelel/outwit-project-index?style=flat-square&label=update
+[gh_029]: https://github.com/rimeinn/rime.nvim
+[gh_029_stars]: https://img.shields.io/github/stars/rimeinn/rime.nvim?style=flat-square
+[gh_029_forks]: https://img.shields.io/github/forks/rimeinn/rime.nvim?style=flat-square
+[gh_029_commit]: https://img.shields.io/github/last-commit/rimeinn/rime.nvim?style=flat-square&label=update
+[gh_026]: https://github.com/rimeinn/coc-rime
+[gh_026_stars]: https://img.shields.io/github/stars/rimeinn/coc-rime?style=flat-square
+[gh_026_forks]: https://img.shields.io/github/forks/rimeinn/coc-rime?style=flat-square
+[gh_026_commit]: https://img.shields.io/github/last-commit/rimeinn/coc-rime?style=flat-square&label=update
+[gh_027]: https://github.com/rimeinn/fcitx5-rime.js
+[gh_027_stars]: https://img.shields.io/github/stars/rimeinn/fcitx5-rime.js?style=flat-square
+[gh_027_forks]: https://img.shields.io/github/forks/rimeinn/fcitx5-rime.js?style=flat-square
+[gh_027_commit]: https://img.shields.io/github/last-commit/rimeinn/fcitx5-rime.js?style=flat-square&label=update
+[gh_035]: https://github.com/xkinput/keytao-app
+[gh_035_stars]: https://img.shields.io/github/stars/xkinput/keytao-app?style=flat-square
+[gh_035_forks]: https://img.shields.io/github/forks/xkinput/keytao-app?style=flat-square
+[gh_035_commit]: https://img.shields.io/github/last-commit/xkinput/keytao-app?style=flat-square&label=update
 [gh_001]: https://github.com/Cycatz/tmux-rime
 [gh_001_stars]: https://img.shields.io/github/stars/Cycatz/tmux-rime?style=flat-square
 [gh_001_forks]: https://img.shields.io/github/forks/Cycatz/tmux-rime?style=flat-square
 [gh_001_commit]: https://img.shields.io/github/last-commit/Cycatz/tmux-rime?style=flat-square&label=update
-[gh_034]: https://github.com/xkinput/keytao-app
-[gh_034_stars]: https://img.shields.io/github/stars/xkinput/keytao-app?style=flat-square
-[gh_034_forks]: https://img.shields.io/github/forks/xkinput/keytao-app?style=flat-square
-[gh_034_commit]: https://img.shields.io/github/last-commit/xkinput/keytao-app?style=flat-square&label=update
 [gh_000]: https://github.com/bczhc/rime-android
 [gh_000_stars]: https://img.shields.io/github/stars/bczhc/rime-android?style=flat-square
 [gh_000_forks]: https://img.shields.io/github/forks/bczhc/rime-android?style=flat-square
 [gh_000_commit]: https://img.shields.io/github/last-commit/bczhc/rime-android?style=flat-square&label=update
-[gh_007]: https://github.com/fxliang/weasel
-[gh_007_stars]: https://img.shields.io/github/stars/fxliang/weasel?style=flat-square
-[gh_007_forks]: https://img.shields.io/github/forks/fxliang/weasel?style=flat-square
-[gh_007_commit]: https://img.shields.io/github/last-commit/fxliang/weasel?style=flat-square&label=update
-[gh_015]: https://github.com/LEOYoon-Tsaw/squirrel
-[gh_015_stars]: https://img.shields.io/github/stars/LEOYoon-Tsaw/squirrel?style=flat-square
-[gh_015_forks]: https://img.shields.io/github/forks/LEOYoon-Tsaw/squirrel?style=flat-square
-[gh_015_commit]: https://img.shields.io/github/last-commit/LEOYoon-Tsaw/squirrel?style=flat-square&label=update
-[gh_020]: https://github.com/nova-ime/nova-windows
-[gh_020_stars]: https://img.shields.io/github/stars/nova-ime/nova-windows?style=flat-square
-[gh_020_forks]: https://img.shields.io/github/forks/nova-ime/nova-windows?style=flat-square
-[gh_020_commit]: https://img.shields.io/github/last-commit/nova-ime/nova-windows?style=flat-square&label=update
-[gh_019]: https://github.com/nova-ime/nova-macos
-[gh_019_stars]: https://img.shields.io/github/stars/nova-ime/nova-macos?style=flat-square
-[gh_019_forks]: https://img.shields.io/github/forks/nova-ime/nova-macos?style=flat-square
-[gh_019_commit]: https://img.shields.io/github/last-commit/nova-ime/nova-macos?style=flat-square&label=update
-[gh_030]: https://github.com/Techince/weasel
-[gh_030_stars]: https://img.shields.io/github/stars/Techince/weasel?style=flat-square
-[gh_030_forks]: https://img.shields.io/github/forks/Techince/weasel?style=flat-square
-[gh_030_commit]: https://img.shields.io/github/last-commit/Techince/weasel?style=flat-square&label=update
-[gh_031]: https://github.com/tumuyan/Handwriting-for-Android
-[gh_031_stars]: https://img.shields.io/github/stars/tumuyan/Handwriting-for-Android?style=flat-square
-[gh_031_forks]: https://img.shields.io/github/forks/tumuyan/Handwriting-for-Android?style=flat-square
-[gh_031_commit]: https://img.shields.io/github/last-commit/tumuyan/Handwriting-for-Android?style=flat-square&label=update
-[gh_032]: https://github.com/tumuyan/trime-without-CMake
-[gh_032_stars]: https://img.shields.io/github/stars/tumuyan/trime-without-CMake?style=flat-square
-[gh_032_forks]: https://img.shields.io/github/forks/tumuyan/trime-without-CMake?style=flat-square
-[gh_032_commit]: https://img.shields.io/github/last-commit/tumuyan/trime-without-CMake?style=flat-square&label=update
-[gh_029]: https://github.com/rimeinn/zsh-rime
-[gh_029_stars]: https://img.shields.io/github/stars/rimeinn/zsh-rime?style=flat-square
-[gh_029_forks]: https://img.shields.io/github/forks/rimeinn/zsh-rime?style=flat-square
-[gh_029_commit]: https://img.shields.io/github/last-commit/rimeinn/zsh-rime?style=flat-square&label=update
+[gh_008]: https://github.com/fxliang/weasel
+[gh_008_stars]: https://img.shields.io/github/stars/fxliang/weasel?style=flat-square
+[gh_008_forks]: https://img.shields.io/github/forks/fxliang/weasel?style=flat-square
+[gh_008_commit]: https://img.shields.io/github/last-commit/fxliang/weasel?style=flat-square&label=update
+[gh_021]: https://github.com/nova-ime/nova-windows
+[gh_021_stars]: https://img.shields.io/github/stars/nova-ime/nova-windows?style=flat-square
+[gh_021_forks]: https://img.shields.io/github/forks/nova-ime/nova-windows?style=flat-square
+[gh_021_commit]: https://img.shields.io/github/last-commit/nova-ime/nova-windows?style=flat-square&label=update
+[gh_016]: https://github.com/LEOYoon-Tsaw/squirrel
+[gh_016_stars]: https://img.shields.io/github/stars/LEOYoon-Tsaw/squirrel?style=flat-square
+[gh_016_forks]: https://img.shields.io/github/forks/LEOYoon-Tsaw/squirrel?style=flat-square
+[gh_016_commit]: https://img.shields.io/github/last-commit/LEOYoon-Tsaw/squirrel?style=flat-square&label=update
+[gh_020]: https://github.com/nova-ime/nova-macos
+[gh_020_stars]: https://img.shields.io/github/stars/nova-ime/nova-macos?style=flat-square
+[gh_020_forks]: https://img.shields.io/github/forks/nova-ime/nova-macos?style=flat-square
+[gh_020_commit]: https://img.shields.io/github/last-commit/nova-ime/nova-macos?style=flat-square&label=update
+[gh_031]: https://github.com/Techince/weasel
+[gh_031_stars]: https://img.shields.io/github/stars/Techince/weasel?style=flat-square
+[gh_031_forks]: https://img.shields.io/github/forks/Techince/weasel?style=flat-square
+[gh_031_commit]: https://img.shields.io/github/last-commit/Techince/weasel?style=flat-square&label=update
+[gh_032]: https://github.com/tumuyan/Handwriting-for-Android
+[gh_032_stars]: https://img.shields.io/github/stars/tumuyan/Handwriting-for-Android?style=flat-square
+[gh_032_forks]: https://img.shields.io/github/forks/tumuyan/Handwriting-for-Android?style=flat-square
+[gh_032_commit]: https://img.shields.io/github/last-commit/tumuyan/Handwriting-for-Android?style=flat-square&label=update
+[gh_033]: https://github.com/tumuyan/trime-without-CMake
+[gh_033_stars]: https://img.shields.io/github/stars/tumuyan/trime-without-CMake?style=flat-square
+[gh_033_forks]: https://img.shields.io/github/forks/tumuyan/trime-without-CMake?style=flat-square
+[gh_033_commit]: https://img.shields.io/github/last-commit/tumuyan/trime-without-CMake?style=flat-square&label=update
+[gh_030]: https://github.com/rimeinn/zsh-rime
+[gh_030_stars]: https://img.shields.io/github/stars/rimeinn/zsh-rime?style=flat-square
+[gh_030_forks]: https://img.shields.io/github/forks/rimeinn/zsh-rime?style=flat-square
+[gh_030_commit]: https://img.shields.io/github/last-commit/rimeinn/zsh-rime?style=flat-square&label=update
 [gh_038]: https://github.com/fcitx/fcitx-rime
 [gh_038_stars]: https://img.shields.io/github/stars/fcitx/fcitx-rime?style=flat-square
 [gh_038_forks]: https://img.shields.io/github/forks/fcitx/fcitx-rime?style=flat-square
@@ -1399,10 +1399,10 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_069_stars]: https://img.shields.io/github/stars/deepin-community/rime-wanxiang?style=flat-square
 [gh_069_forks]: https://img.shields.io/github/forks/deepin-community/rime-wanxiang?style=flat-square
 [gh_069_commit]: https://img.shields.io/github/last-commit/deepin-community/rime-wanxiang?style=flat-square&label=update
-[gh_093]: https://github.com/lotem/rime-config
-[gh_093_stars]: https://img.shields.io/github/stars/lotem/rime-config?style=flat-square
-[gh_093_forks]: https://img.shields.io/github/forks/lotem/rime-config?style=flat-square
-[gh_093_commit]: https://img.shields.io/github/last-commit/lotem/rime-config?style=flat-square&label=update
+[gh_093]: https://github.com/lotem/my-rime
+[gh_093_stars]: https://img.shields.io/github/stars/lotem/my-rime?style=flat-square
+[gh_093_forks]: https://img.shields.io/github/forks/lotem/my-rime?style=flat-square
+[gh_093_commit]: https://img.shields.io/github/last-commit/lotem/my-rime?style=flat-square&label=update
 [gh_090]: https://github.com/lanfeng2004/HyperRime
 [gh_090_stars]: https://img.shields.io/github/stars/lanfeng2004/HyperRime?style=flat-square
 [gh_090_forks]: https://img.shields.io/github/forks/lanfeng2004/HyperRime?style=flat-square
@@ -1690,6 +1690,10 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_169_stars]: https://img.shields.io/github/stars/CanCLID/rime-cantonese-schemes-editor?style=flat-square
 [gh_169_forks]: https://img.shields.io/github/forks/CanCLID/rime-cantonese-schemes-editor?style=flat-square
 [gh_169_commit]: https://img.shields.io/github/last-commit/CanCLID/rime-cantonese-schemes-editor?style=flat-square&label=update
+[gh_179]: https://github.com/lotem/rime-cli
+[gh_179_stars]: https://img.shields.io/github/stars/lotem/rime-cli?style=flat-square
+[gh_179_forks]: https://img.shields.io/github/forks/lotem/rime-cli?style=flat-square
+[gh_179_commit]: https://img.shields.io/github/last-commit/lotem/rime-cli?style=flat-square&label=update
 [gh_178]: https://github.com/KyleBing/wubi-dict-editor-web
 [gh_178_stars]: https://img.shields.io/github/stars/KyleBing/wubi-dict-editor-web?style=flat-square
 [gh_178_forks]: https://img.shields.io/github/forks/KyleBing/wubi-dict-editor-web?style=flat-square
@@ -1702,10 +1706,6 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_165_stars]: https://img.shields.io/github/stars/baopaau/rime-pinyin-translating?style=flat-square
 [gh_165_forks]: https://img.shields.io/github/forks/baopaau/rime-pinyin-translating?style=flat-square
 [gh_165_commit]: https://img.shields.io/github/last-commit/baopaau/rime-pinyin-translating?style=flat-square&label=update
-[gh_179]: https://github.com/lotem/rime-cli
-[gh_179_stars]: https://img.shields.io/github/stars/lotem/rime-cli?style=flat-square
-[gh_179_forks]: https://img.shields.io/github/forks/lotem/rime-cli?style=flat-square
-[gh_179_commit]: https://img.shields.io/github/last-commit/lotem/rime-cli?style=flat-square&label=update
 [gh_173]: https://github.com/gaboolic/librime-bert-gram
 [gh_173_stars]: https://img.shields.io/github/stars/gaboolic/librime-bert-gram?style=flat-square
 [gh_173_forks]: https://img.shields.io/github/forks/gaboolic/librime-bert-gram?style=flat-square
@@ -2242,22 +2242,22 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_345_stars]: https://img.shields.io/github/stars/Openvingen/rime-zhengma?style=flat-square
 [gh_345_forks]: https://img.shields.io/github/forks/Openvingen/rime-zhengma?style=flat-square
 [gh_345_commit]: https://img.shields.io/github/last-commit/Openvingen/rime-zhengma?style=flat-square&label=update
-[gh_336]: https://github.com/lost-melody/rime-smyh
-[gh_336_stars]: https://img.shields.io/github/stars/lost-melody/rime-smyh?style=flat-square
-[gh_336_forks]: https://img.shields.io/github/forks/lost-melody/rime-smyh?style=flat-square
-[gh_336_commit]: https://img.shields.io/github/last-commit/lost-melody/rime-smyh?style=flat-square&label=update
-[gh_349]: https://github.com/rime/rime-array
-[gh_349_stars]: https://img.shields.io/github/stars/rime/rime-array?style=flat-square
-[gh_349_forks]: https://img.shields.io/github/forks/rime/rime-array?style=flat-square
-[gh_349_commit]: https://img.shields.io/github/last-commit/rime/rime-array?style=flat-square&label=update
 [gh_319]: https://github.com/forfudan/xuma
 [gh_319_stars]: https://img.shields.io/github/stars/forfudan/xuma?style=flat-square
 [gh_319_forks]: https://img.shields.io/github/forks/forfudan/xuma?style=flat-square
 [gh_319_commit]: https://img.shields.io/github/last-commit/forfudan/xuma?style=flat-square&label=update
+[gh_336]: https://github.com/lost-melody/rime-smyh
+[gh_336_stars]: https://img.shields.io/github/stars/lost-melody/rime-smyh?style=flat-square
+[gh_336_forks]: https://img.shields.io/github/forks/lost-melody/rime-smyh?style=flat-square
+[gh_336_commit]: https://img.shields.io/github/last-commit/lost-melody/rime-smyh?style=flat-square&label=update
 [gh_340]: https://github.com/lxgw/wubi86-super
 [gh_340_stars]: https://img.shields.io/github/stars/lxgw/wubi86-super?style=flat-square
 [gh_340_forks]: https://img.shields.io/github/forks/lxgw/wubi86-super?style=flat-square
 [gh_340_commit]: https://img.shields.io/github/last-commit/lxgw/wubi86-super?style=flat-square&label=update
+[gh_349]: https://github.com/rime/rime-array
+[gh_349_stars]: https://img.shields.io/github/stars/rime/rime-array?style=flat-square
+[gh_349_forks]: https://img.shields.io/github/forks/rime/rime-array?style=flat-square
+[gh_349_commit]: https://img.shields.io/github/last-commit/rime/rime-array?style=flat-square&label=update
 [gh_348]: https://github.com/raines1220/ghcm
 [gh_348_stars]: https://img.shields.io/github/stars/raines1220/ghcm?style=flat-square
 [gh_348_forks]: https://img.shields.io/github/forks/raines1220/ghcm?style=flat-square
@@ -2498,10 +2498,6 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_394_stars]: https://img.shields.io/github/stars/THMonster/rime-cjeb?style=flat-square
 [gh_394_forks]: https://img.shields.io/github/forks/THMonster/rime-cjeb?style=flat-square
 [gh_394_commit]: https://img.shields.io/github/last-commit/THMonster/rime-cjeb?style=flat-square&label=update
-[gh_391]: https://github.com/Reniastyc/RIME_array30_ex
-[gh_391_stars]: https://img.shields.io/github/stars/Reniastyc/RIME_array30_ex?style=flat-square
-[gh_391_forks]: https://img.shields.io/github/forks/Reniastyc/RIME_array30_ex?style=flat-square
-[gh_391_commit]: https://img.shields.io/github/last-commit/Reniastyc/RIME_array30_ex?style=flat-square&label=update
 [gh_386]: https://github.com/lotem/rime-guhuwubi
 [gh_386_stars]: https://img.shields.io/github/stars/lotem/rime-guhuwubi?style=flat-square
 [gh_386_forks]: https://img.shields.io/github/forks/lotem/rime-guhuwubi?style=flat-square
@@ -2720,14 +2716,14 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_500_stars]: https://img.shields.io/github/stars/whyjz/rime-moetaigi?style=flat-square
 [gh_500_forks]: https://img.shields.io/github/forks/whyjz/rime-moetaigi?style=flat-square
 [gh_500_commit]: https://img.shields.io/github/last-commit/whyjz/rime-moetaigi?style=flat-square&label=update
-[gh_477]: https://github.com/NGLI/rime-wugniu_gninpou
-[gh_477_stars]: https://img.shields.io/github/stars/NGLI/rime-wugniu_gninpou?style=flat-square
-[gh_477_forks]: https://img.shields.io/github/forks/NGLI/rime-wugniu_gninpou?style=flat-square
-[gh_477_commit]: https://img.shields.io/github/last-commit/NGLI/rime-wugniu_gninpou?style=flat-square&label=update
 [gh_480]: https://github.com/NGLI/rime-wugniu_zaonhe
 [gh_480_stars]: https://img.shields.io/github/stars/NGLI/rime-wugniu_zaonhe?style=flat-square
 [gh_480_forks]: https://img.shields.io/github/forks/NGLI/rime-wugniu_zaonhe?style=flat-square
 [gh_480_commit]: https://img.shields.io/github/last-commit/NGLI/rime-wugniu_zaonhe?style=flat-square&label=update
+[gh_477]: https://github.com/NGLI/rime-wugniu_gninpou
+[gh_477_stars]: https://img.shields.io/github/stars/NGLI/rime-wugniu_gninpou?style=flat-square
+[gh_477_forks]: https://img.shields.io/github/forks/NGLI/rime-wugniu_gninpou?style=flat-square
+[gh_477_commit]: https://img.shields.io/github/last-commit/NGLI/rime-wugniu_gninpou?style=flat-square&label=update
 [gh_446]: https://github.com/biopolyhedron/rime-middle-chinese
 [gh_446_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-middle-chinese?style=flat-square
 [gh_446_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-middle-chinese?style=flat-square
@@ -2988,10 +2984,10 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_530_stars]: https://img.shields.io/github/stars/rime/rime-wugniu?style=flat-square
 [gh_530_forks]: https://img.shields.io/github/forks/rime/rime-wugniu?style=flat-square
 [gh_530_commit]: https://img.shields.io/github/last-commit/rime/rime-wugniu?style=flat-square&label=update
-[gh_533]: https://github.com/syndict/Syndict-Rime-Hakka-Input-Schema
-[gh_533_stars]: https://img.shields.io/github/stars/syndict/Syndict-Rime-Hakka-Input-Schema?style=flat-square
-[gh_533_forks]: https://img.shields.io/github/forks/syndict/Syndict-Rime-Hakka-Input-Schema?style=flat-square
-[gh_533_commit]: https://img.shields.io/github/last-commit/syndict/Syndict-Rime-Hakka-Input-Schema?style=flat-square&label=update
+[gh_533]: https://github.com/syndict/Syndict-Rime-Hakka-Input-Method
+[gh_533_stars]: https://img.shields.io/github/stars/syndict/Syndict-Rime-Hakka-Input-Method?style=flat-square
+[gh_533_forks]: https://img.shields.io/github/forks/syndict/Syndict-Rime-Hakka-Input-Method?style=flat-square
+[gh_533_commit]: https://img.shields.io/github/last-commit/syndict/Syndict-Rime-Hakka-Input-Method?style=flat-square&label=update
 [gh_529]: https://github.com/rime/rime-soutzoe
 [gh_529_stars]: https://img.shields.io/github/stars/rime/rime-soutzoe?style=flat-square
 [gh_529_forks]: https://img.shields.io/github/forks/rime/rime-soutzoe?style=flat-square
@@ -3008,14 +3004,14 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_509_stars]: https://img.shields.io/github/stars/CanCLID/Jyutsoeng?style=flat-square
 [gh_509_forks]: https://img.shields.io/github/forks/CanCLID/Jyutsoeng?style=flat-square
 [gh_509_commit]: https://img.shields.io/github/last-commit/CanCLID/Jyutsoeng?style=flat-square&label=update
-[gh_512]: https://github.com/cryptogun/gaulau_jyutping
-[gh_512_stars]: https://img.shields.io/github/stars/cryptogun/gaulau_jyutping?style=flat-square
-[gh_512_forks]: https://img.shields.io/github/forks/cryptogun/gaulau_jyutping?style=flat-square
-[gh_512_commit]: https://img.shields.io/github/last-commit/cryptogun/gaulau_jyutping?style=flat-square&label=update
 [gh_525]: https://github.com/rime-aca/rime-jyutping-compact
 [gh_525_stars]: https://img.shields.io/github/stars/rime-aca/rime-jyutping-compact?style=flat-square
 [gh_525_forks]: https://img.shields.io/github/forks/rime-aca/rime-jyutping-compact?style=flat-square
 [gh_525_commit]: https://img.shields.io/github/last-commit/rime-aca/rime-jyutping-compact?style=flat-square&label=update
+[gh_512]: https://github.com/cryptogun/gaulau_jyutping
+[gh_512_stars]: https://img.shields.io/github/stars/cryptogun/gaulau_jyutping?style=flat-square
+[gh_512_forks]: https://img.shields.io/github/forks/cryptogun/gaulau_jyutping?style=flat-square
+[gh_512_commit]: https://img.shields.io/github/last-commit/cryptogun/gaulau_jyutping?style=flat-square&label=update
 [gh_521]: https://github.com/Patricivs/lakyang
 [gh_521_stars]: https://img.shields.io/github/stars/Patricivs/lakyang?style=flat-square
 [gh_521_forks]: https://img.shields.io/github/forks/Patricivs/lakyang?style=flat-square
@@ -3213,14 +3209,14 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_574_stars]: https://img.shields.io/github/stars/pearapple123/rime-chunom?style=flat-square
 [gh_574_forks]: https://img.shields.io/github/forks/pearapple123/rime-chunom?style=flat-square
 [gh_574_commit]: https://img.shields.io/github/last-commit/pearapple123/rime-chunom?style=flat-square&label=update
-[gh_595]: https://github.com/yuanhao-chen-nyoeghau/rime-hentaigana
-[gh_595_stars]: https://img.shields.io/github/stars/yuanhao-chen-nyoeghau/rime-hentaigana?style=flat-square
-[gh_595_forks]: https://img.shields.io/github/forks/yuanhao-chen-nyoeghau/rime-hentaigana?style=flat-square
-[gh_595_commit]: https://img.shields.io/github/last-commit/yuanhao-chen-nyoeghau/rime-hentaigana?style=flat-square&label=update
 [gh_570]: https://github.com/miketvo/rime-ime-han-nom-data
 [gh_570_stars]: https://img.shields.io/github/stars/miketvo/rime-ime-han-nom-data?style=flat-square
 [gh_570_forks]: https://img.shields.io/github/forks/miketvo/rime-ime-han-nom-data?style=flat-square
 [gh_570_commit]: https://img.shields.io/github/last-commit/miketvo/rime-ime-han-nom-data?style=flat-square&label=update
+[gh_595]: https://github.com/yuanhao-chen-nyoeghau/rime-hentaigana
+[gh_595_stars]: https://img.shields.io/github/stars/yuanhao-chen-nyoeghau/rime-hentaigana?style=flat-square
+[gh_595_forks]: https://img.shields.io/github/forks/yuanhao-chen-nyoeghau/rime-hentaigana?style=flat-square
+[gh_595_commit]: https://img.shields.io/github/last-commit/yuanhao-chen-nyoeghau/rime-hentaigana?style=flat-square&label=update
 [gh_577]: https://github.com/rime-aca/rime-hangyl
 [gh_577_stars]: https://img.shields.io/github/stars/rime-aca/rime-hangyl?style=flat-square
 [gh_577_forks]: https://img.shields.io/github/forks/rime-aca/rime-hangyl?style=flat-square
@@ -3261,6 +3257,14 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_540_stars]: https://img.shields.io/github/stars/arpcn/rime-tibetan?style=flat-square
 [gh_540_forks]: https://img.shields.io/github/forks/arpcn/rime-tibetan?style=flat-square
 [gh_540_commit]: https://img.shields.io/github/last-commit/arpcn/rime-tibetan?style=flat-square&label=update
+[gh_552]: https://github.com/biopolyhedron/rime-tangut-poly4
+[gh_552_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-tangut-poly4?style=flat-square
+[gh_552_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-tangut-poly4?style=flat-square
+[gh_552_commit]: https://img.shields.io/github/last-commit/biopolyhedron/rime-tangut-poly4?style=flat-square&label=update
+[gh_548]: https://github.com/biopolyhedron/rime-kyril-international
+[gh_548_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-kyril-international?style=flat-square
+[gh_548_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-kyril-international?style=flat-square
+[gh_548_commit]: https://img.shields.io/github/last-commit/biopolyhedron/rime-kyril-international?style=flat-square&label=update
 [gh_585]: https://github.com/scorpjke/VQuick
 [gh_585_stars]: https://img.shields.io/github/stars/scorpjke/VQuick?style=flat-square
 [gh_585_forks]: https://img.shields.io/github/forks/scorpjke/VQuick?style=flat-square
@@ -3273,22 +3277,14 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_567_stars]: https://img.shields.io/github/stars/lazyfoxchan/rime-koromaja?style=flat-square
 [gh_567_forks]: https://img.shields.io/github/forks/lazyfoxchan/rime-koromaja?style=flat-square
 [gh_567_commit]: https://img.shields.io/github/last-commit/lazyfoxchan/rime-koromaja?style=flat-square&label=update
-[gh_552]: https://github.com/biopolyhedron/rime-tangut-poly4
-[gh_552_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-tangut-poly4?style=flat-square
-[gh_552_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-tangut-poly4?style=flat-square
-[gh_552_commit]: https://img.shields.io/github/last-commit/biopolyhedron/rime-tangut-poly4?style=flat-square&label=update
-[gh_548]: https://github.com/biopolyhedron/rime-kyril-international
-[gh_548_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-kyril-international?style=flat-square
-[gh_548_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-kyril-international?style=flat-square
-[gh_548_commit]: https://img.shields.io/github/last-commit/biopolyhedron/rime-kyril-international?style=flat-square&label=update
-[gh_594]: https://github.com/wu-shan/type-pinyin
-[gh_594_stars]: https://img.shields.io/github/stars/wu-shan/type-pinyin?style=flat-square
-[gh_594_forks]: https://img.shields.io/github/forks/wu-shan/type-pinyin?style=flat-square
-[gh_594_commit]: https://img.shields.io/github/last-commit/wu-shan/type-pinyin?style=flat-square&label=update
 [gh_553]: https://github.com/biopolyhedron/rime-thai-stupid
 [gh_553_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-thai-stupid?style=flat-square
 [gh_553_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-thai-stupid?style=flat-square
 [gh_553_commit]: https://img.shields.io/github/last-commit/biopolyhedron/rime-thai-stupid?style=flat-square&label=update
+[gh_594]: https://github.com/wu-shan/type-pinyin
+[gh_594_stars]: https://img.shields.io/github/stars/wu-shan/type-pinyin?style=flat-square
+[gh_594_forks]: https://img.shields.io/github/forks/wu-shan/type-pinyin?style=flat-square
+[gh_594_commit]: https://img.shields.io/github/last-commit/wu-shan/type-pinyin?style=flat-square&label=update
 [gh_557]: https://github.com/gkovacs/rime-international
 [gh_557_stars]: https://img.shields.io/github/stars/gkovacs/rime-international?style=flat-square
 [gh_557_forks]: https://img.shields.io/github/forks/gkovacs/rime-international?style=flat-square
@@ -3341,18 +3337,22 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_608_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-uyghur?style=flat-square
 [gh_608_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-uyghur?style=flat-square
 [gh_608_commit]: https://img.shields.io/github/last-commit/biopolyhedron/rime-uyghur?style=flat-square&label=update
-[gh_601]: https://github.com/biopolyhedron/rime-greek
-[gh_601_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-greek?style=flat-square
-[gh_601_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-greek?style=flat-square
-[gh_601_commit]: https://img.shields.io/github/last-commit/biopolyhedron/rime-greek?style=flat-square&label=update
 [gh_606]: https://github.com/biopolyhedron/rime-siddham
 [gh_606_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-siddham?style=flat-square
 [gh_606_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-siddham?style=flat-square
 [gh_606_commit]: https://img.shields.io/github/last-commit/biopolyhedron/rime-siddham?style=flat-square&label=update
+[gh_601]: https://github.com/biopolyhedron/rime-greek
+[gh_601_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-greek?style=flat-square
+[gh_601_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-greek?style=flat-square
+[gh_601_commit]: https://img.shields.io/github/last-commit/biopolyhedron/rime-greek?style=flat-square&label=update
 [gh_609]: https://github.com/hienning/ime-sawrauz
 [gh_609_stars]: https://img.shields.io/github/stars/hienning/ime-sawrauz?style=flat-square
 [gh_609_forks]: https://img.shields.io/github/forks/hienning/ime-sawrauz?style=flat-square
 [gh_609_commit]: https://img.shields.io/github/last-commit/hienning/ime-sawrauz?style=flat-square&label=update
+[gh_600]: https://github.com/biopolyhedron/rime-devanagari
+[gh_600_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-devanagari?style=flat-square
+[gh_600_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-devanagari?style=flat-square
+[gh_600_commit]: https://img.shields.io/github/last-commit/biopolyhedron/rime-devanagari?style=flat-square&label=update
 [gh_620]: https://github.com/szc126/rime-slg-korean
 [gh_620_stars]: https://img.shields.io/github/stars/szc126/rime-slg-korean?style=flat-square
 [gh_620_forks]: https://img.shields.io/github/forks/szc126/rime-slg-korean?style=flat-square
@@ -3361,10 +3361,6 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_612_stars]: https://img.shields.io/github/stars/kitty-panics/rime-klingon?style=flat-square
 [gh_612_forks]: https://img.shields.io/github/forks/kitty-panics/rime-klingon?style=flat-square
 [gh_612_commit]: https://img.shields.io/github/last-commit/kitty-panics/rime-klingon?style=flat-square&label=update
-[gh_600]: https://github.com/biopolyhedron/rime-devanagari
-[gh_600_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-devanagari?style=flat-square
-[gh_600_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-devanagari?style=flat-square
-[gh_600_commit]: https://img.shields.io/github/last-commit/biopolyhedron/rime-devanagari?style=flat-square&label=update
 [gh_605]: https://github.com/biopolyhedron/rime-qyeyshanglr-hanja
 [gh_605_stars]: https://img.shields.io/github/stars/biopolyhedron/rime-qyeyshanglr-hanja?style=flat-square
 [gh_605_forks]: https://img.shields.io/github/forks/biopolyhedron/rime-qyeyshanglr-hanja?style=flat-square
@@ -3661,10 +3657,10 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_685_stars]: https://img.shields.io/github/stars/florisboard/florisboard?style=flat-square
 [gh_685_forks]: https://img.shields.io/github/forks/florisboard/florisboard?style=flat-square
 [gh_685_commit]: https://img.shields.io/github/last-commit/florisboard/florisboard?style=flat-square&label=update
-[gh_700]: https://github.com/metasequoiaime/msime-windows
-[gh_700_stars]: https://img.shields.io/github/stars/metasequoiaime/msime-windows?style=flat-square
-[gh_700_forks]: https://img.shields.io/github/forks/metasequoiaime/msime-windows?style=flat-square
-[gh_700_commit]: https://img.shields.io/github/last-commit/metasequoiaime/msime-windows?style=flat-square&label=update
+[gh_701]: https://github.com/metasequoiaime/msime-windows
+[gh_701_stars]: https://img.shields.io/github/stars/metasequoiaime/msime-windows?style=flat-square
+[gh_701_forks]: https://img.shields.io/github/forks/metasequoiaime/msime-windows?style=flat-square
+[gh_701_commit]: https://img.shields.io/github/last-commit/metasequoiaime/msime-windows?style=flat-square&label=update
 [gh_682]: https://github.com/dongyuwei/hallelujahIM
 [gh_682_stars]: https://img.shields.io/github/stars/dongyuwei/hallelujahIM?style=flat-square
 [gh_682_forks]: https://img.shields.io/github/forks/dongyuwei/hallelujahIM?style=flat-square
@@ -3673,10 +3669,10 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_690_stars]: https://img.shields.io/github/stars/huanfeng/WindInput?style=flat-square
 [gh_690_forks]: https://img.shields.io/github/forks/huanfeng/WindInput?style=flat-square
 [gh_690_commit]: https://img.shields.io/github/last-commit/huanfeng/WindInput?style=flat-square&label=update
-[gh_701]: https://github.com/metasequoiaime/msime
-[gh_701_stars]: https://img.shields.io/github/stars/metasequoiaime/msime?style=flat-square
-[gh_701_forks]: https://img.shields.io/github/forks/metasequoiaime/msime?style=flat-square
-[gh_701_commit]: https://img.shields.io/github/last-commit/metasequoiaime/msime?style=flat-square&label=update
+[gh_700]: https://github.com/metasequoiaime/msime
+[gh_700_stars]: https://img.shields.io/github/stars/metasequoiaime/msime?style=flat-square
+[gh_700_forks]: https://img.shields.io/github/forks/metasequoiaime/msime?style=flat-square
+[gh_700_commit]: https://img.shields.io/github/last-commit/metasequoiaime/msime?style=flat-square&label=update
 [gh_687]: https://github.com/Gloridust/WowType
 [gh_687_stars]: https://img.shields.io/github/stars/Gloridust/WowType?style=flat-square
 [gh_687_forks]: https://img.shields.io/github/forks/Gloridust/WowType?style=flat-square
@@ -3685,30 +3681,30 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_678_stars]: https://img.shields.io/github/stars/233stone/vocotype-cli?style=flat-square
 [gh_678_forks]: https://img.shields.io/github/forks/233stone/vocotype-cli?style=flat-square
 [gh_678_commit]: https://img.shields.io/github/last-commit/233stone/vocotype-cli?style=flat-square&label=update
-[gh_716]: https://github.com/xushengfeng/lime
-[gh_716_stars]: https://img.shields.io/github/stars/xushengfeng/lime?style=flat-square
-[gh_716_forks]: https://img.shields.io/github/forks/xushengfeng/lime?style=flat-square
-[gh_716_commit]: https://img.shields.io/github/last-commit/xushengfeng/lime?style=flat-square&label=update
+[gh_715]: https://github.com/xushengfeng/lime
+[gh_715_stars]: https://img.shields.io/github/stars/xushengfeng/lime?style=flat-square
+[gh_715_forks]: https://img.shields.io/github/forks/xushengfeng/lime?style=flat-square
+[gh_715_commit]: https://img.shields.io/github/last-commit/xushengfeng/lime?style=flat-square&label=update
 [gh_703]: https://github.com/openvanilla/McBopomofo
 [gh_703_stars]: https://img.shields.io/github/stars/openvanilla/McBopomofo?style=flat-square
 [gh_703_forks]: https://img.shields.io/github/forks/openvanilla/McBopomofo?style=flat-square
 [gh_703_commit]: https://img.shields.io/github/last-commit/openvanilla/McBopomofo?style=flat-square&label=update
-[gh_712]: https://github.com/togatoga/karukan
-[gh_712_stars]: https://img.shields.io/github/stars/togatoga/karukan?style=flat-square
-[gh_712_forks]: https://img.shields.io/github/forks/togatoga/karukan?style=flat-square
-[gh_712_commit]: https://img.shields.io/github/last-commit/togatoga/karukan?style=flat-square&label=update
-[gh_714]: https://github.com/vChewing/vChewing-macOS
-[gh_714_stars]: https://img.shields.io/github/stars/vChewing/vChewing-macOS?style=flat-square
-[gh_714_forks]: https://img.shields.io/github/forks/vChewing/vChewing-macOS?style=flat-square
-[gh_714_commit]: https://img.shields.io/github/last-commit/vChewing/vChewing-macOS?style=flat-square&label=update
-[gh_684]: https://github.com/fcitx5-vinput/fcitx5-vinput
-[gh_684_stars]: https://img.shields.io/github/stars/fcitx5-vinput/fcitx5-vinput?style=flat-square
-[gh_684_forks]: https://img.shields.io/github/forks/fcitx5-vinput/fcitx5-vinput?style=flat-square
-[gh_684_commit]: https://img.shields.io/github/last-commit/fcitx5-vinput/fcitx5-vinput?style=flat-square&label=update
-[gh_709]: https://github.com/Riey/kime
-[gh_709_stars]: https://img.shields.io/github/stars/Riey/kime?style=flat-square
-[gh_709_forks]: https://img.shields.io/github/forks/Riey/kime?style=flat-square
-[gh_709_commit]: https://img.shields.io/github/last-commit/Riey/kime?style=flat-square&label=update
+[gh_711]: https://github.com/togatoga/karukan
+[gh_711_stars]: https://img.shields.io/github/stars/togatoga/karukan?style=flat-square
+[gh_711_forks]: https://img.shields.io/github/forks/togatoga/karukan?style=flat-square
+[gh_711_commit]: https://img.shields.io/github/last-commit/togatoga/karukan?style=flat-square&label=update
+[gh_713]: https://github.com/vChewing/vChewing-macOS
+[gh_713_stars]: https://img.shields.io/github/stars/vChewing/vChewing-macOS?style=flat-square
+[gh_713_forks]: https://img.shields.io/github/forks/vChewing/vChewing-macOS?style=flat-square
+[gh_713_commit]: https://img.shields.io/github/last-commit/vChewing/vChewing-macOS?style=flat-square&label=update
+[gh_684]: https://github.com/vinput-universe/vinput
+[gh_684_stars]: https://img.shields.io/github/stars/vinput-universe/vinput?style=flat-square
+[gh_684_forks]: https://img.shields.io/github/forks/vinput-universe/vinput?style=flat-square
+[gh_684_commit]: https://img.shields.io/github/last-commit/vinput-universe/vinput?style=flat-square&label=update
+[gh_708]: https://github.com/Riey/kime
+[gh_708_stars]: https://img.shields.io/github/stars/Riey/kime?style=flat-square
+[gh_708_forks]: https://img.shields.io/github/forks/Riey/kime?style=flat-square
+[gh_708_commit]: https://img.shields.io/github/last-commit/Riey/kime?style=flat-square&label=update
 [gh_705]: https://github.com/panxuc/fcitx5-wetypex
 [gh_705_stars]: https://img.shields.io/github/stars/panxuc/fcitx5-wetypex?style=flat-square
 [gh_705_forks]: https://img.shields.io/github/forks/panxuc/fcitx5-wetypex?style=flat-square
@@ -3717,10 +3713,10 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_680_stars]: https://img.shields.io/github/stars/crazydan-studio/kuaizi-ime?style=flat-square
 [gh_680_forks]: https://img.shields.io/github/forks/crazydan-studio/kuaizi-ime?style=flat-square
 [gh_680_commit]: https://img.shields.io/github/last-commit/crazydan-studio/kuaizi-ime?style=flat-square&label=update
-[gh_720]: https://github.com/yu1745/wetype-ime-linux
-[gh_720_stars]: https://img.shields.io/github/stars/yu1745/wetype-ime-linux?style=flat-square
-[gh_720_forks]: https://img.shields.io/github/forks/yu1745/wetype-ime-linux?style=flat-square
-[gh_720_commit]: https://img.shields.io/github/last-commit/yu1745/wetype-ime-linux?style=flat-square&label=update
+[gh_719]: https://github.com/yu1745/wetype-ime-linux
+[gh_719_stars]: https://img.shields.io/github/stars/yu1745/wetype-ime-linux?style=flat-square
+[gh_719_forks]: https://img.shields.io/github/forks/yu1745/wetype-ime-linux?style=flat-square
+[gh_719_commit]: https://img.shields.io/github/last-commit/yu1745/wetype-ime-linux?style=flat-square&label=update
 [gh_688]: https://github.com/hime-ime/hime
 [gh_688_stars]: https://img.shields.io/github/stars/hime-ime/hime?style=flat-square
 [gh_688_forks]: https://img.shields.io/github/forks/hime-ime/hime?style=flat-square
@@ -3741,22 +3737,22 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_698_stars]: https://img.shields.io/github/stars/lime-ime/limeime?style=flat-square
 [gh_698_forks]: https://img.shields.io/github/forks/lime-ime/limeime?style=flat-square
 [gh_698_commit]: https://img.shields.io/github/last-commit/lime-ime/limeime?style=flat-square&label=update
-[gh_708]: https://github.com/qwertyyb/Fire
-[gh_708_stars]: https://img.shields.io/github/stars/qwertyyb/Fire?style=flat-square
-[gh_708_forks]: https://img.shields.io/github/forks/qwertyyb/Fire?style=flat-square
-[gh_708_commit]: https://img.shields.io/github/last-commit/qwertyyb/Fire?style=flat-square&label=update
-[gh_719]: https://github.com/YQ-YSY/stroke-seq_MB
-[gh_719_stars]: https://img.shields.io/github/stars/YQ-YSY/stroke-seq_MB?style=flat-square
-[gh_719_forks]: https://img.shields.io/github/forks/YQ-YSY/stroke-seq_MB?style=flat-square
-[gh_719_commit]: https://img.shields.io/github/last-commit/YQ-YSY/stroke-seq_MB?style=flat-square&label=update
-[gh_710]: https://github.com/shadowjohn/UCL_LIU
-[gh_710_stars]: https://img.shields.io/github/stars/shadowjohn/UCL_LIU?style=flat-square
-[gh_710_forks]: https://img.shields.io/github/forks/shadowjohn/UCL_LIU?style=flat-square
-[gh_710_commit]: https://img.shields.io/github/last-commit/shadowjohn/UCL_LIU?style=flat-square&label=update
-[gh_721]: https://github.com/zhl-HFUT/vtype-linux
-[gh_721_stars]: https://img.shields.io/github/stars/zhl-HFUT/vtype-linux?style=flat-square
-[gh_721_forks]: https://img.shields.io/github/forks/zhl-HFUT/vtype-linux?style=flat-square
-[gh_721_commit]: https://img.shields.io/github/last-commit/zhl-HFUT/vtype-linux?style=flat-square&label=update
+[gh_707]: https://github.com/qwertyyb/Fire
+[gh_707_stars]: https://img.shields.io/github/stars/qwertyyb/Fire?style=flat-square
+[gh_707_forks]: https://img.shields.io/github/forks/qwertyyb/Fire?style=flat-square
+[gh_707_commit]: https://img.shields.io/github/last-commit/qwertyyb/Fire?style=flat-square&label=update
+[gh_718]: https://github.com/YQ-YSY/stroke-seq_MB
+[gh_718_stars]: https://img.shields.io/github/stars/YQ-YSY/stroke-seq_MB?style=flat-square
+[gh_718_forks]: https://img.shields.io/github/forks/YQ-YSY/stroke-seq_MB?style=flat-square
+[gh_718_commit]: https://img.shields.io/github/last-commit/YQ-YSY/stroke-seq_MB?style=flat-square&label=update
+[gh_709]: https://github.com/shadowjohn/UCL_LIU
+[gh_709_stars]: https://img.shields.io/github/stars/shadowjohn/UCL_LIU?style=flat-square
+[gh_709_forks]: https://img.shields.io/github/forks/shadowjohn/UCL_LIU?style=flat-square
+[gh_709_commit]: https://img.shields.io/github/last-commit/shadowjohn/UCL_LIU?style=flat-square&label=update
+[gh_720]: https://github.com/zhl-HFUT/vtype-linux
+[gh_720_stars]: https://img.shields.io/github/stars/zhl-HFUT/vtype-linux?style=flat-square
+[gh_720_forks]: https://img.shields.io/github/forks/zhl-HFUT/vtype-linux?style=flat-square
+[gh_720_commit]: https://img.shields.io/github/last-commit/zhl-HFUT/vtype-linux?style=flat-square&label=update
 [gh_702]: https://github.com/MicroZ-LLC/AllInOneIME
 [gh_702_stars]: https://img.shields.io/github/stars/MicroZ-LLC/AllInOneIME?style=flat-square
 [gh_702_forks]: https://img.shields.io/github/forks/MicroZ-LLC/AllInOneIME?style=flat-square
@@ -3773,38 +3769,38 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_699_stars]: https://img.shields.io/github/stars/linhuman/liblunispim?style=flat-square
 [gh_699_forks]: https://img.shields.io/github/forks/linhuman/liblunispim?style=flat-square
 [gh_699_commit]: https://img.shields.io/github/last-commit/linhuman/liblunispim?style=flat-square&label=update
-[gh_715]: https://github.com/viewv/minime
-[gh_715_stars]: https://img.shields.io/github/stars/viewv/minime?style=flat-square
-[gh_715_forks]: https://img.shields.io/github/forks/viewv/minime?style=flat-square
-[gh_715_commit]: https://img.shields.io/github/last-commit/viewv/minime?style=flat-square&label=update
+[gh_714]: https://github.com/viewv/minime
+[gh_714_stars]: https://img.shields.io/github/stars/viewv/minime?style=flat-square
+[gh_714_forks]: https://img.shields.io/github/forks/viewv/minime?style=flat-square
+[gh_714_commit]: https://img.shields.io/github/last-commit/viewv/minime?style=flat-square&label=update
 [gh_689]: https://github.com/Honghe/iwubi
 [gh_689_stars]: https://img.shields.io/github/stars/Honghe/iwubi?style=flat-square
 [gh_689_forks]: https://img.shields.io/github/forks/Honghe/iwubi?style=flat-square
 [gh_689_commit]: https://img.shields.io/github/last-commit/Honghe/iwubi?style=flat-square&label=update
-[gh_717]: https://github.com/y1lichen/ilimi-inputmethod
-[gh_717_stars]: https://img.shields.io/github/stars/y1lichen/ilimi-inputmethod?style=flat-square
-[gh_717_forks]: https://img.shields.io/github/forks/y1lichen/ilimi-inputmethod?style=flat-square
-[gh_717_commit]: https://img.shields.io/github/last-commit/y1lichen/ilimi-inputmethod?style=flat-square&label=update
-[gh_711]: https://github.com/Tatsumi0000/Raelize
-[gh_711_stars]: https://img.shields.io/github/stars/Tatsumi0000/Raelize?style=flat-square
-[gh_711_forks]: https://img.shields.io/github/forks/Tatsumi0000/Raelize?style=flat-square
-[gh_711_commit]: https://img.shields.io/github/last-commit/Tatsumi0000/Raelize?style=flat-square&label=update
+[gh_716]: https://github.com/y1lichen/ilimi-inputmethod
+[gh_716_stars]: https://img.shields.io/github/stars/y1lichen/ilimi-inputmethod?style=flat-square
+[gh_716_forks]: https://img.shields.io/github/forks/y1lichen/ilimi-inputmethod?style=flat-square
+[gh_716_commit]: https://img.shields.io/github/last-commit/y1lichen/ilimi-inputmethod?style=flat-square&label=update
+[gh_710]: https://github.com/Tatsumi0000/Raelize
+[gh_710_stars]: https://img.shields.io/github/stars/Tatsumi0000/Raelize?style=flat-square
+[gh_710_forks]: https://img.shields.io/github/forks/Tatsumi0000/Raelize?style=flat-square
+[gh_710_commit]: https://img.shields.io/github/last-commit/Tatsumi0000/Raelize?style=flat-square&label=update
 [gh_683]: https://github.com/fcitx-contrib/fcitx5-hallelujah
 [gh_683_stars]: https://img.shields.io/github/stars/fcitx-contrib/fcitx5-hallelujah?style=flat-square
 [gh_683_forks]: https://img.shields.io/github/forks/fcitx-contrib/fcitx5-hallelujah?style=flat-square
 [gh_683_commit]: https://img.shields.io/github/last-commit/fcitx-contrib/fcitx5-hallelujah?style=flat-square&label=update
-[gh_713]: https://github.com/tonyq-org/QBopomofo
-[gh_713_stars]: https://img.shields.io/github/stars/tonyq-org/QBopomofo?style=flat-square
-[gh_713_forks]: https://img.shields.io/github/forks/tonyq-org/QBopomofo?style=flat-square
-[gh_713_commit]: https://img.shields.io/github/last-commit/tonyq-org/QBopomofo?style=flat-square&label=update
+[gh_712]: https://github.com/tonyq-org/QBopomofo
+[gh_712_stars]: https://img.shields.io/github/stars/tonyq-org/QBopomofo?style=flat-square
+[gh_712_forks]: https://img.shields.io/github/forks/tonyq-org/QBopomofo?style=flat-square
+[gh_712_commit]: https://img.shields.io/github/last-commit/tonyq-org/QBopomofo?style=flat-square&label=update
 [gh_686]: https://github.com/gaboolic/moqi-ime
 [gh_686_stars]: https://img.shields.io/github/stars/gaboolic/moqi-ime?style=flat-square
 [gh_686_forks]: https://img.shields.io/github/forks/gaboolic/moqi-ime?style=flat-square
 [gh_686_commit]: https://img.shields.io/github/last-commit/gaboolic/moqi-ime?style=flat-square&label=update
-[gh_718]: https://github.com/yb6b/yima
-[gh_718_stars]: https://img.shields.io/github/stars/yb6b/yima?style=flat-square
-[gh_718_forks]: https://img.shields.io/github/forks/yb6b/yima?style=flat-square
-[gh_718_commit]: https://img.shields.io/github/last-commit/yb6b/yima?style=flat-square&label=update
+[gh_717]: https://github.com/yb6b/yima
+[gh_717_stars]: https://img.shields.io/github/stars/yb6b/yima?style=flat-square
+[gh_717_forks]: https://img.shields.io/github/forks/yb6b/yima?style=flat-square
+[gh_717_commit]: https://img.shields.io/github/last-commit/yb6b/yima?style=flat-square&label=update
 [gh_681]: https://github.com/Deali-Axy/llm-ime
 [gh_681_stars]: https://img.shields.io/github/stars/Deali-Axy/llm-ime?style=flat-square
 [gh_681_forks]: https://img.shields.io/github/forks/Deali-Axy/llm-ime?style=flat-square
@@ -3829,219 +3825,219 @@ RIME（Rime Input Method Engine，中州韵输入法引擎）相关资料汇整�
 [gh_697_stars]: https://img.shields.io/github/stars/libpinyin/ibus-libpinyin?style=flat-square
 [gh_697_forks]: https://img.shields.io/github/forks/libpinyin/ibus-libpinyin?style=flat-square
 [gh_697_commit]: https://img.shields.io/github/last-commit/libpinyin/ibus-libpinyin?style=flat-square&label=update
-[gh_722]: https://github.com/acevery/ibus-table-wubi
-[gh_722_stars]: https://img.shields.io/github/stars/acevery/ibus-table-wubi?style=flat-square
-[gh_722_forks]: https://img.shields.io/github/forks/acevery/ibus-table-wubi?style=flat-square
-[gh_722_commit]: https://img.shields.io/github/last-commit/acevery/ibus-table-wubi?style=flat-square&label=update
-[gh_723]: https://github.com/beishanyufu/Yanzi-IME
-[gh_723_stars]: https://img.shields.io/github/stars/beishanyufu/Yanzi-IME?style=flat-square
-[gh_723_forks]: https://img.shields.io/github/forks/beishanyufu/Yanzi-IME?style=flat-square
-[gh_723_commit]: https://img.shields.io/github/last-commit/beishanyufu/Yanzi-IME?style=flat-square&label=update
+[gh_721]: https://github.com/acevery/ibus-table-wubi
+[gh_721_stars]: https://img.shields.io/github/stars/acevery/ibus-table-wubi?style=flat-square
+[gh_721_forks]: https://img.shields.io/github/forks/acevery/ibus-table-wubi?style=flat-square
+[gh_721_commit]: https://img.shields.io/github/last-commit/acevery/ibus-table-wubi?style=flat-square&label=update
+[gh_722]: https://github.com/beishanyufu/Yanzi-IME
+[gh_722_stars]: https://img.shields.io/github/stars/beishanyufu/Yanzi-IME?style=flat-square
+[gh_722_forks]: https://img.shields.io/github/forks/beishanyufu/Yanzi-IME?style=flat-square
+[gh_722_commit]: https://img.shields.io/github/last-commit/beishanyufu/Yanzi-IME?style=flat-square&label=update
 
-[gh_731]: https://github.com/google/mozc
-[gh_731_stars]: https://img.shields.io/github/stars/google/mozc?style=flat-square
-[gh_731_forks]: https://img.shields.io/github/forks/google/mozc?style=flat-square
-[gh_731_commit]: https://img.shields.io/github/last-commit/google/mozc?style=flat-square&label=update
-[gh_727]: https://github.com/fcitx/fcitx5
-[gh_727_stars]: https://img.shields.io/github/stars/fcitx/fcitx5?style=flat-square
-[gh_727_forks]: https://img.shields.io/github/forks/fcitx/fcitx5?style=flat-square
-[gh_727_commit]: https://img.shields.io/github/last-commit/fcitx/fcitx5?style=flat-square&label=update
-[gh_726]: https://github.com/EasyIME/PIME
-[gh_726_stars]: https://img.shields.io/github/stars/EasyIME/PIME?style=flat-square
-[gh_726_forks]: https://img.shields.io/github/forks/EasyIME/PIME?style=flat-square
-[gh_726_commit]: https://img.shields.io/github/last-commit/EasyIME/PIME?style=flat-square&label=update
-[gh_742]: https://github.com/yanhuacuo/98wubi-tables
-[gh_742_stars]: https://img.shields.io/github/stars/yanhuacuo/98wubi-tables?style=flat-square
-[gh_742_forks]: https://img.shields.io/github/forks/yanhuacuo/98wubi-tables?style=flat-square
-[gh_742_commit]: https://img.shields.io/github/last-commit/yanhuacuo/98wubi-tables?style=flat-square&label=update
-[gh_734]: https://github.com/Jackchows/Cangjie5
-[gh_734_stars]: https://img.shields.io/github/stars/Jackchows/Cangjie5?style=flat-square
-[gh_734_forks]: https://img.shields.io/github/forks/Jackchows/Cangjie5?style=flat-square
-[gh_734_commit]: https://img.shields.io/github/last-commit/Jackchows/Cangjie5?style=flat-square&label=update
-[gh_739]: https://github.com/sbsrf/sbsrf
-[gh_739_stars]: https://img.shields.io/github/stars/sbsrf/sbsrf?style=flat-square
-[gh_739_forks]: https://img.shields.io/github/forks/sbsrf/sbsrf?style=flat-square
-[gh_739_commit]: https://img.shields.io/github/last-commit/sbsrf/sbsrf?style=flat-square&label=update
-[gh_728]: https://github.com/fcitx/libime
-[gh_728_stars]: https://img.shields.io/github/stars/fcitx/libime?style=flat-square
-[gh_728_forks]: https://img.shields.io/github/forks/fcitx/libime?style=flat-square
-[gh_728_commit]: https://img.shields.io/github/last-commit/fcitx/libime?style=flat-square&label=update
-[gh_725]: https://github.com/definite/ibus-table-chinese
-[gh_725_stars]: https://img.shields.io/github/stars/definite/ibus-table-chinese?style=flat-square
-[gh_725_forks]: https://img.shields.io/github/forks/definite/ibus-table-chinese?style=flat-square
-[gh_725_commit]: https://img.shields.io/github/last-commit/definite/ibus-table-chinese?style=flat-square&label=update
-[gh_743]: https://github.com/yanhuacuo/98wubi-unicode
-[gh_743_stars]: https://img.shields.io/github/stars/yanhuacuo/98wubi-unicode?style=flat-square
-[gh_743_forks]: https://img.shields.io/github/forks/yanhuacuo/98wubi-unicode?style=flat-square
-[gh_743_commit]: https://img.shields.io/github/last-commit/yanhuacuo/98wubi-unicode?style=flat-square&label=update
-[gh_737]: https://github.com/phuang/ibus-anthy
-[gh_737_stars]: https://img.shields.io/github/stars/phuang/ibus-anthy?style=flat-square
-[gh_737_forks]: https://img.shields.io/github/forks/phuang/ibus-anthy?style=flat-square
-[gh_737_commit]: https://img.shields.io/github/last-commit/phuang/ibus-anthy?style=flat-square&label=update
-[gh_724]: https://github.com/beavailable/better-wubi
-[gh_724_stars]: https://img.shields.io/github/stars/beavailable/better-wubi?style=flat-square
-[gh_724_forks]: https://img.shields.io/github/forks/beavailable/better-wubi?style=flat-square
-[gh_724_commit]: https://img.shields.io/github/last-commit/beavailable/better-wubi?style=flat-square&label=update
-[gh_740]: https://github.com/siuze/ShanRenMaLTS
-[gh_740_stars]: https://img.shields.io/github/stars/siuze/ShanRenMaLTS?style=flat-square
-[gh_740_forks]: https://img.shields.io/github/forks/siuze/ShanRenMaLTS?style=flat-square
-[gh_740_commit]: https://img.shields.io/github/last-commit/siuze/ShanRenMaLTS?style=flat-square&label=update
-[gh_738]: https://github.com/pimgeek/zen-tiger-code
-[gh_738_stars]: https://img.shields.io/github/stars/pimgeek/zen-tiger-code?style=flat-square
-[gh_738_forks]: https://img.shields.io/github/forks/pimgeek/zen-tiger-code?style=flat-square
-[gh_738_commit]: https://img.shields.io/github/last-commit/pimgeek/zen-tiger-code?style=flat-square&label=update
-[gh_736]: https://github.com/orbitoo/kumo
-[gh_736_stars]: https://img.shields.io/github/stars/orbitoo/kumo?style=flat-square
-[gh_736_forks]: https://img.shields.io/github/forks/orbitoo/kumo?style=flat-square
-[gh_736_commit]: https://img.shields.io/github/last-commit/orbitoo/kumo?style=flat-square&label=update
-[gh_732]: https://github.com/hanxinma/hanxin
-[gh_732_stars]: https://img.shields.io/github/stars/hanxinma/hanxin?style=flat-square
-[gh_732_forks]: https://img.shields.io/github/forks/hanxinma/hanxin?style=flat-square
-[gh_732_commit]: https://img.shields.io/github/last-commit/hanxinma/hanxin?style=flat-square&label=update
-[gh_735]: https://github.com/lakent/yi
-[gh_735_stars]: https://img.shields.io/github/stars/lakent/yi?style=flat-square
-[gh_735_forks]: https://img.shields.io/github/forks/lakent/yi?style=flat-square
-[gh_735_commit]: https://img.shields.io/github/last-commit/lakent/yi?style=flat-square&label=update
-[gh_744]: https://github.com/zhangxiaov/input
-[gh_744_stars]: https://img.shields.io/github/stars/zhangxiaov/input?style=flat-square
-[gh_744_forks]: https://img.shields.io/github/forks/zhangxiaov/input?style=flat-square
-[gh_744_commit]: https://img.shields.io/github/last-commit/zhangxiaov/input?style=flat-square&label=update
-[gh_741]: https://github.com/tansongchen/input
-[gh_741_stars]: https://img.shields.io/github/stars/tansongchen/input?style=flat-square
-[gh_741_forks]: https://img.shields.io/github/forks/tansongchen/input?style=flat-square
-[gh_741_commit]: https://img.shields.io/github/last-commit/tansongchen/input?style=flat-square&label=update
-[gh_730]: https://github.com/Flauver/jdh
-[gh_730_stars]: https://img.shields.io/github/stars/Flauver/jdh?style=flat-square
-[gh_730_forks]: https://img.shields.io/github/forks/Flauver/jdh?style=flat-square
-[gh_730_commit]: https://img.shields.io/github/last-commit/Flauver/jdh?style=flat-square&label=update
-[gh_733]: https://github.com/hertz-hwang/hao
-[gh_733_stars]: https://img.shields.io/github/stars/hertz-hwang/hao?style=flat-square
-[gh_733_forks]: https://img.shields.io/github/forks/hertz-hwang/hao?style=flat-square
-[gh_733_commit]: https://img.shields.io/github/last-commit/hertz-hwang/hao?style=flat-square&label=update
-[gh_729]: https://github.com/fcitx/mozc
-[gh_729_stars]: https://img.shields.io/github/stars/fcitx/mozc?style=flat-square
-[gh_729_forks]: https://img.shields.io/github/forks/fcitx/mozc?style=flat-square
-[gh_729_commit]: https://img.shields.io/github/last-commit/fcitx/mozc?style=flat-square&label=update
-[gh_745]: https://github.com/sunpinyin/sunpinyin
-[gh_745_stars]: https://img.shields.io/github/stars/sunpinyin/sunpinyin?style=flat-square
-[gh_745_forks]: https://img.shields.io/github/forks/sunpinyin/sunpinyin?style=flat-square
-[gh_745_commit]: https://img.shields.io/github/last-commit/sunpinyin/sunpinyin?style=flat-square&label=update
+[gh_730]: https://github.com/google/mozc
+[gh_730_stars]: https://img.shields.io/github/stars/google/mozc?style=flat-square
+[gh_730_forks]: https://img.shields.io/github/forks/google/mozc?style=flat-square
+[gh_730_commit]: https://img.shields.io/github/last-commit/google/mozc?style=flat-square&label=update
+[gh_726]: https://github.com/fcitx/fcitx5
+[gh_726_stars]: https://img.shields.io/github/stars/fcitx/fcitx5?style=flat-square
+[gh_726_forks]: https://img.shields.io/github/forks/fcitx/fcitx5?style=flat-square
+[gh_726_commit]: https://img.shields.io/github/last-commit/fcitx/fcitx5?style=flat-square&label=update
+[gh_725]: https://github.com/EasyIME/PIME
+[gh_725_stars]: https://img.shields.io/github/stars/EasyIME/PIME?style=flat-square
+[gh_725_forks]: https://img.shields.io/github/forks/EasyIME/PIME?style=flat-square
+[gh_725_commit]: https://img.shields.io/github/last-commit/EasyIME/PIME?style=flat-square&label=update
+[gh_741]: https://github.com/yanhuacuo/98wubi-tables
+[gh_741_stars]: https://img.shields.io/github/stars/yanhuacuo/98wubi-tables?style=flat-square
+[gh_741_forks]: https://img.shields.io/github/forks/yanhuacuo/98wubi-tables?style=flat-square
+[gh_741_commit]: https://img.shields.io/github/last-commit/yanhuacuo/98wubi-tables?style=flat-square&label=update
+[gh_733]: https://github.com/Jackchows/Cangjie5
+[gh_733_stars]: https://img.shields.io/github/stars/Jackchows/Cangjie5?style=flat-square
+[gh_733_forks]: https://img.shields.io/github/forks/Jackchows/Cangjie5?style=flat-square
+[gh_733_commit]: https://img.shields.io/github/last-commit/Jackchows/Cangjie5?style=flat-square&label=update
+[gh_738]: https://github.com/sbsrf/sbsrf
+[gh_738_stars]: https://img.shields.io/github/stars/sbsrf/sbsrf?style=flat-square
+[gh_738_forks]: https://img.shields.io/github/forks/sbsrf/sbsrf?style=flat-square
+[gh_738_commit]: https://img.shields.io/github/last-commit/sbsrf/sbsrf?style=flat-square&label=update
+[gh_727]: https://github.com/fcitx/libime
+[gh_727_stars]: https://img.shields.io/github/stars/fcitx/libime?style=flat-square
+[gh_727_forks]: https://img.shields.io/github/forks/fcitx/libime?style=flat-square
+[gh_727_commit]: https://img.shields.io/github/last-commit/fcitx/libime?style=flat-square&label=update
+[gh_724]: https://github.com/definite/ibus-table-chinese
+[gh_724_stars]: https://img.shields.io/github/stars/definite/ibus-table-chinese?style=flat-square
+[gh_724_forks]: https://img.shields.io/github/forks/definite/ibus-table-chinese?style=flat-square
+[gh_724_commit]: https://img.shields.io/github/last-commit/definite/ibus-table-chinese?style=flat-square&label=update
+[gh_742]: https://github.com/yanhuacuo/98wubi-unicode
+[gh_742_stars]: https://img.shields.io/github/stars/yanhuacuo/98wubi-unicode?style=flat-square
+[gh_742_forks]: https://img.shields.io/github/forks/yanhuacuo/98wubi-unicode?style=flat-square
+[gh_742_commit]: https://img.shields.io/github/last-commit/yanhuacuo/98wubi-unicode?style=flat-square&label=update
+[gh_736]: https://github.com/phuang/ibus-anthy
+[gh_736_stars]: https://img.shields.io/github/stars/phuang/ibus-anthy?style=flat-square
+[gh_736_forks]: https://img.shields.io/github/forks/phuang/ibus-anthy?style=flat-square
+[gh_736_commit]: https://img.shields.io/github/last-commit/phuang/ibus-anthy?style=flat-square&label=update
+[gh_723]: https://github.com/beavailable/better-wubi
+[gh_723_stars]: https://img.shields.io/github/stars/beavailable/better-wubi?style=flat-square
+[gh_723_forks]: https://img.shields.io/github/forks/beavailable/better-wubi?style=flat-square
+[gh_723_commit]: https://img.shields.io/github/last-commit/beavailable/better-wubi?style=flat-square&label=update
+[gh_739]: https://github.com/siuze/ShanRenMaLTS
+[gh_739_stars]: https://img.shields.io/github/stars/siuze/ShanRenMaLTS?style=flat-square
+[gh_739_forks]: https://img.shields.io/github/forks/siuze/ShanRenMaLTS?style=flat-square
+[gh_739_commit]: https://img.shields.io/github/last-commit/siuze/ShanRenMaLTS?style=flat-square&label=update
+[gh_737]: https://github.com/pimgeek/zen-tiger-code
+[gh_737_stars]: https://img.shields.io/github/stars/pimgeek/zen-tiger-code?style=flat-square
+[gh_737_forks]: https://img.shields.io/github/forks/pimgeek/zen-tiger-code?style=flat-square
+[gh_737_commit]: https://img.shields.io/github/last-commit/pimgeek/zen-tiger-code?style=flat-square&label=update
+[gh_735]: https://github.com/orbitoo/kumo
+[gh_735_stars]: https://img.shields.io/github/stars/orbitoo/kumo?style=flat-square
+[gh_735_forks]: https://img.shields.io/github/forks/orbitoo/kumo?style=flat-square
+[gh_735_commit]: https://img.shields.io/github/last-commit/orbitoo/kumo?style=flat-square&label=update
+[gh_731]: https://github.com/hanxinma/hanxin
+[gh_731_stars]: https://img.shields.io/github/stars/hanxinma/hanxin?style=flat-square
+[gh_731_forks]: https://img.shields.io/github/forks/hanxinma/hanxin?style=flat-square
+[gh_731_commit]: https://img.shields.io/github/last-commit/hanxinma/hanxin?style=flat-square&label=update
+[gh_734]: https://github.com/lakent/yi
+[gh_734_stars]: https://img.shields.io/github/stars/lakent/yi?style=flat-square
+[gh_734_forks]: https://img.shields.io/github/forks/lakent/yi?style=flat-square
+[gh_734_commit]: https://img.shields.io/github/last-commit/lakent/yi?style=flat-square&label=update
+[gh_743]: https://github.com/zhangxiaov/input
+[gh_743_stars]: https://img.shields.io/github/stars/zhangxiaov/input?style=flat-square
+[gh_743_forks]: https://img.shields.io/github/forks/zhangxiaov/input?style=flat-square
+[gh_743_commit]: https://img.shields.io/github/last-commit/zhangxiaov/input?style=flat-square&label=update
+[gh_740]: https://github.com/tansongchen/input
+[gh_740_stars]: https://img.shields.io/github/stars/tansongchen/input?style=flat-square
+[gh_740_forks]: https://img.shields.io/github/forks/tansongchen/input?style=flat-square
+[gh_740_commit]: https://img.shields.io/github/last-commit/tansongchen/input?style=flat-square&label=update
+[gh_729]: https://github.com/Flauver/jdh
+[gh_729_stars]: https://img.shields.io/github/stars/Flauver/jdh?style=flat-square
+[gh_729_forks]: https://img.shields.io/github/forks/Flauver/jdh?style=flat-square
+[gh_729_commit]: https://img.shields.io/github/last-commit/Flauver/jdh?style=flat-square&label=update
+[gh_732]: https://github.com/hertz-hwang/hao
+[gh_732_stars]: https://img.shields.io/github/stars/hertz-hwang/hao?style=flat-square
+[gh_732_forks]: https://img.shields.io/github/forks/hertz-hwang/hao?style=flat-square
+[gh_732_commit]: https://img.shields.io/github/last-commit/hertz-hwang/hao?style=flat-square&label=update
+[gh_728]: https://github.com/fcitx/mozc
+[gh_728_stars]: https://img.shields.io/github/stars/fcitx/mozc?style=flat-square
+[gh_728_forks]: https://img.shields.io/github/forks/fcitx/mozc?style=flat-square
+[gh_728_commit]: https://img.shields.io/github/last-commit/fcitx/mozc?style=flat-square&label=update
+[gh_744]: https://github.com/sunpinyin/sunpinyin
+[gh_744_stars]: https://img.shields.io/github/stars/sunpinyin/sunpinyin?style=flat-square
+[gh_744_forks]: https://img.shields.io/github/forks/sunpinyin/sunpinyin?style=flat-square
+[gh_744_commit]: https://img.shields.io/github/last-commit/sunpinyin/sunpinyin?style=flat-square&label=update
 
-[gh_763]: https://github.com/pqrs-org/Karabiner-Elements
-[gh_763_stars]: https://img.shields.io/github/stars/pqrs-org/Karabiner-Elements?style=flat-square
-[gh_763_forks]: https://img.shields.io/github/forks/pqrs-org/Karabiner-Elements?style=flat-square
-[gh_763_commit]: https://img.shields.io/github/last-commit/pqrs-org/Karabiner-Elements?style=flat-square&label=update
-[gh_747]: https://github.com/BYVoid/OpenCC
-[gh_747_stars]: https://img.shields.io/github/stars/BYVoid/OpenCC?style=flat-square
-[gh_747_forks]: https://img.shields.io/github/forks/BYVoid/OpenCC?style=flat-square
-[gh_747_commit]: https://img.shields.io/github/last-commit/BYVoid/OpenCC?style=flat-square&label=update
-[gh_760]: https://github.com/microsoft/Windows-classic-samples
-[gh_760_stars]: https://img.shields.io/github/stars/microsoft/Windows-classic-samples?style=flat-square
-[gh_760_forks]: https://img.shields.io/github/forks/microsoft/Windows-classic-samples?style=flat-square
-[gh_760_commit]: https://img.shields.io/github/last-commit/microsoft/Windows-classic-samples?style=flat-square&label=update
-[gh_748]: https://github.com/esbatmop/MNBVC
-[gh_748_stars]: https://img.shields.io/github/stars/esbatmop/MNBVC?style=flat-square
-[gh_748_forks]: https://img.shields.io/github/forks/esbatmop/MNBVC?style=flat-square
-[gh_748_commit]: https://img.shields.io/github/last-commit/esbatmop/MNBVC?style=flat-square&label=update
-[gh_769]: https://github.com/sxei/pinyinjs
-[gh_769_stars]: https://img.shields.io/github/stars/sxei/pinyinjs?style=flat-square
-[gh_769_forks]: https://img.shields.io/github/forks/sxei/pinyinjs?style=flat-square
-[gh_769_commit]: https://img.shields.io/github/last-commit/sxei/pinyinjs?style=flat-square&label=update
-[gh_746]: https://github.com/BlueSky-07/Shuang
-[gh_746_stars]: https://img.shields.io/github/stars/BlueSky-07/Shuang?style=flat-square
-[gh_746_forks]: https://img.shields.io/github/forks/BlueSky-07/Shuang?style=flat-square
-[gh_746_commit]: https://img.shields.io/github/last-commit/BlueSky-07/Shuang?style=flat-square&label=update
-[gh_749]: https://github.com/felixonmars/fcitx5-pinyin-zhwiki
-[gh_749_stars]: https://img.shields.io/github/stars/felixonmars/fcitx5-pinyin-zhwiki?style=flat-square
-[gh_749_forks]: https://img.shields.io/github/forks/felixonmars/fcitx5-pinyin-zhwiki?style=flat-square
-[gh_749_commit]: https://img.shields.io/github/last-commit/felixonmars/fcitx5-pinyin-zhwiki?style=flat-square&label=update
-[gh_766]: https://github.com/s-yata/marisa-trie
-[gh_766_stars]: https://img.shields.io/github/stars/s-yata/marisa-trie?style=flat-square
-[gh_766_forks]: https://img.shields.io/github/forks/s-yata/marisa-trie?style=flat-square
-[gh_766_commit]: https://img.shields.io/github/last-commit/s-yata/marisa-trie?style=flat-square&label=update
-[gh_764]: https://github.com/rime-aca/corpus
-[gh_764_stars]: https://img.shields.io/github/stars/rime-aca/corpus?style=flat-square
-[gh_764_forks]: https://img.shields.io/github/forks/rime-aca/corpus?style=flat-square
-[gh_764_commit]: https://img.shields.io/github/last-commit/rime-aca/corpus?style=flat-square&label=update
-[gh_768]: https://github.com/suiginko/moetype
-[gh_768_stars]: https://img.shields.io/github/stars/suiginko/moetype?style=flat-square
-[gh_768_forks]: https://img.shields.io/github/forks/suiginko/moetype?style=flat-square
-[gh_768_commit]: https://img.shields.io/github/last-commit/suiginko/moetype?style=flat-square&label=update
-[gh_762]: https://github.com/owenyang0/easy-typer
-[gh_762_stars]: https://img.shields.io/github/stars/owenyang0/easy-typer?style=flat-square
-[gh_762_forks]: https://img.shields.io/github/forks/owenyang0/easy-typer?style=flat-square
-[gh_762_commit]: https://img.shields.io/github/last-commit/owenyang0/easy-typer?style=flat-square&label=update
-[gh_759]: https://github.com/macroxue/shuangpin
-[gh_759_stars]: https://img.shields.io/github/stars/macroxue/shuangpin?style=flat-square
-[gh_759_forks]: https://img.shields.io/github/forks/macroxue/shuangpin?style=flat-square
-[gh_759_commit]: https://img.shields.io/github/last-commit/macroxue/shuangpin?style=flat-square&label=update
-[gh_757]: https://github.com/jimmy54/iRime-Resource
-[gh_757_stars]: https://img.shields.io/github/stars/jimmy54/iRime-Resource?style=flat-square
-[gh_757_forks]: https://img.shields.io/github/forks/jimmy54/iRime-Resource?style=flat-square
-[gh_757_commit]: https://img.shields.io/github/last-commit/jimmy54/iRime-Resource?style=flat-square&label=update
-[gh_758]: https://github.com/kahaani/gatian
-[gh_758_stars]: https://img.shields.io/github/stars/kahaani/gatian?style=flat-square
-[gh_758_forks]: https://img.shields.io/github/forks/kahaani/gatian?style=flat-square
-[gh_758_commit]: https://img.shields.io/github/last-commit/kahaani/gatian?style=flat-square&label=update
-[gh_750]: https://github.com/forfudan/GujiCC
-[gh_750_stars]: https://img.shields.io/github/stars/forfudan/GujiCC?style=flat-square
-[gh_750_forks]: https://img.shields.io/github/forks/forfudan/GujiCC?style=flat-square
-[gh_750_commit]: https://img.shields.io/github/last-commit/forfudan/GujiCC?style=flat-square&label=update
-[gh_753]: https://github.com/hanzi-chai/libchai
-[gh_753_stars]: https://img.shields.io/github/stars/hanzi-chai/libchai?style=flat-square
-[gh_753_forks]: https://img.shields.io/github/forks/hanzi-chai/libchai?style=flat-square
-[gh_753_commit]: https://img.shields.io/github/last-commit/hanzi-chai/libchai?style=flat-square&label=update
-[gh_756]: https://github.com/impishian/input_method
-[gh_756_stars]: https://img.shields.io/github/stars/impishian/input_method?style=flat-square
-[gh_756_forks]: https://img.shields.io/github/forks/impishian/input_method?style=flat-square
-[gh_756_commit]: https://img.shields.io/github/last-commit/impishian/input_method?style=flat-square&label=update
-[gh_751]: https://github.com/gaboolic/moqima-tables
-[gh_751_stars]: https://img.shields.io/github/stars/gaboolic/moqima-tables?style=flat-square
-[gh_751_forks]: https://img.shields.io/github/forks/gaboolic/moqima-tables?style=flat-square
-[gh_751_commit]: https://img.shields.io/github/last-commit/gaboolic/moqima-tables?style=flat-square&label=update
-[gh_761]: https://github.com/nopdan/gosmq
-[gh_761_stars]: https://img.shields.io/github/stars/nopdan/gosmq?style=flat-square
-[gh_761_forks]: https://img.shields.io/github/forks/nopdan/gosmq?style=flat-square
-[gh_761_commit]: https://img.shields.io/github/last-commit/nopdan/gosmq?style=flat-square&label=update
-[gh_765]: https://github.com/rimeinn/ime.nvim
-[gh_765_stars]: https://img.shields.io/github/stars/rimeinn/ime.nvim?style=flat-square
-[gh_765_forks]: https://img.shields.io/github/forks/rimeinn/ime.nvim?style=flat-square
-[gh_765_commit]: https://img.shields.io/github/last-commit/rimeinn/ime.nvim?style=flat-square&label=update
-[gh_771]: https://github.com/xunux/hakka-culture
-[gh_771_stars]: https://img.shields.io/github/stars/xunux/hakka-culture?style=flat-square
-[gh_771_forks]: https://img.shields.io/github/forks/xunux/hakka-culture?style=flat-square
-[gh_771_commit]: https://img.shields.io/github/last-commit/xunux/hakka-culture?style=flat-square&label=update
-[gh_755]: https://github.com/hertz-hwang/code_genie
-[gh_755_stars]: https://img.shields.io/github/stars/hertz-hwang/code_genie?style=flat-square
-[gh_755_forks]: https://img.shields.io/github/forks/hertz-hwang/code_genie?style=flat-square
-[gh_755_commit]: https://img.shields.io/github/last-commit/hertz-hwang/code_genie?style=flat-square&label=update
-[gh_770]: https://github.com/tansongchen/ding
-[gh_770_stars]: https://img.shields.io/github/stars/tansongchen/ding?style=flat-square
-[gh_770_forks]: https://img.shields.io/github/forks/tansongchen/ding?style=flat-square
-[gh_770_commit]: https://img.shields.io/github/last-commit/tansongchen/ding?style=flat-square&label=update
-[gh_767]: https://github.com/sgalal/rime-opencc-latest
-[gh_767_stars]: https://img.shields.io/github/stars/sgalal/rime-opencc-latest?style=flat-square
-[gh_767_forks]: https://img.shields.io/github/forks/sgalal/rime-opencc-latest?style=flat-square
-[gh_767_commit]: https://img.shields.io/github/last-commit/sgalal/rime-opencc-latest?style=flat-square&label=update
-[gh_752]: https://github.com/GarthTB/cn-input-encode
-[gh_752_stars]: https://img.shields.io/github/stars/GarthTB/cn-input-encode?style=flat-square
-[gh_752_forks]: https://img.shields.io/github/forks/GarthTB/cn-input-encode?style=flat-square
-[gh_752_commit]: https://img.shields.io/github/last-commit/GarthTB/cn-input-encode?style=flat-square&label=update
-[gh_754]: https://github.com/hanzi-chai/libchai-smdc
-[gh_754_stars]: https://img.shields.io/github/stars/hanzi-chai/libchai-smdc?style=flat-square
-[gh_754_forks]: https://img.shields.io/github/forks/hanzi-chai/libchai-smdc?style=flat-square
-[gh_754_commit]: https://img.shields.io/github/last-commit/hanzi-chai/libchai-smdc?style=flat-square&label=update
-[gh_774]: https://github.com/sgalal/rime-opencc-32bit-latest
-[gh_774_stars]: https://img.shields.io/github/stars/sgalal/rime-opencc-32bit-latest?style=flat-square
-[gh_774_forks]: https://img.shields.io/github/forks/sgalal/rime-opencc-32bit-latest?style=flat-square
-[gh_774_commit]: https://img.shields.io/github/last-commit/sgalal/rime-opencc-32bit-latest?style=flat-square&label=update
-[gh_773]: https://github.com/ha-pin/ime-guide
-[gh_773_stars]: https://img.shields.io/github/stars/ha-pin/ime-guide?style=flat-square
-[gh_773_forks]: https://img.shields.io/github/forks/ha-pin/ime-guide?style=flat-square
-[gh_773_commit]: https://img.shields.io/github/last-commit/ha-pin/ime-guide?style=flat-square&label=update
-[gh_772]: https://github.com/amorphobia/jiandao-primer
-[gh_772_stars]: https://img.shields.io/github/stars/amorphobia/jiandao-primer?style=flat-square
-[gh_772_forks]: https://img.shields.io/github/forks/amorphobia/jiandao-primer?style=flat-square
-[gh_772_commit]: https://img.shields.io/github/last-commit/amorphobia/jiandao-primer?style=flat-square&label=update
+[gh_762]: https://github.com/pqrs-org/Karabiner-Elements
+[gh_762_stars]: https://img.shields.io/github/stars/pqrs-org/Karabiner-Elements?style=flat-square
+[gh_762_forks]: https://img.shields.io/github/forks/pqrs-org/Karabiner-Elements?style=flat-square
+[gh_762_commit]: https://img.shields.io/github/last-commit/pqrs-org/Karabiner-Elements?style=flat-square&label=update
+[gh_746]: https://github.com/BYVoid/OpenCC
+[gh_746_stars]: https://img.shields.io/github/stars/BYVoid/OpenCC?style=flat-square
+[gh_746_forks]: https://img.shields.io/github/forks/BYVoid/OpenCC?style=flat-square
+[gh_746_commit]: https://img.shields.io/github/last-commit/BYVoid/OpenCC?style=flat-square&label=update
+[gh_759]: https://github.com/microsoft/Windows-classic-samples
+[gh_759_stars]: https://img.shields.io/github/stars/microsoft/Windows-classic-samples?style=flat-square
+[gh_759_forks]: https://img.shields.io/github/forks/microsoft/Windows-classic-samples?style=flat-square
+[gh_759_commit]: https://img.shields.io/github/last-commit/microsoft/Windows-classic-samples?style=flat-square&label=update
+[gh_747]: https://github.com/esbatmop/MNBVC
+[gh_747_stars]: https://img.shields.io/github/stars/esbatmop/MNBVC?style=flat-square
+[gh_747_forks]: https://img.shields.io/github/forks/esbatmop/MNBVC?style=flat-square
+[gh_747_commit]: https://img.shields.io/github/last-commit/esbatmop/MNBVC?style=flat-square&label=update
+[gh_768]: https://github.com/sxei/pinyinjs
+[gh_768_stars]: https://img.shields.io/github/stars/sxei/pinyinjs?style=flat-square
+[gh_768_forks]: https://img.shields.io/github/forks/sxei/pinyinjs?style=flat-square
+[gh_768_commit]: https://img.shields.io/github/last-commit/sxei/pinyinjs?style=flat-square&label=update
+[gh_745]: https://github.com/BlueSky-07/Shuang
+[gh_745_stars]: https://img.shields.io/github/stars/BlueSky-07/Shuang?style=flat-square
+[gh_745_forks]: https://img.shields.io/github/forks/BlueSky-07/Shuang?style=flat-square
+[gh_745_commit]: https://img.shields.io/github/last-commit/BlueSky-07/Shuang?style=flat-square&label=update
+[gh_748]: https://github.com/felixonmars/fcitx5-pinyin-zhwiki
+[gh_748_stars]: https://img.shields.io/github/stars/felixonmars/fcitx5-pinyin-zhwiki?style=flat-square
+[gh_748_forks]: https://img.shields.io/github/forks/felixonmars/fcitx5-pinyin-zhwiki?style=flat-square
+[gh_748_commit]: https://img.shields.io/github/last-commit/felixonmars/fcitx5-pinyin-zhwiki?style=flat-square&label=update
+[gh_765]: https://github.com/s-yata/marisa-trie
+[gh_765_stars]: https://img.shields.io/github/stars/s-yata/marisa-trie?style=flat-square
+[gh_765_forks]: https://img.shields.io/github/forks/s-yata/marisa-trie?style=flat-square
+[gh_765_commit]: https://img.shields.io/github/last-commit/s-yata/marisa-trie?style=flat-square&label=update
+[gh_763]: https://github.com/rime-aca/corpus
+[gh_763_stars]: https://img.shields.io/github/stars/rime-aca/corpus?style=flat-square
+[gh_763_forks]: https://img.shields.io/github/forks/rime-aca/corpus?style=flat-square
+[gh_763_commit]: https://img.shields.io/github/last-commit/rime-aca/corpus?style=flat-square&label=update
+[gh_767]: https://github.com/suiginko/moetype
+[gh_767_stars]: https://img.shields.io/github/stars/suiginko/moetype?style=flat-square
+[gh_767_forks]: https://img.shields.io/github/forks/suiginko/moetype?style=flat-square
+[gh_767_commit]: https://img.shields.io/github/last-commit/suiginko/moetype?style=flat-square&label=update
+[gh_761]: https://github.com/owenyang0/easy-typer
+[gh_761_stars]: https://img.shields.io/github/stars/owenyang0/easy-typer?style=flat-square
+[gh_761_forks]: https://img.shields.io/github/forks/owenyang0/easy-typer?style=flat-square
+[gh_761_commit]: https://img.shields.io/github/last-commit/owenyang0/easy-typer?style=flat-square&label=update
+[gh_758]: https://github.com/macroxue/shuangpin
+[gh_758_stars]: https://img.shields.io/github/stars/macroxue/shuangpin?style=flat-square
+[gh_758_forks]: https://img.shields.io/github/forks/macroxue/shuangpin?style=flat-square
+[gh_758_commit]: https://img.shields.io/github/last-commit/macroxue/shuangpin?style=flat-square&label=update
+[gh_756]: https://github.com/jimmy54/iRime-Resource
+[gh_756_stars]: https://img.shields.io/github/stars/jimmy54/iRime-Resource?style=flat-square
+[gh_756_forks]: https://img.shields.io/github/forks/jimmy54/iRime-Resource?style=flat-square
+[gh_756_commit]: https://img.shields.io/github/last-commit/jimmy54/iRime-Resource?style=flat-square&label=update
+[gh_757]: https://github.com/kahaani/gatian
+[gh_757_stars]: https://img.shields.io/github/stars/kahaani/gatian?style=flat-square
+[gh_757_forks]: https://img.shields.io/github/forks/kahaani/gatian?style=flat-square
+[gh_757_commit]: https://img.shields.io/github/last-commit/kahaani/gatian?style=flat-square&label=update
+[gh_749]: https://github.com/forfudan/GujiCC
+[gh_749_stars]: https://img.shields.io/github/stars/forfudan/GujiCC?style=flat-square
+[gh_749_forks]: https://img.shields.io/github/forks/forfudan/GujiCC?style=flat-square
+[gh_749_commit]: https://img.shields.io/github/last-commit/forfudan/GujiCC?style=flat-square&label=update
+[gh_752]: https://github.com/hanzi-chai/libchai
+[gh_752_stars]: https://img.shields.io/github/stars/hanzi-chai/libchai?style=flat-square
+[gh_752_forks]: https://img.shields.io/github/forks/hanzi-chai/libchai?style=flat-square
+[gh_752_commit]: https://img.shields.io/github/last-commit/hanzi-chai/libchai?style=flat-square&label=update
+[gh_755]: https://github.com/impishian/input_method
+[gh_755_stars]: https://img.shields.io/github/stars/impishian/input_method?style=flat-square
+[gh_755_forks]: https://img.shields.io/github/forks/impishian/input_method?style=flat-square
+[gh_755_commit]: https://img.shields.io/github/last-commit/impishian/input_method?style=flat-square&label=update
+[gh_750]: https://github.com/gaboolic/moqima-tables
+[gh_750_stars]: https://img.shields.io/github/stars/gaboolic/moqima-tables?style=flat-square
+[gh_750_forks]: https://img.shields.io/github/forks/gaboolic/moqima-tables?style=flat-square
+[gh_750_commit]: https://img.shields.io/github/last-commit/gaboolic/moqima-tables?style=flat-square&label=update
+[gh_760]: https://github.com/nopdan/gosmq
+[gh_760_stars]: https://img.shields.io/github/stars/nopdan/gosmq?style=flat-square
+[gh_760_forks]: https://img.shields.io/github/forks/nopdan/gosmq?style=flat-square
+[gh_760_commit]: https://img.shields.io/github/last-commit/nopdan/gosmq?style=flat-square&label=update
+[gh_764]: https://github.com/rimeinn/ime.nvim
+[gh_764_stars]: https://img.shields.io/github/stars/rimeinn/ime.nvim?style=flat-square
+[gh_764_forks]: https://img.shields.io/github/forks/rimeinn/ime.nvim?style=flat-square
+[gh_764_commit]: https://img.shields.io/github/last-commit/rimeinn/ime.nvim?style=flat-square&label=update
+[gh_770]: https://github.com/xunux/hakka-culture
+[gh_770_stars]: https://img.shields.io/github/stars/xunux/hakka-culture?style=flat-square
+[gh_770_forks]: https://img.shields.io/github/forks/xunux/hakka-culture?style=flat-square
+[gh_770_commit]: https://img.shields.io/github/last-commit/xunux/hakka-culture?style=flat-square&label=update
+[gh_754]: https://github.com/hertz-hwang/code_genie
+[gh_754_stars]: https://img.shields.io/github/stars/hertz-hwang/code_genie?style=flat-square
+[gh_754_forks]: https://img.shields.io/github/forks/hertz-hwang/code_genie?style=flat-square
+[gh_754_commit]: https://img.shields.io/github/last-commit/hertz-hwang/code_genie?style=flat-square&label=update
+[gh_769]: https://github.com/tansongchen/ding
+[gh_769_stars]: https://img.shields.io/github/stars/tansongchen/ding?style=flat-square
+[gh_769_forks]: https://img.shields.io/github/forks/tansongchen/ding?style=flat-square
+[gh_769_commit]: https://img.shields.io/github/last-commit/tansongchen/ding?style=flat-square&label=update
+[gh_766]: https://github.com/sgalal/rime-opencc-latest
+[gh_766_stars]: https://img.shields.io/github/stars/sgalal/rime-opencc-latest?style=flat-square
+[gh_766_forks]: https://img.shields.io/github/forks/sgalal/rime-opencc-latest?style=flat-square
+[gh_766_commit]: https://img.shields.io/github/last-commit/sgalal/rime-opencc-latest?style=flat-square&label=update
+[gh_751]: https://github.com/GarthTB/cn-input-encode
+[gh_751_stars]: https://img.shields.io/github/stars/GarthTB/cn-input-encode?style=flat-square
+[gh_751_forks]: https://img.shields.io/github/forks/GarthTB/cn-input-encode?style=flat-square
+[gh_751_commit]: https://img.shields.io/github/last-commit/GarthTB/cn-input-encode?style=flat-square&label=update
+[gh_753]: https://github.com/hanzi-chai/libchai-smdc
+[gh_753_stars]: https://img.shields.io/github/stars/hanzi-chai/libchai-smdc?style=flat-square
+[gh_753_forks]: https://img.shields.io/github/forks/hanzi-chai/libchai-smdc?style=flat-square
+[gh_753_commit]: https://img.shields.io/github/last-commit/hanzi-chai/libchai-smdc?style=flat-square&label=update
+[gh_773]: https://github.com/sgalal/rime-opencc-32bit-latest
+[gh_773_stars]: https://img.shields.io/github/stars/sgalal/rime-opencc-32bit-latest?style=flat-square
+[gh_773_forks]: https://img.shields.io/github/forks/sgalal/rime-opencc-32bit-latest?style=flat-square
+[gh_773_commit]: https://img.shields.io/github/last-commit/sgalal/rime-opencc-32bit-latest?style=flat-square&label=update
+[gh_772]: https://github.com/ha-pin/ime-guide
+[gh_772_stars]: https://img.shields.io/github/stars/ha-pin/ime-guide?style=flat-square
+[gh_772_forks]: https://img.shields.io/github/forks/ha-pin/ime-guide?style=flat-square
+[gh_772_commit]: https://img.shields.io/github/last-commit/ha-pin/ime-guide?style=flat-square&label=update
+[gh_771]: https://github.com/amorphobia/jiandao-primer
+[gh_771_stars]: https://img.shields.io/github/stars/amorphobia/jiandao-primer?style=flat-square
+[gh_771_forks]: https://img.shields.io/github/forks/amorphobia/jiandao-primer?style=flat-square
+[gh_771_commit]: https://img.shields.io/github/last-commit/amorphobia/jiandao-primer?style=flat-square&label=update
 
 <!-- END-TABLE -->

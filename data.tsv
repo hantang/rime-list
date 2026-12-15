@@ -12,7 +12,7 @@ title	repository	comment
 	https://github.com/FydeOS/fydeRhythm	FydeOS/ChromeOS（真文韵输入法）
 	https://github.com/gaboolic/moqi-im-android	Android（墨奇输入法）
 	https://github.com/gaboolic/moqi-im-windows	Windows（墨奇输入法） <https://moqiyinxing.chunqiujinjing.com/index>
-	https://github.com/gurecn/YuyanIme	Android（语燕输入法）
+	https://github.com/gurecn/YuyanIme-android	Android（语燕输入法）
 	https://github.com/hchunhui/ibus-rime.AppImage	Linux, iBus AppImage 格式安装包
 	https://github.com/imfuxiao/Hamster	iOS/iPadOS（仓输入法；Pro版本收费） <https://apps.apple.com/cn/app/仓输入法/id6446617683> 文档 <https://ihsiao.com/apps/hamster/docs/>
 	https://github.com/jimmy54/iRime	iOS（收费） <https://apps.apple.com/cn/app/irime输入法-小鹤双拼五笔郑码输入法/id1142623977>
@@ -98,7 +98,7 @@ title	repository	comment
 	https://github.com/lanfeng2004/HyperRime	
 	https://github.com/Lantaio/Rime-schema-JoySchema	惊喜输入方案，懂程序员和科研工作者
 	https://github.com/lewangdev/rime-ice	
-	https://github.com/lotem/rime-config	
+	https://github.com/lotem/my-rime	
 	https://github.com/Lucius-Wang/rime-config	
 	https://github.com/MISTER-CHAN/rime-user-dir	Trime
 	https://github.com/owenyang0/iRime-iOS-tiger	iRime
@@ -419,10 +419,10 @@ title	repository	comment
 =	https://github.com/lotem/rime-wubi98	
 =	https://github.com/mlzzz/092wb	092 五笔(09 系第二代) <http://092wb.ysepan.com> <https://092wb.github.io>
 =	https://github.com/omgredfog/98wubi	
-=	https://github.com/Reniastyc/RIME_array30_ex	
 =	https://github.com/rime/rime-scj	
 =	https://github.com/runapp/rime-wubi98char	
 =	https://github.com/THMonster/rime-cjeb	
+-	https://github.com/Reniastyc/RIME_array30_ex	
 -	https://github.com/tsaoshuang/Rime-tiger_code	
 ### 音形混合方案		
 	https://github.com/amorphobia/openfly	
@@ -567,7 +567,7 @@ title	repository	comment
 =	https://github.com/rime/rime-wugniu	
 =	https://github.com/shinzoqchiuq/rime-wugniu_ghoqdaon	
 =	https://github.com/shinzoqchiuq/rime-yunciu	
-=	https://github.com/syndict/Syndict-Rime-Hakka-Input-Schema	
+=	https://github.com/syndict/Syndict-Rime-Hakka-Input-Method	
 =	https://github.com/tsauibusato/yihdjoouhuah	
 =	https://github.com/Yaryou/HinghuaFactory	
 =	https://github.com/yuanhao-chen-nyoeghau/rime-qieyun_zaonhe	
@@ -729,7 +729,6 @@ title	repository	comment
 	https://github.com/Deali-Axy/llm-ime	Web，本地GGUF大语言模型
 	https://github.com/dongyuwei/hallelujahIM	macOS/Windows 哈利路亚英文输入法
 	https://github.com/fcitx-contrib/fcitx5-hallelujah	Fcitx5 小企鹅·哈利路亚输入法
-	https://github.com/fcitx5-vinput/fcitx5-vinput	Linux语音输入法（fcitx5）
 	https://github.com/florisboard/florisboard	Android
 	https://github.com/gaboolic/moqi-ime	墨奇输入法后端引擎（go语言），已接入Rime，fcitx5正在接入中
 	https://github.com/Gloridust/WowType	Linux输入法（fcitx5）
@@ -760,6 +759,7 @@ title	repository	comment
 	https://github.com/tonyq-org/QBopomofo	Q注音輸入法
 	https://github.com/vChewing/vChewing-macOS	唯音輸入法 macOS 版（威注音輸入法） <https://gitee.com/vChewing/vChewing-macOS>
 	https://github.com/viewv/minime	Linux输入法（fcitx5 + 微信输入法x86-64）
+	https://github.com/vinput-universe/vinput	Linux语音输入法（fcitx5）
 	https://github.com/xushengfeng/lime	大模型驱动的拼音输入法
 	https://github.com/y1lichen/ilimi-inputmethod	macOS（仿）蝦米輸入法
 	https://github.com/yb6b/yima	小泥巴（yb6b）-易码输入法（易码、逸码、奕码、晨码） <https://yima.pages.dev/> <https://yima.ysepan.com/>
