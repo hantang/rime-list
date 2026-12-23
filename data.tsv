@@ -37,6 +37,8 @@ title	repository	comment
 	https://github.com/ximeiorg/Xime	Android（曦码输入法，曾用名Kime） <https://ime.ximei.me/>
 	https://github.com/xkinput/keytao-app	Linux / Android（KeyTao【键道】）<https://xkinput.github.io>
 	https://github.com/zhangjh/suyan-site	素言输入法 <https://suyan.zhangjh.cn/>
+	https://github.com/yulin0597/YoyoInputMethod-Mac	macOS【非开源】又又输入法，万象词库
+	https://github.com/dengxuezhao/TypeFree	Android 本地优先 AI 语音与 Rime 输入法 <https://typefree.xuezhao.space/>
 =	https://github.com/bczhc/rime-tui	TUI版（类Unix系统）
 =	https://github.com/fcitx/fcitx-rime	Linux
 =	https://github.com/lotem/rime-gits	Windows
@@ -44,6 +46,7 @@ title	repository	comment
 =	https://github.com/stackia/XIME	macOS
 %	https://apps.apple.com/app/id6817241725	iOS，紫毫 Hare <https://hareime.com/>
 %	https://apps.apple.com/cn/app/元书输入法/id6744464701	iOS，元书输入法（Hamster3，仓输入法同作者开发的新版，高级功能收费） <https://ihsiao.com/apps/hamster/v3/docs/> <https://github.com/imfuxiao/Hamster3Document>
+%	https://apps.apple.com/app/lokey/id6837653938	iOS，纯离线不联网 <https://lokeyink.com/>
 ## 配置和词库		
 ### 热门配置		
 	https://github.com/amzxyz/rime-wanxiang	万象拼音（深度优化的词库和语法模型）
@@ -210,6 +213,7 @@ title	repository	comment
 	https://github.com/yanhuacuo/weasel-data	
 	https://github.com/Yiklek/RimeTool	一个Rime工具箱，支持控制算法服务和方案部署。
 	https://github.com/zishuzy/rime_userdb_merger	
+	https://github.com/harry10086/RimeTune	RimeTune -中州韵全平台配置中心
 =	https://github.com/KyleBing/wubi-dict-editor	
 =	https://github.com/lotem/rime-make	
 ## 主题		
